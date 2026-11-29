@@ -179,6 +179,8 @@ export const FIGURES: Record<string, ImageSourcePropType> = {
   s2DirectBandSkyline: require('../assets/figures/s2DirectBandSkyline.png'),
   s2DirectUnitElimination: require('../assets/figures/s2DirectUnitElimination.png'),
   s2MappedVsSwept: require('../assets/figures/s2MappedVsSwept.png'),
+  s2DelaunayMinAngle: require('../assets/figures/s2DelaunayMinAngle.png'),
+  s2DelaunayFifteenNodes: require('../assets/figures/s2DelaunayFifteenNodes.png'),
   s2DelaunayConcept: require('../assets/figures/s2DelaunayConcept.png'),
   s2ThermalPlateBalance: require('../assets/figures/s2ThermalPlateBalance.png'),
   s2CylinderPressureEnd: require('../assets/figures/s2CylinderPressureEnd.png'),
