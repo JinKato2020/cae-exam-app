@@ -42,6 +42,10 @@
       ],
       "easyExplanation": [
         {
+          "title": "要素の数と未知数の数",
+          "body": "方眼の一マスが要素、角が節点です。同じ4マスでも横一列なら角は10点、縦横2マスなら9点です。平面の節点ごとに横・縦の変位があるので、拘束前は20成分と18成分です。公式問題で要素数だけで必要メモリを判断する記述が誤りになる理由です。記憶量には自由度の数とつながり方も関係します。"
+        },
+        {
           "title": "複雑な部品を小さな部品へ分ける",
           "body": "穴や曲面のある部品では、全体の変形を一つの簡単な式で書くことは困難です。有限要素法では、小さな三角形や四角形などへ分け、それぞれの中の変形を簡単な式で近似します。既存の図の板とメッシュを、この分割に対応させて見ます。",
           "figures": [
@@ -80,7 +84,7 @@
           "3": "解析が材料定数の測定を代替するとする",
           "4": "粗くするほど精度が高いとする"
         },
-        "sha256": "ed471aea0834afb7899eb7fa810c3a04ee505063ddbc36859bb292a92c7de9f5"
+        "sha256": "9538b5f5b11b299b27123208e8f51b2aaf1f116964e6c6408c1b6059e1457176"
       },
       "answerSummary": "正解は①です。有限要素法は、複雑な物体の変形を有限個の節点変位で近似し、計算できる形にする方法です。",
       "officialQuestionItems": [
@@ -1341,15 +1345,15 @@
       "topic": "初期応力・初期ひずみと等価節点力(仮想仕事の原理)",
       "type": "mc",
       "difficulty": 3,
-      "question": "$\\boldsymbol\\sigma=\\mathbf D(\\mathbf B\\mathbf d-\\boldsymbol\\varepsilon_0)+\\boldsymbol\\sigma_0$ とする。初期項を $\\mathbf K\\mathbf d=\\mathbf f+\\mathbf f_\\varepsilon+\\mathbf f_\\sigma$ の右辺へ移す。正しい組合せはどれか。",
+      "question": "初期応力 $\\{\\sigma_0\\}$、初期ひずみ $\\{\\varepsilon_0\\}$ をもつ二次元弾性体を考える。$\\{\\sigma\\}=[D](\\{\\varepsilon\\}-\\{\\varepsilon_0\\})+\\{\\sigma_0\\}$、$\\{\\varepsilon\\}=[B]\\{u\\}$、$\\{\\delta\\varepsilon\\}=[B]\\{\\delta u\\}$ とする。内部仮想仕事は $\\int_V\\{\\delta\\varepsilon\\}^T\\{\\sigma\\}\\,dV$ である。\n\n釣り合い式の右辺に置く等価節点力を求める。初期応力による項はアを体積積分して負号を付けたもの、初期ひずみによる項はイを体積積分したものとする。\n\nアとイの正しい組合せはどれか。",
       "choices": [
-        "$\\mathbf f_\\sigma=+\\int_V\\mathbf B^T\\boldsymbol\\sigma_0\\,dV,\\quad\\mathbf f_\\varepsilon=\\int_V\\mathbf B^T\\mathbf D\\boldsymbol\\varepsilon_0\\,dV$",
-        "$\\mathbf f_\\sigma=-\\int_V\\mathbf B^T\\boldsymbol\\sigma_0\\,dV,\\quad\\mathbf f_\\varepsilon=\\int_V\\mathbf B^T\\boldsymbol\\varepsilon_0\\,dV$",
-        "$\\mathbf f_\\sigma=-\\int_V\\mathbf B^T\\boldsymbol\\sigma_0\\,dV,\\quad\\mathbf f_\\varepsilon=\\int_V\\mathbf B^T\\mathbf D\\boldsymbol\\varepsilon_0\\,dV$",
-        "$\\mathbf f_\\sigma=-\\int_V\\mathbf B^T\\mathbf D\\boldsymbol\\sigma_0\\,dV,\\quad\\mathbf f_\\varepsilon=\\int_V\\mathbf B^T\\mathbf D\\boldsymbol\\varepsilon_0\\,dV$"
+        "ア $[B]\\{\\sigma_0\\}$、イ $[B][D]\\{\\varepsilon_0\\}$",
+        "ア $[B]^T\\{\\sigma_0\\}$、イ $[B]^T\\{\\varepsilon_0\\}$",
+        "ア $[B]^T\\{\\sigma_0\\}$、イ $[B]^T[D]\\{\\varepsilon_0\\}$",
+        "ア $[B]^T[D]\\{\\varepsilon_0\\}$、イ $[B]^T\\{\\sigma_0\\}$"
       ],
       "answer": 3,
-      "explanation": "【基礎】Bは節点変位dからひずみ、Dは弾性ひずみから応力への換算です。初期ひずみ$\\varepsilon_0$は応力なしで自然に生じるひずみ、$\\sigma_0$は与えられた初期応力です。\n【考え方】内部力へ構成式を代入すると$\\mathbf K\\mathbf d-\\int_V\\mathbf B^T\\mathbf D\\boldsymbol\\varepsilon_0\\,dV+\\int_V\\mathbf B^T\\boldsymbol\\sigma_0\\,dV=\\mathbf f$です。右辺へ移せば$\\mathbf f_\\varepsilon=+\\int_V\\mathbf B^T\\mathbf D\\boldsymbol\\varepsilon_0\\,dV$、$\\mathbf f_\\sigma=-\\int_V\\mathbf B^T\\boldsymbol\\sigma_0\\,dV$で、正解は3です。\n【ポイント】Bの転置は同じ仮想仕事を節点力で表す換算に使い、体積積分で各部分の寄与を足します。転置は逆行列ではありません。\n【引っかけ】(1)は移項後の初期応力項の符号が逆です。(2)はひずみを応力へ直すDが不足、(4)は既に応力である初期応力へDを余分に掛けています。",
+      "explanation": "【基礎】節点を試しに動かす量が $\\{\\delta u\\}$、そのとき生じる仮想ひずみが $\\{\\delta\\varepsilon\\}=[B]\\{\\delta u\\}$ です。\n【考え方】仮想ひずみを転置すると $\\{\\delta u\\}^T[B]^T$ です。内部仮想仕事に代入して $\\{\\delta u\\}^T$ を積分の外に出すと、内部節点力は $\\int_V[B]^T\\{\\sigma\\}\\,dV$ です。応力を代入して初期項を右辺へ移すと、アは $[B]^T\\{\\sigma_0\\}$、イは $[B]^T[D]\\{\\varepsilon_0\\}$ で、正解は3です。\n【ポイント】初期応力は既に応力の単位を持ちます。初期ひずみは $[D]$ を掛けて応力に換算します。\n【引っかけ】(1)はBの転置がありません。(2)はイのDがありません。(4)はアとイの組合せが逆です。",
       "hasMath": true,
       "origin": "original",
       "reviewed": true,
@@ -1372,20 +1376,16 @@
           "body": "$\\mathbf d$は節点の変位を並べたものです。$\\mathbf B$は形状関数を微分して作り、$\\boldsymbol\\varepsilon=\\mathbf B\\mathbf d$で節点変位から伸び縮みの割合へ換算します。\n\n$\\mathbf D$は材料の応力ひずみ関係で、そのひずみを応力へ換算します。一本の棒なら$\\mathbf D$に当たる値はヤング率$E$です。 長さLの棒の両端変位を$u_1,u_2$とすれば、$\\varepsilon=(u_2-u_1)/L$なので$\\mathbf B=[-1/L,\\ 1/L]$です。\n\n$L=100$mm、$u_1=0,u_2=0.06$mmなら$\\varepsilon=0.0006$になります。ひずみは動いた長さそのものではなく、両端の移動の差を元の長さで割った割合です。"
         },
         {
-          "title": "Bの転置が力へ戻す理由",
-          "body": "仮想ひずみも$\\delta\\boldsymbol\\varepsilon=\\mathbf B\\,\\delta\\mathbf d$です。内部の仕事は$(\\delta\\boldsymbol\\varepsilon)^T\\boldsymbol\\sigma=(\\delta\\mathbf d)^T\\mathbf B^T\\boldsymbol\\sigma$と書けます。\n\n$\\mathbf B^T$は行と列を交換した転置で、同じ仕事になるよう応力を節点側の力へ換算する役目です。逆行列とは違います。"
+          "title": "仮想ひずみを転置する",
+          "body": "$\\{\\delta\\varepsilon\\}=[B]\\{\\delta u\\}$ の両辺を転置します。行列の積を転置すると掛ける順番が逆になるので、\n\n$\\{\\delta\\varepsilon\\}^{\\mathsf T}=\\bigl([B]\\{\\delta u\\}\\bigr)^{\\mathsf T}=\\{\\delta u\\}^{\\mathsf T}[B]^{\\mathsf T}$\n\nとなります。内部仮想仕事の式にこの形を代入します。"
         },
         {
-          "title": "転置と積分を一つずつ読む",
-          "body": "行列$\\mathbf B=[-1/L,\\ 1/L]$の行と列を入れ替えると$\\mathbf B^T=[-1/L,\\ 1/L]^T$です。上付きTは転置で、逆行列でも二乗でもありません。一定の応力を持つ棒では、体積ALを掛けて$\\int_V\\mathbf B^T\\sigma\\,dV=[-A\\sigma,\\ A\\sigma]^T$です。\n\n断面積10 mm²、応力20 MPaなら節点への内力は$[-200,200]^T$Nです。積分は小区間の寄与を足す操作で、一様な場合はこの普通の掛け算になります。"
-        },
-        {
-          "title": "同じ仕事が節点側でも再現される",
-          "body": "棒の内部仮想仕事は$\\sigma\\,\\delta\\varepsilon\\,AL$です。$\\delta\\varepsilon=(\\delta u_2-\\delta u_1)/L$を入れると、$-A\\sigma\\,\\delta u_1+A\\sigma\\,\\delta u_2$となります。\n\nこれは節点力$-A\\sigma,+A\\sigma$がする仕事と同じです。転置を掛ける操作は、内部の応力を勝手に外力へ置き換えるのではなく、節点側でも同じ仕事となるように換算しています。"
+          "title": "内部の仕事から、節点に働く力を取り出す",
+          "body": "内部の仕事の $\\{\\delta\\varepsilon\\}^T\\{\\sigma\\}$ に今の式を入れると $\\{\\delta u\\}^T[B]^T\\{\\sigma\\}$ です。$\\{\\delta u\\}$ は試しに動かす節点の値を並べた一組で、積分する場所を変えても共通です。\n\n$\\int_V\\{\\delta u\\}^T[B]^T\\{\\sigma\\}\\,dV=\\{\\delta u\\}^T\\left(\\int_V[B]^T\\{\\sigma\\}\\,dV\\right)$\n\n外力の仕事は $\\{\\delta u\\}^T\\{f\\}$ です。自由な節点成分を一つずつ試しに動かせば、それぞれの方向で内部の力と外力が等しくなります。したがって $\\int_V[B]^T\\{\\sigma\\}\\,dV=\\{f\\}$ です。"
         },
         {
           "title": "小さな体積の寄与を全部足す",
-          "body": "内部節点力は$\\int_V\\mathbf B^T\\boldsymbol\\sigma\\,dV$です。$dV$ごとの寄与を足す積分へ、$\\boldsymbol\\sigma=\\mathbf D\\mathbf B\\mathbf d-\\mathbf D\\boldsymbol\\varepsilon_0+\\boldsymbol\\sigma_0$を入れます。\n\nすると$\\mathbf K\\mathbf d-\\int_V\\mathbf B^T\\mathbf D\\boldsymbol\\varepsilon_0\\,dV+\\int_V\\mathbf B^T\\boldsymbol\\sigma_0\\,dV=\\mathbf f$です。ここで$\\mathbf K=\\int_V\\mathbf B^T\\mathbf D\\mathbf B\\,dV$です。"
+          "body": "最初に構成式のかっこを開きます。$\\mathbf D$ は左から順に掛けるので、$\\boldsymbol\\sigma=\\mathbf D\\mathbf B\\mathbf d-\\mathbf D\\boldsymbol\\varepsilon_0+\\boldsymbol\\sigma_0$ です。\n\n次に、応力を節点側の力に換算するため、三つの項すべての左から $\\mathbf B^T$ を掛けます。\n\n$\\mathbf B^T\\boldsymbol\\sigma=\\mathbf B^T\\mathbf D\\mathbf B\\mathbf d-\\mathbf B^T\\mathbf D\\boldsymbol\\varepsilon_0+\\mathbf B^T\\boldsymbol\\sigma_0$\n\n小さな区画ごとに三つの項を足してから全区画を合計しても、同じ種類の項を先に全区画で合計しても、結果は同じです。したがって、内部節点力 $\\int_V\\mathbf B^T\\boldsymbol\\sigma\\,dV$ と外力 $\\mathbf f$ の釣り合いは、三つの積分に分けられます。\n\n$\\mathbf f=\\int_V\\mathbf B^T\\mathbf D\\mathbf B\\mathbf d\\,dV-\\int_V\\mathbf B^T\\mathbf D\\boldsymbol\\varepsilon_0\\,dV+\\int_V\\mathbf B^T\\boldsymbol\\sigma_0\\,dV$\n\n一つ目の $\\mathbf d$ は節点変位を並べた値です。要素内のどの場所を積分しても同じ値を使うので、積分の右側に出せます。\n\n$\\int_V\\mathbf B^T\\mathbf D\\mathbf B\\mathbf d\\,dV=\\left(\\int_V\\mathbf B^T\\mathbf D\\mathbf B\\,dV\\right)\\mathbf d$\n\nかっこの中が剛性行列 $\\mathbf K$ です。ここで一つ目の積分が $\\mathbf K\\mathbf d$ になります。"
         },
         {
           "title": "右辺へ移すと符号が逆になる",
@@ -1410,22 +1410,22 @@
           "body": "棒でBの単位は1/mm、応力はN/mm²です。これに小体積dVのmm³を掛けると$(1/\\mathrm{mm})(\\mathrm{N/mm^2})\\mathrm{mm^3}=\\mathrm N$となり、節点力の単位になります。\n\n初期ひずみは単位のない割合なので、DのN/mm²を掛けてから同じ換算を行います。単位体積の寄与を出した段階と、全体で足した後の力を区別すると、Dの不足・余分な掛け算を見つけられます。"
         },
         {
-          "title": "符号とDの有無で誤答を見分ける",
-          "body": "①は右辺に移した初期応力項の符号が逆です。②は初期ひずみを応力へ直すDが抜けています。④は、すでに応力である初期応力にDを余分に掛けています。③だけが、換算の順序と移項後の符号の両方を満たします。"
+          "title": "アとイを判定する",
+          "body": "(1)はBの転置がありません。(2)はイのDがありません。(4)はアとイの組合せが逆です。"
         }
       ],
       "editorialReview": {
         "officialPoint": "初期応力と初期ひずみ",
         "alignment": "保存済み公式抽出の問題・解説と照合し、公式番号内で質問・空欄・判定項目ごとに回答できる小問へ再編。共通の条件・図と必要な導出を保持した。",
         "distractorMisconceptions": {
-          "1": "初期応力を右辺へ移す負号を落とす",
-          "2": "初期ひずみを応力へ直す材料行列を落とす",
-          "4": "既に応力である初期応力へ材料行列を余分に掛ける"
+          "1": "仮想ひずみの転置を通さずBをそのまま使う",
+          "2": "初期ひずみの応力換算に必要なDがない",
+          "4": "初期応力と初期ひずみの項が逆"
         },
-        "sha256": "cc2753c83789df30de3f2151aa7b5dabd5478f30e667dcc8d272dc7be41d9b33"
+        "sha256": "0d7e3f4bf79c4b3d96c9432f6e402f7b15c8e78790d13bd43307f11e2f37a817"
       },
-      "answerSummary": "初期応力の荷重項：初期応力項は内部力にプラスで入るので、右辺へ移すとマイナスになります。\n初期ひずみの荷重項：初期ひずみをDで応力に直し、Bの転置で節点力へ換算します。",
-      "sharedQuestion": "$\\boldsymbol\\sigma=\\mathbf D(\\mathbf B\\mathbf d-\\boldsymbol\\varepsilon_0)+\\boldsymbol\\sigma_0$ とする。初期項を $\\mathbf K\\mathbf d=\\mathbf f+\\mathbf f_\\varepsilon+\\mathbf f_\\sigma$ の右辺へ移す。右辺の初期応力項と初期ひずみ項を、それぞれ選んでください。",
+      "answerSummary": "③。ア $[B]^T\\{\\sigma_0\\}$、イ $[B]^T[D]\\{\\varepsilon_0\\}$です。",
+      "sharedQuestion": "初期応力 $\\{\\sigma_0\\}$、初期ひずみ $\\{\\varepsilon_0\\}$ をもつ二次元弾性体を考える。$\\{\\sigma\\}=[D](\\{\\varepsilon\\}-\\{\\varepsilon_0\\})+\\{\\sigma_0\\}$、$\\{\\varepsilon\\}=[B]\\{u\\}$、$\\{\\delta\\varepsilon\\}=[B]\\{\\delta u\\}$ とする。内部仮想仕事は $\\int_V\\{\\delta\\varepsilon\\}^T\\{\\sigma\\}\\,dV$ である。\n\n釣り合い式の右辺に置く等価節点力を求める。初期応力による項はアを体積積分して負号を付けたもの、初期ひずみによる項はイを体積積分したものとする。",
       "studyParts": [
         {
           "id": "fem-4-13-item-stress",
@@ -1439,17 +1439,25 @@
           "difficulty": 3,
           "origin": "original",
           "reviewed": true,
-          "question": "$\\mathbf f_\\sigma$はどちらですか。",
+          "question": "初期応力による等価節点力の積分に入る「ア」はどちらですか。",
           "choices": [
-            "$-\\int_V\\mathbf B^T\\boldsymbol\\sigma_0\\,dV$",
-            "$+\\int_V\\mathbf B^T\\boldsymbol\\sigma_0\\,dV$"
+            "$[B]^T\\{\\sigma_0\\}$",
+            "$[B]\\{\\sigma_0\\}$"
           ],
           "answer": 1,
-          "answerSummary": "初期応力項は内部力にプラスで入るので、右辺へ移すとマイナスになります。",
+          "answerSummary": "アは $[B]^T\\{\\sigma_0\\}$ です。",
           "easyExplanation": [
             {
-              "title": "考え方と途中手順",
-              "body": "温めた棒が自由に伸びれば応力は0ですが、伸びを妨げると圧縮応力が生じます。全ひずみ$\\boldsymbol\\varepsilon$から、熱膨張などの自然な初期ひずみ$\\boldsymbol\\varepsilon_0$を引いた分が応力を作ります。\n\nさらに最初から与える応力$\\boldsymbol\\sigma_0$を加えたのが設問の構成式です。"
+              "title": "仮想ひずみを転置する",
+              "body": "$\\{\\delta\\varepsilon\\}=[B]\\{\\delta u\\}$ の両辺を転置します。行列の積を転置すると掛ける順番が逆になるので、\n\n$\\{\\delta\\varepsilon\\}^{\\mathsf T}=\\bigl([B]\\{\\delta u\\}\\bigr)^{\\mathsf T}=\\{\\delta u\\}^{\\mathsf T}[B]^{\\mathsf T}$\n\nとなります。内部仮想仕事の式にこの形を代入します。"
+            },
+            {
+              "title": "内部の仕事から、節点に働く力を取り出す",
+              "body": "内部の仕事の $\\{\\delta\\varepsilon\\}^T\\{\\sigma\\}$ に今の式を入れると $\\{\\delta u\\}^T[B]^T\\{\\sigma\\}$ です。$\\{\\delta u\\}$ は試しに動かす節点の値を並べた一組で、積分する場所を変えても共通です。\n\n$\\int_V\\{\\delta u\\}^T[B]^T\\{\\sigma\\}\\,dV=\\{\\delta u\\}^T\\left(\\int_V[B]^T\\{\\sigma\\}\\,dV\\right)$\n\n外力の仕事は $\\{\\delta u\\}^T\\{f\\}$ です。自由な節点成分を一つずつ試しに動かせば、それぞれの方向で内部の力と外力が等しくなります。したがって $\\int_V[B]^T\\{\\sigma\\}\\,dV=\\{f\\}$ です。"
+            },
+            {
+              "title": "空欄アを求める",
+              "body": "応力の式で初期応力は $+\\{\\sigma_0\\}$ です。内部節点力では左から $[B]^T$ を掛けます。右辺へ移すとマイナスになります。設問では積分の外に負号があるので、アは $[B]^T\\{\\sigma_0\\}$ です。"
             },
             {
               "title": "BとDは何を換算する？",
@@ -1486,7 +1494,7 @@
               "body": "同じ面積10 mm²で$\\sigma_0=20$MPaなら、初期応力の内部力への寄与は$[-200,200]^T$Nです。右辺へ移せば$\\mathbf f_\\sigma=[200,-200]^T$Nとなります。\n\n応力が圧縮へ変わったのではなく、方程式の左辺から右辺へ移したため力の項の符号が変わっています。初期ひずみにはDで応力へ直す操作が必要ですが、既に応力である$\\sigma_0$へDをもう一度掛けると単位も合わなくなります。"
             }
           ],
-          "explanation": "【基礎】初期応力項は内部力にプラスで入るので、右辺へ移すとマイナスになります。\n【考え方】正解は1です。温めた棒が自由に伸びれば応力は0ですが、伸びを妨げると圧縮応力が生じます。全ひずみ$\\boldsymbol\\varepsilon$から、熱膨張などの自然な初期ひずみ$\\boldsymbol\\varepsilon_0$を引いた分が応力を作ります。 さらに最初から与える応力$\\boldsymbol\\sigma_0$を加えたのが設問の構成式です。\n【ポイント】$\\mathbf d$は節点の変位を並べたものです。$\\mathbf B$は形状関数を微分して作り、$\\boldsymbol\\varepsilon=\\mathbf B\\mathbf d$で節点変位から伸び縮みの割合へ換算します。 $\\mathbf D$は材料の応力ひずみ関係で、そのひずみを応力へ換算します。一本の棒なら$\\mathbf D$に当たる値はヤング率$E$です。 長さLの棒の両端変位を$u_1,u_2$とすれば、$\\varepsilon=(u_2-u_1)/L$なので$\\mathbf B=[-1/L,\\ 1/L]$です。 $L=100$mm、$u_1=0,u_2=0.06$mmなら$\\varepsilon=0.0006$になります。ひずみは動いた長さそのものではなく、両端の移動の差を元の長さで割った割合です。\n【引っかけ】2：「$+\\int_V\\mathbf B^T\\boldsymbol\\sigma_0\\,dV$」ではなく、$-\\int_V\\mathbf B^T\\boldsymbol\\sigma_0\\,dV$です。温めた棒が自由に伸びれば応力は0ですが、伸びを妨げると圧縮応力が生じます。全ひずみ$\\boldsymbol\\varepsilon$から、熱膨張などの自然な初期ひずみ$\\boldsymbol\\varepsilon_0$を引いた分が応力を作ります。 さらに最初から与える応力$\\boldsymbol\\sigma_0$を加えたのが設問の構成式です。",
+          "explanation": "【基礎】仮想ひずみの転置は $\\{\\delta u\\}^T[B]^T$ です。\n【考え方】正解は1です。応力の式で初期応力は $+\\{\\sigma_0\\}$ です。内部節点力では左から $[B]^T$ を掛けます。右辺へ移すとマイナスになります。設問では積分の外に負号があるので、アは $[B]^T\\{\\sigma_0\\}$ です。\n【ポイント】積分では、材料の小さな区画ごとの寄与を足します。\n【引っかけ】2は必要な行列が違います。仮想ひずみを転置するとBも転置します。",
           "relatedFormulas": [
             "virtual-work",
             "thermal-force"
@@ -1495,9 +1503,9 @@
             "officialPoint": "初期応力と初期ひずみ／個別の質問：初期応力の荷重項",
             "alignment": "保存済み公式抽出の同じ論点を、親の公式番号内で質問ごとに個別回答する。共通条件は親に保持し、自作の記述問題は追加しない。",
             "distractorMisconceptions": {
-              "2": "「$+\\int_V\\mathbf B^T\\boldsymbol\\sigma_0\\,dV$」ではなく、$-\\int_V\\mathbf B^T\\boldsymbol\\sigma_0\\,dV$です。温めた棒が自由に伸びれば応力は0ですが、伸びを妨げると圧縮応力が生じます。全ひずみ$\\boldsymbol\\varepsilon$から、熱膨張などの自然な初期ひずみ$\\boldsymbol\\varepsilon_0$を引いた分が応力を作ります。\n\nさらに最初から与える応力$\\boldsymbol\\sigma_0$を加えたのが設問の構成式です。"
+              "2": "仮想ひずみを転置するとBも転置します。"
             },
-            "sha256": "dddad37ce003669186a88083b1afb4c7462898e973a8656f7ca2daf3d6a3763b"
+            "sha256": "121e3e3fdb53d351f2b8947c36d3d4cbfda3daa91ce67f288fdb5482b61a71ee"
           },
           "explanationMode": "guided"
         },
@@ -1513,17 +1521,25 @@
           "difficulty": 3,
           "origin": "original",
           "reviewed": true,
-          "question": "$\\mathbf f_\\varepsilon$はどちらですか。",
+          "question": "初期ひずみによる等価節点力の積分に入る「イ」はどちらですか。",
           "choices": [
-            "$\\int_V\\mathbf B^T\\boldsymbol\\varepsilon_0\\,dV$",
-            "$\\int_V\\mathbf B^T\\mathbf D\\boldsymbol\\varepsilon_0\\,dV$"
+            "$[B]^T\\{\\varepsilon_0\\}$",
+            "$[B]^T[D]\\{\\varepsilon_0\\}$"
           ],
           "answer": 2,
-          "answerSummary": "初期ひずみをDで応力に直し、Bの転置で節点力へ換算します。",
+          "answerSummary": "イは $[B]^T[D]\\{\\varepsilon_0\\}$ です。",
           "easyExplanation": [
             {
-              "title": "考え方と途中手順",
-              "body": "構成式を展開すると初期ひずみの項は$-\\mathbf D\\boldsymbol\\varepsilon_0$です。内部力では$-\\int_V\\mathbf B^T\\mathbf D\\boldsymbol\\varepsilon_0\\,dV$なので、右辺へ移すとプラスになります。初期ひずみはまだ応力ではないため、材料行列Dを掛ける段階を省けません。"
+              "title": "仮想ひずみを転置する",
+              "body": "$\\{\\delta\\varepsilon\\}=[B]\\{\\delta u\\}$ の両辺を転置します。行列の積を転置すると掛ける順番が逆になるので、\n\n$\\{\\delta\\varepsilon\\}^{\\mathsf T}=\\bigl([B]\\{\\delta u\\}\\bigr)^{\\mathsf T}=\\{\\delta u\\}^{\\mathsf T}[B]^{\\mathsf T}$\n\nとなります。内部仮想仕事の式にこの形を代入します。"
+            },
+            {
+              "title": "内部の仕事から、節点に働く力を取り出す",
+              "body": "内部の仕事の $\\{\\delta\\varepsilon\\}^T\\{\\sigma\\}$ に今の式を入れると $\\{\\delta u\\}^T[B]^T\\{\\sigma\\}$ です。$\\{\\delta u\\}$ は試しに動かす節点の値を並べた一組で、積分する場所を変えても共通です。\n\n$\\int_V\\{\\delta u\\}^T[B]^T\\{\\sigma\\}\\,dV=\\{\\delta u\\}^T\\left(\\int_V[B]^T\\{\\sigma\\}\\,dV\\right)$\n\n外力の仕事は $\\{\\delta u\\}^T\\{f\\}$ です。自由な節点成分を一つずつ試しに動かせば、それぞれの方向で内部の力と外力が等しくなります。したがって $\\int_V[B]^T\\{\\sigma\\}\\,dV=\\{f\\}$ です。"
+            },
+            {
+              "title": "空欄イを求める",
+              "body": "構成式のかっこを開くと初期ひずみの項は $-[D]\\{\\varepsilon_0\\}$ です。内部節点力では左から $[B]^T$ を掛けます。右辺に移すとプラスになるので、イは $[B]^T[D]\\{\\varepsilon_0\\}$ です。"
             },
             {
               "title": "自由熱伸びと固定した棒を数値で比べる",
@@ -1534,7 +1550,7 @@
               "body": "棒でBの単位は1/mm、応力はN/mm²です。これに小体積dVのmm³を掛けると$(1/\\mathrm{mm})(\\mathrm{N/mm^2})\\mathrm{mm^3}=\\mathrm N$となり、節点力の単位になります。\n\n初期ひずみは単位のない割合なので、DのN/mm²を掛けてから同じ換算を行います。単位体積の寄与を出した段階と、全体で足した後の力を区別すると、Dの不足・余分な掛け算を見つけられます。"
             }
           ],
-          "explanation": "【基礎】初期ひずみをDで応力に直し、Bの転置で節点力へ換算します。\n【考え方】正解は2です。構成式を展開すると初期ひずみの項は$-\\mathbf D\\boldsymbol\\varepsilon_0$です。内部力では$-\\int_V\\mathbf B^T\\mathbf D\\boldsymbol\\varepsilon_0\\,dV$なので、右辺へ移すとプラスになります。初期ひずみはまだ応力ではないため、材料行列Dを掛ける段階を省けません。\n【ポイント】$E=200000$MPa、初期ひずみ$\\varepsilon_0=0.0006$、初期応力0なら、自由に伸びて全ひずみが0.0006となる棒の応力は$E(0.0006-0.0006)=0$です。 両端固定なら全ひずみ0なので$E(0-0.0006)=-120$MPaの圧縮です。L=100 mmなら自由な伸びは0.06 mm、断面積10 mm²なら等価節点力は$EA\\varepsilon_0[-1,1]^T=[-1200,1200]^T$Nです。 伸びたい作用を右辺の力の形で表しており、実際に外から1200 Nを加えたわけではありません。\n【引っかけ】1：「$\\int_V\\mathbf B^T\\boldsymbol\\varepsilon_0\\,dV$」ではなく、$\\int_V\\mathbf B^T\\mathbf D\\boldsymbol\\varepsilon_0\\,dV$です。構成式を展開すると初期ひずみの項は$-\\mathbf D\\boldsymbol\\varepsilon_0$です。内部力では$-\\int_V\\mathbf B^T\\mathbf D\\boldsymbol\\varepsilon_0\\,dV$なので、右辺へ移すとプラスになります。初期ひずみはまだ応力ではないため、材料行列Dを掛ける段階を省けません。",
+          "explanation": "【基礎】仮想ひずみの転置は $\\{\\delta u\\}^T[B]^T$ です。\n【考え方】正解は2です。構成式のかっこを開くと初期ひずみの項は $-[D]\\{\\varepsilon_0\\}$ です。内部節点力では左から $[B]^T$ を掛けます。右辺に移すとプラスになるので、イは $[B]^T[D]\\{\\varepsilon_0\\}$ です。\n【ポイント】積分では、材料の小さな区画ごとの寄与を足します。\n【引っかけ】1は必要な行列が違います。初期ひずみにDを掛けると応力に換算できます。",
           "relatedFormulas": [
             "virtual-work",
             "thermal-force"
@@ -1543,9 +1559,9 @@
             "officialPoint": "初期応力と初期ひずみ／個別の質問：初期ひずみの荷重項",
             "alignment": "保存済み公式抽出の同じ論点を、親の公式番号内で質問ごとに個別回答する。共通条件は親に保持し、自作の記述問題は追加しない。",
             "distractorMisconceptions": {
-              "1": "「$\\int_V\\mathbf B^T\\boldsymbol\\varepsilon_0\\,dV$」ではなく、$\\int_V\\mathbf B^T\\mathbf D\\boldsymbol\\varepsilon_0\\,dV$です。構成式を展開すると初期ひずみの項は$-\\mathbf D\\boldsymbol\\varepsilon_0$です。内部力では$-\\int_V\\mathbf B^T\\mathbf D\\boldsymbol\\varepsilon_0\\,dV$なので、右辺へ移すとプラスになります。初期ひずみはまだ応力ではないため、材料行列Dを掛ける段階を省けません。"
+              "1": "初期ひずみにDを掛けると応力に換算できます。"
             },
-            "sha256": "6231205d59ebbdcdc724b5a0661d43c9d5a503825ab4180393f2de16051035b8"
+            "sha256": "5d00680f5c2af26632f875bf5c209087b55d10f8187e3f45d94143de7140544c"
           },
           "explanationMode": "guided"
         }
@@ -2956,6 +2972,10 @@
       ],
       "easyExplanation": [
         {
+          "title": "斜めばねには45°の係数が2回掛かる",
+          "body": "水平変位 $u$ をばね軸に投影すると伸びは $u/\\sqrt{2}$ です。これに $k$ を掛けた力を水平に投影するため、もう一度 $1/\\sqrt{2}$ を掛けます。水平に引く力は1本で $ku/2$。上下2本の鉛直成分は打ち消し、水平成分は足して $ku$ になるので、水平ばね $k$ の1本分です。"
+        },
+        {
           "title": "斜めばねは二回方向を換算する",
           "body": "水平に$u_1$動くと、45°ばねの軸方向の伸びは$u_1\\cos45^\\circ$です。その軸力$k u_1\\cos45^\\circ$を水平へ戻すと、さらに$\\cos45^\\circ$を掛けます。\n\n一本の水平剛性は$k\\cos^245^\\circ=k/2$です。"
         },
@@ -2998,7 +3018,7 @@
           "2": "節点間の結合符号を正にする",
           "3": "固定点へ接続した二本の寄与を落とす"
         },
-        "sha256": "b5af81b5fbd574813c427807ed3508faac113e00138ad1f928d420b7611daf16"
+        "sha256": "66f5fbeb1dbc217ba94349c8775aca46f52e3d130a121532172a3863b660f6a2"
       },
       "answerSummary": "正解は④です。斜めばね1本の水平剛性は $k\\cos^2\\theta$ です。変位と力をそれぞれ投影するため、余弦が2回掛かります。",
       "preFigures": [
