@@ -479,7 +479,7 @@ def presentation_errors(data):
             errors.append(key + ": PNGがありません")
             continue
         png = asset.read_bytes()
-        if png[:8] != b"\x89PNG\r\n\x1a\n" or struct.unpack(">II", png[16:24]) != (1320, 840):
+        if png[:8] != b"\x89PNG\r\n\x1a\n" or struct.unpack(">II", png[16:24]) not in ((1320, 840), (990, 630)):
             errors.append(key + ": PNG寸法が指定外")
         if svg.get("data-png-sha256") != hashlib.sha256(png).hexdigest():
             errors.append(key + ": PNGが確認済みSVGの出力と不一致（図の差替えを拒否）")

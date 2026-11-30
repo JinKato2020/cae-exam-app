@@ -71,6 +71,59 @@ def graph(d,x,y,w,h,points,color=N,xlabel='x',ylabel='T',endlabels=None):
 def samples(func,n=100):return [(i/n,func(i/n)) for i in range(n+1)]
 
 
+def compact_standard_png(png, svg):
+    """Keep fine labels at full scale and encode the smaller verified PNG."""
+    from io import BytesIO
+    from PIL import Image, ImageChops
+    import numpy as np
+
+    with Image.open(BytesIO(png)) as source:
+        if source.size != (1320, 840) or source.mode != 'RGB':
+            return png
+        image = source.copy()
+    # Glyph scales in standard SVGs are expressed in units of the Meiryo font.
+    scales = [float(scale) for group in svg.iter() if group.get('aria-label')
+              for path in group for scale in re.findall(r'scale\(([\d.]+)', path.get('transform', ''))]
+    if scales and min(scales) * units >= 14 - 0.01:
+        image = image.resize((990, 630), Image.Resampling.LANCZOS)
+    candidates = [png]
+    encodings = [image]
+    # Flat fills, text and antialiased edges occupy a small part of RGB space.
+    # Choose actual colors by maximum channel distance so rare arrows and lines
+    # receive the same error bound as a large background.
+    histogram = image.getcolors(65536)
+    if histogram:
+        counts, colors = zip(*histogram)
+        rgb = np.asarray(colors, dtype=np.int16)
+        distance = np.full(len(rgb), 256, dtype=np.int16)
+        indices = np.zeros(len(rgb), dtype=np.uint8)
+        palette = []
+        index = int(np.argmax(counts))
+        while len(palette) < 256:
+            diff = np.abs(rgb - rgb[index]).max(axis=1)
+            indices[diff < distance] = len(palette)
+            palette.append(colors[index])
+            np.minimum(distance, diff, out=distance)
+            index = int(distance.argmax())
+            if distance[index] <= 6:
+                break
+        if distance[index] <= 12:
+            def packed(a):
+                return a[..., 0].astype('uint32') * 65536 + a[..., 1].astype('uint32') * 256 + a[..., 2]
+            lut = np.empty(1 << 24, dtype=np.uint8)
+            lut[packed(rgb)] = indices
+            indexed = Image.frombytes('P', image.size, lut[packed(np.asarray(image))].tobytes())
+            indexed.putpalette(bytes(channel for color in palette for channel in color))
+            error = ImageChops.difference(image, indexed.convert('RGB'))
+            if max(high for _, high in error.getextrema()) <= 12:
+                encodings.append(indexed)
+    for candidate in encodings:
+        buffer = BytesIO()
+        candidate.save(buffer, format='PNG', optimize=True)
+        candidates.append(buffer.getvalue())
+    return min(candidates, key=len)
+
+
 def save_standard_figure(d, svg_path, asset_key):
     """Save the approved vector and bind its registered PNG, using existing render tools."""
     import fitz
@@ -81,8 +134,8 @@ def save_standard_figure(d, svg_path, asset_key):
     pdf=fitz.open('pdf',doc.convert_to_pdf())
     pix=pdf[0].get_pixmap(matrix=fitz.Matrix(2,2),alpha=False)
     asset=root/'assets'/'figures'/(asset_key+'.png')
-    pix.save(asset)
     svg=ET.fromstring(svg_path.read_bytes())
+    asset.write_bytes(compact_standard_png(pix.tobytes('png'), svg))
     svg.set('data-asset-key',asset_key)
     svg.set('data-png-sha256',hashlib.sha256(asset.read_bytes()).hexdigest())
     # Preserve unprefixed SVG for normal editors and existing tools.
