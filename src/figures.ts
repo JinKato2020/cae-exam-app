@@ -1301,6 +1301,7 @@ export const FIGURES: Record<string, ImageSourcePropType> = {
   pp10QuadTrapezoid: require('../assets/figures/pp10QuadTrapezoid.png'),
   pp10QuadTrapezoidSetup: require('../assets/figures/pp10QuadTrapezoidSetup.png'),
   pp10QualityChecks: require('../assets/figures/pp10QualityChecks.png'),
+  s2SectionDisplayFourSteps: require('../assets/figures/s2SectionDisplayFourSteps.png'),
   s2SurfaceDisplayFourSteps: require('../assets/figures/s2SurfaceDisplayFourSteps.png'),
   s2WireframeZBuffer: require('../assets/figures/s2WireframeZBuffer.png'),
   pp10Shading: require('../assets/figures/pp10Shading.png'),
