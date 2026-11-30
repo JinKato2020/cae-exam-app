@@ -1286,6 +1286,7 @@ export const FIGURES: Record<string, ImageSourcePropType> = {
   // 第10章
   pp10AbruptSizeJump: require('../assets/figures/pp10AbruptSizeJump.png'),
   pp10BezierJoin: require('../assets/figures/pp10BezierJoin.png'),
+  s2GaussTwoPointArea: require('../assets/figures/s2GaussTwoPointArea.png'),
   pp10GaussStress: require('../assets/figures/pp10GaussStress.png'),
   pp10HoleCantilever: require('../assets/figures/pp10HoleCantilever.png'),
   pp10HoleCantileverSetup: require('../assets/figures/pp10HoleCantileverSetup.png'),
