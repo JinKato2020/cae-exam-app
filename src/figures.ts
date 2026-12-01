@@ -1016,6 +1016,8 @@ export const FIGURES: Record<string, ImageSourcePropType> = {
   s1e8VolLocking: require('../assets/figures/s1e8VolLocking.png'),
   s2Before8_23: require('../assets/figures/s2Before8_23.png'),
   s2Before8_5: require('../assets/figures/s2Before8_5.png'),
+  s2InterfaceStressPath: require('../assets/figures/s2InterfaceStressPath.png'),
+  s2LaminateInterfaceShear: require('../assets/figures/s2LaminateInterfaceShear.png'),
   t1e8AdvectionSchemes: require('../assets/figures/t1e8AdvectionSchemes.png'),
   t1e8AdvectionSchemesSetup: require('../assets/figures/t1e8AdvectionSchemesSetup.png'),
   t1e8AirfoilCLalpha: require('../assets/figures/t1e8AirfoilCLalpha.png'),

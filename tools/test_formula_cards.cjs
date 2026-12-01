@@ -83,14 +83,27 @@ const props = { t, view: 'list', course: {}, rows: [
   { chapterId: 'free', chapterTitle: '第1章', favId: 'a', item },
   { chapterId: 'locked', chapterTitle: '第4章', favId: 'b', item: { ...item, id: 'b', term: '変形の接触' } },
 ], proState: {}, field: 'solid', grade: '1', kind: 'term', fav: false, bookmarks: {}, listChapterId: null,
-  scrollAreaLockRef: { current: false }, onOpenItem: (...args) => { opened = args; }, onOpenPaywall: () => { paywall = true; },
+  scrollAreaLockRef: { current: false }, onOpenItem: (chapterId, itemId, fromSearch) => {
+    opened = [chapterId, itemId, fromSearch];
+    if (!fromSearch) props.listChapterId = chapterId;
+  }, onOpenPaywall: () => { paywall = true; },
 };
 const render = () => { cursor = 0; return nodes(FormulaTab(props)); };
 let tree = render();
-tree.find(n => n.type === 'TextInput').props.onChangeText('変形'); tree = render();
+const searchScrollKey = tree.find(n => n.type === 'ScrollView').key;
+const searchInputKey = tree.find(n => n.type === 'TextInput').key;
+for (const text of ['へ', 'へん', 'へんけい', '変形']) {
+  tree.find(n => n.type === 'TextInput').props.onChangeText(text);
+  tree = render();
+  assert.equal(tree.find(n => n.type === 'ScrollView').key, searchScrollKey, '日本語の変換途中で入力欄を作り直さない');
+  const input = tree.find(n => n.type === 'TextInput');
+  assert.equal(input.key, searchInputKey);
+  assert.equal(input.props.value, text);
+}
 const result = tree.find(n => n.props?.accessibilityLabel === '変形勾配を開く');
 assert(result, '現在の種類が用語でも公式を全章から検索できる');
-result.props.onPress(); assert.deepEqual(opened, ['free', 'a']);
+result.props.onPress(); assert.deepEqual(opened, ['free', 'a', true]);
+assert.equal(props.listChapterId, null, '検索結果を開いても、元の章一覧を切り替えない');
 tree.find(n => n.props?.accessibilityLabel === '変形の接触を開く').props.onPress(); assert(paywall, '検索から購入制限を回避できない');
 const list = tree.find(n => n.type === 'ScrollView');
 list.props.onScroll({ nativeEvent: { contentOffset: { y: 280 } } });
@@ -100,6 +113,17 @@ props.view = 'list'; tree = render();
 const returned = tree.find(n => n.type === 'ScrollView'); let restored;
 returned.props.ref.current = { scrollTo: p => { restored = p.y; } };
 returned.props.onContentSizeChange(390, 1200); assert.equal(restored, 280, '検索結果へ戻ると直前の位置を復元する');
+const openedRow = tree.find(n => n.props?.accessibilityLabel === '変形勾配を開く');
+openedRow.props.onLayout({ nativeEvent: { layout: { y: 730 } } });
+openedRow.props.onPress();
+props.view = 'item'; render();
+props.view = 'list'; tree = render();
+const anchoredList = tree.find(n => n.type === 'ScrollView');
+restored = undefined;
+anchoredList.props.onContentSizeChange(390, 600);
+assert.equal(restored, undefined, '開いたカードが含まれる高さになるまで待つ');
+anchoredList.props.onContentSizeChange(390, 1200);
+assert.equal(restored, 718, '一覧を開いたカードの位置へ戻す');
 tree.find(n => n.type === 'TextInput').props.onChangeText('見つからない用語'); tree = render();
 assert(!tree.some(n => n.props?.accessibilityLabel === '変形勾配を開く'));
 // 実レンダラーの再レイアウト契約。狭い初期幅→通常幅でも短い式と本文高さを戻す。

@@ -719,9 +719,9 @@ function AppInner(props: { contentVersion: number }) {
             onSelectListChapter={setFormulaListChapterId}
             bookmarks={bookmarks}
             onToggleBookmark={onToggleBookmark}
-            onOpenItem={(chapterId, itemId) => {
+            onOpenItem={(chapterId, itemId, fromSearch) => {
               setFormulaChapterId(chapterId);
-              setFormulaListChapterId(chapterId); // 一覧へ戻った時その章を開いておく
+              if (!fromSearch) setFormulaListChapterId(chapterId);
               setFormulaItemId(itemId);
               setFormulaView('item');
             }}
@@ -2388,7 +2388,7 @@ function FormulaTab(props: {
   onSelectListChapter: (id: string | null) => void;
   bookmarks: BookmarkMap;
   onToggleBookmark: (favId: string) => void;
-  onOpenItem: (chapterId: string, itemId: string) => void;
+  onOpenItem: (chapterId: string, itemId: string, fromSearch?: boolean) => void;
   onBack: () => void;
   fromStudy?: boolean;
   onBackToStudy?: () => void;
@@ -2419,6 +2419,8 @@ function FormulaTab(props: {
   const searchRows = props.rows.filter(r => (!props.fav || isBookmarked(props.bookmarks, r.favId)) && matchesFormula(r.item, searchText));
   const listScroll = useRef<ScrollView>(null);
   const savedOffsets = useRef<Record<string, number>>({});
+  const searchRowOffsets = useRef<{ key: string; offsets: Record<string, number> }>({ key: '', offsets: {} });
+  const searchReturn = useRef<{ key: string; offset: number } | null>(null);
   const restoreList = useRef({ key: '', done: false, offset: 0 });
 
   // いま表示する行：お気に入りモード=ブックマーク済（用語＋公式）、通常=選択中の種類。
@@ -2440,10 +2442,18 @@ function FormulaTab(props: {
   const openIdx = openBlock ? blocks.findIndex((b) => b.chapterId === openBlock.chapterId) : -1;
   const prevChapterId = openIdx > 0 ? blocks[openIdx - 1].chapterId : null;
   const nextChapterId = openIdx >= 0 && openIdx < blocks.length - 1 ? blocks[openIdx + 1].chapterId : null;
-  const listPositionKey = `${searchScope}:${props.listChapterId}:${props.kind}:${props.fav}:${searchText}`;
-  const listAreaKey = `${listPositionKey}:${props.view}`;
-  if (restoreList.current.key !== listAreaKey) {
-    restoreList.current = { key: listAreaKey, done: false, offset: savedOffsets.current[listPositionKey] ?? 0 };
+  const listScopeKey = `${searchScope}:${props.listChapterId}:${props.kind}:${props.fav}`;
+  const listPositionKey = `${listScopeKey}:${searchText}`;
+  // 変換の途中で入力欄を作り直すと、日本語IMEの未確定文字が失われる。
+  const listAreaKey = `${listScopeKey}:${props.view}`;
+  const listRestoreKey = `${listPositionKey}:${props.view}`;
+  if (searchRowOffsets.current.key !== listPositionKey) {
+    searchRowOffsets.current = { key: listPositionKey, offsets: {} };
+  }
+  if (restoreList.current.key !== listRestoreKey) {
+    const anchor = searchReturn.current;
+    const offset = anchor?.key === listPositionKey ? anchor.offset : savedOffsets.current[listPositionKey] ?? 0;
+    restoreList.current = { key: listRestoreKey, done: false, offset };
   }
   const listArea = useScrollAreaLock(listAreaKey, props.scrollAreaLockRef);
   const listMathLock = useRef(false);
@@ -2470,7 +2480,7 @@ function FormulaTab(props: {
         onToggleBookmark={props.onToggleBookmark}
         fromStudy={props.fromStudy}
         onBackToStudy={props.onBackToStudy}
-        onOpenItem={props.onOpenItem}
+        onOpenItem={(chapterId, itemId) => props.onOpenItem(chapterId, itemId, searching)}
         onBackToList={props.onBack}
       />
     );
@@ -2522,6 +2532,7 @@ function FormulaTab(props: {
         if (!restore.done && height >= restore.offset) {
           restore.done = true;
           listScroll.current?.scrollTo({ y: restore.offset, animated: false });
+          if (searchReturn.current?.key === listPositionKey) searchReturn.current = null;
         }
       }}>
       <Text style={[styles.title, { color: t.text }]}>公式・用語</Text>
@@ -2550,7 +2561,7 @@ function FormulaTab(props: {
         </Pressable>}
       </View>
       {searching ? (
-        <View>
+        <>
           <Text accessibilityLiveRegion="polite" style={[styles.subtitle, { color: t.sub }]}>
             {props.fav ? 'お気に入りから' : '全章の用語・公式から'} {searchRows.length} 件
           </Text>
@@ -2558,14 +2569,29 @@ function FormulaTab(props: {
           {searchRows.map(r => {
             const locked = chapterLocked(r.chapterId);
             return <Pressable key={r.favId} accessibilityRole="button" accessibilityLabel={`${r.item.term}を開く`}
-              onPress={() => locked ? props.onOpenPaywall(lockTarget) : props.onOpenItem(r.chapterId, r.item.id)}
+              onLayout={event => {
+                if (searchRowOffsets.current.key === listPositionKey) {
+                  searchRowOffsets.current.offsets[r.favId] = event.nativeEvent.layout.y;
+                }
+              }}
+              onPress={() => {
+                if (locked) {
+                  props.onOpenPaywall(lockTarget);
+                  return;
+                }
+                const rowTop = searchRowOffsets.current.offsets[r.favId];
+                if (rowTop !== undefined) {
+                  searchReturn.current = { key: listPositionKey, offset: Math.max(0, rowTop - 12) };
+                }
+                props.onOpenItem(r.chapterId, r.item.id, true);
+              }}
               style={[styles.card, { backgroundColor: t.card, borderColor: t.border, marginBottom: 12 }]}>
               <Text style={{ color: t.sub, fontSize: 13, lineHeight: 22 }}>{r.chapterTitle} · {r.item.kind === 'formula' ? '公式' : '用語'}</Text>
               <Text style={{ color: t.text, fontSize: 18, lineHeight: 29, fontWeight: '700', marginVertical: 6 }}>{r.item.term} ›</Text>
               <Text style={{ color: t.sub, fontSize: 15, lineHeight: 25 }}>{locked ? '🔒 この級の解除が必要です' : r.item.summary || 'タップして説明を読む'}</Text>
             </Pressable>;
           })}
-        </View>
+        </>
       ) : props.fav ? (
         /* お気に入り：章をまたいで登録済みだけを章見出し付きで一覧 */
         <>
