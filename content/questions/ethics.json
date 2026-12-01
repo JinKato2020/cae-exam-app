@@ -63,12 +63,16 @@
           "3": "倫理の自律性と法の強制力を同一にする。",
           "4": "法が倫理を不要にすると考える。"
         },
-        "sha256": "493219535266eda3005e3145e973b1aaefc46c9d302acdaed64aaf806670f3c8"
+        "sha256": "1509e654ce29e6f359af5d5ff142067a577bb47d6a3ce55515f2acf01c989122"
       },
       "answerSummary": "正解②：倫理と法は行動の規範で、モラルと常識などの意識に支えられ、倫理と法は互いに補い合う。",
       "figureImage": "solid2_review_13_1_after",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "ethics-law-basics",
+        "engineer-and-society"
       ]
     },
     {
@@ -94,7 +98,11 @@
       "role": "primary",
       "figure": "none",
       "relatedFormulas": [
-        "no-falsification"
+        "ethics-law-basics",
+        "engineer-and-society",
+        "no-distortion-of-facts",
+        "honest-error-report",
+        "fix-input-and-report"
       ],
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
@@ -116,7 +124,7 @@
           "2": "顧客の指示があれば虚偽の材料データも許されるとする。",
           "4": "根拠のない変更を隠して提出する。"
         },
-        "sha256": "94adc2a4921250382464b922562cac68f4543f8a4ffbd6fed428fb94206da626"
+        "sha256": "06232d9e22e14fb65c9ccb85ae5f1be5401cdec563b2ca3c8d64766449d25cff"
       },
       "answerSummary": "正解③：根拠のない変更と隠蔽には応じず、実際の条件の結果と改善・追加検討案を示す。",
       "officialQuestionItems": [
@@ -146,7 +154,8 @@
       "role": "primary",
       "figure": "none",
       "relatedFormulas": [
-        "ip-confidentiality"
+        "software-license-copy",
+        "software-copy-is-theft"
       ],
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
@@ -168,7 +177,7 @@
           "3": "同一社内なら明記された契約が無関係とする。",
           "4": "バックアップを全PCでの利用権と取り違える。"
         },
-        "sha256": "b0a9b28277232b3782842e8b5066f65e769870f065f59ad8c5e923131965a74e"
+        "sha256": "9ceb70fabe932c29a4aec074fb7bf1d090680d73c21e36800ca6f6a79974d851"
       },
       "answerSummary": "正解①：指定条件を超えるので、許可や適切なライセンスを得て利用する。",
       "officialQuestionItems": [
@@ -198,7 +207,8 @@
       "role": "primary",
       "figure": "none",
       "relatedFormulas": [
-        "ip-confidentiality"
+        "software-license-copy",
+        "software-copy-is-theft"
       ],
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
@@ -220,7 +230,7 @@
           "2": "本人が操作しても、会社PCへの複製・業務利用の制限は変わりません。",
           "4": "社内の了承だけで、製品側の許諾範囲を変更することはできません。"
         },
-        "sha256": "3f54e5ade97d4c304dffcc629b26c8d27fea83bb7408643f3a1ef1a1a38ef98b"
+        "sha256": "88588df51f57fd6d6488c536201eef8cc872c41e8d7f2ae93f67e7d646851b1a"
       },
       "answerSummary": "正解③：会社での複製・業務利用に必要な許可かライセンスを、利用前に取得する。",
       "officialQuestionItems": [
@@ -250,7 +260,9 @@
       "role": "primary",
       "figure": "none",
       "relatedFormulas": [
-        "ip-confidentiality"
+        "information-security",
+        "confidentiality-duty",
+        "confidential-data-route"
       ],
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
@@ -272,7 +284,7 @@
           "2": "機密を承認なく公開URLへ置く。",
           "3": "許諾のない改変版を第三者配布する。"
         },
-        "sha256": "b7984b1ee62172081221ca2153c63a1d49024c7ffd1dd711b50e198d2a9a3d33"
+        "sha256": "09c842839aa7fdf39c923ca9b1d0a012ef0b24fce1c7da28b90e094cc59f523e"
       },
       "answerSummary": "正解④：許された範囲でバックアップを作り、安全に保管する。",
       "officialQuestionItems": [
@@ -302,7 +314,9 @@
       "role": "primary",
       "figure": "helpful",
       "relatedFormulas": [
-        "ip-confidentiality"
+        "information-security",
+        "confidentiality-duty",
+        "confidential-data-route"
       ],
       "figureExempt": false,
       "figureImage": "s2f13_13_6",
@@ -327,7 +341,7 @@
           "2": "途中結果を部署間で開示してしまう。",
           "4": "業務の統一や中止を決める権限を取り違える。"
         },
-        "sha256": "552a877be74643b91fae99692f8b86573edb417818d0ccaac46636b6fb6aab9d"
+        "sha256": "77fab445940eb30641a82b67fbd767c32468eda8b221d9cb3575af00f1eb2967"
       },
       "answerSummary": "正解③。共有を許された情報で重複を知らせ、顧客社内で調整してもらいます。",
       "preFigures": [
@@ -382,11 +396,17 @@
           "2": "実績や費用の虚偽記載で帳尻を合わせる。",
           "3": "固定額を精算条項なしで自動的に原価へ変更するとする。"
         },
-        "sha256": "8ec66fc31c9d147cb712e9d799aa4a7fd178d88de748afe327e4d84b4b39c346"
+        "sha256": "5b72e7502c0532b21c07b195004454864c824d930bca6cbffeecb47d8a58ec94"
       },
       "answerSummary": "正解④：契約条件に沿って請求し、実績や費用の説明を求められたら事実を伝える。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "ethics-law-basics",
+        "contract-price-honesty",
+        "honest-error-report",
+        "relative-judgement-tips"
       ]
     },
     {
@@ -412,7 +432,12 @@
       "role": "primary",
       "figure": "none",
       "relatedFormulas": [
-        "whistleblowing"
+        "ethics-law-basics",
+        "engineer-and-society",
+        "no-distortion-of-facts",
+        "contract-price-honesty",
+        "honest-error-report",
+        "fix-input-and-report"
       ],
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
@@ -434,7 +459,7 @@
           "3": "何が誤り、どの判断に影響するかを説明しなければ、旧版の利用を止められません。",
           "4": "参考値でも判断に使われ得るので、契約外という理由で誤りを放置できません。"
         },
-        "sha256": "ed80bfdcfb593d4b2be15b3ef9e3d2006641c014c6f39154fa147c78d3ccad01"
+        "sha256": "5073c4ed748b59ad202ae08c98a75b4add1c8e80b91e49aee9e1e0225cf7f696"
       },
       "answerSummary": "正解①：誤りと利用上の影響を先に連絡し、再計算・検証した訂正版を報告する。",
       "officialQuestionItems": [
@@ -464,8 +489,10 @@
       "role": "primary",
       "figure": "none",
       "relatedFormulas": [
-        "ip-confidentiality",
-        "conflict-of-interest"
+        "confidentiality-duty",
+        "evaluation-criteria-secret",
+        "confidential-data-route",
+        "relative-judgement-tips"
       ],
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
@@ -487,7 +514,7 @@
           "3": "一般的な知識と、利用を許可されていない固有の非公開基準は別です。",
           "4": "同じA社からの依頼でも、今回の範囲と利用権限を確認する必要があります。"
         },
-        "sha256": "cd40727693ce0f88a2000f069308314d5cf63c65bdac11ed667eeb3cbeef350d"
+        "sha256": "3352dca8822f9dbc5b9f6984362f2d68815ece42a18f7eeeeb51b7a5f46ae3d8"
       },
       "answerSummary": "正解②：許可のない非公開基準は使わず、必要なら利用権限と追加業務を相談する。",
       "officialQuestionItems": [
@@ -536,11 +563,16 @@
           "3": "達成保証がないことと、経緯の確認や協議が不要になることは別です。",
           "4": "本問は就業を対象とする契約で、未達から自動的な全額返金は導けません。"
         },
-        "sha256": "446ba5439eda547ef13605010a52b88d0af3ecec7145aff572cc651434918f56"
+        "sha256": "6ac2c4f3ea81c02e30d58fb374fdc7042b8ad2e63a46545ad99577460a1850af"
       },
       "answerSummary": "正解①：契約上の役割と実際の指示・作業経緯を整理し、関係者と対応を協議する。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "contract-price-honesty",
+        "honest-error-report",
+        "dispatch-command-authority"
       ]
     },
     {
@@ -566,8 +598,12 @@
       "role": "primary",
       "figure": "required",
       "relatedFormulas": [
-        "verification-duty",
-        "whistleblowing"
+        "ethics-law-basics",
+        "engineer-and-society",
+        "no-distortion-of-facts",
+        "honest-error-report",
+        "fix-input-and-report",
+        "evaluation-criteria-secret"
       ],
       "figureExempt": false,
       "preFigureImage": "s2Before13_11",
@@ -579,7 +615,7 @@
           "2": "Eはどんな解析でも応力に無関係なので修正しない",
           "3": "評価差は常に15%なので口頭連絡だけにする"
         },
-        "sha256": "e060e77d67c2c924e27bd533d95237a2d87b91dd35749ead4ebbe906b47c47c0"
+        "sha256": "c32a6d886193eec1393acf19a4d76ee00c26c4d96350889ff30b725db9e2f8ad"
       },
       "easyExplanation": [
         {
@@ -615,15 +651,15 @@
       "topic": "社外秘データの正規ルート入手",
       "type": "mc",
       "difficulty": 2,
-      "question": "必要な機密設計基準の正式提供が遅れ、納期へ影響しそうである。非公開資料を使う権限と納期の両方を守るには、資料入手の遅れが分かった時点でどう対応すべきか。",
+      "question": "A社はB社から受託した設計評価に、B社の社外秘の設計基準が必要になった。B社の実務担当者は提供を了承したが、資料が届かないまま連絡が取れなくなり、納期に間に合わないおそれが出てきた。A社が取るべき対応として最も妥当なのはどれか。",
       "choices": [
-        "提供が遅れた責任は相手にあるので、納期の直前までは連絡せずデータ到着を待つ",
-        "正規の窓口へ提供を依頼し、版・用途・利用範囲と納期への影響を確認する",
-        "同じ設計分野なら使えると考え、出所と利用権限が不明な古い私的メモで代用する",
-        "急ぎの業務であることを友人へ伝え、正式な担当者の了承を待たずにデータを入手する"
+        "契約窓口に納期への影響を伝え、B社の関係部署に資料の正式な提供を働きかけてもらう",
+        "提供は了承済みなので、B社に派遣中の同僚に社内端末から資料を取り出して送ってもらう",
+        "以前B社で働いたときのノートに基準値があったので、その値を使って評価結果を報告する",
+        "提供が遅れたのはB社の事情なので、資料が届くまで追加の連絡をせず待つ"
       ],
-      "answer": 2,
-      "explanation": "【基礎】機密の設計基準は、権限ある窓口から正式に提供を受け、その案件に適用する版・用途・利用範囲を確認して扱います。\n【考え方】権限ある窓口へ提供を依頼し、版・用途・利用範囲を確認し、納期影響も早めに共有するとした選択肢2が正解です。\n【ポイント】最新版が出ていても案件へ適用する版が指定されることがあり、暫定計算をする場合は仮定と未確認事項を明示して確定結果と混同しません。\n【引っかけ】①は、納期への影響を早めに共有しなければ、作業や予定を調整できません。 ③は、古いメモの版・出所・利用権限が不明では、今回使える基準か確認できません。 ④は、急ぎでも、機密データを無断の経路で入手してよいとはなりません。",
+      "answer": 1,
+      "explanation": "【基礎】社外秘の資料は、提供の了承に加え、誰がどの方法で渡すかも資料を持つ会社の承認が必要です。\n【考え方】元の担当者と連絡が取れないので、契約窓口へ納期への影響を伝え、B社の関係部署と調整してもらいます。正解は①です。\n【ポイント】契約窓口には必要な資料と期限を伝えます。資料が間に合わない場合の対応も、先に相談しておきます。\n【引っかけ】② 資料の提供に同意を得ていても、派遣中の同僚が端末から取り出して社外へ送る方法には、別途B社の了承が必要です。 ③ 以前に知った社外秘の基準値を、自分のノートから今回の仕事へ無断で流用することはできません。 ④ 納期に影響することを早めに伝えれば、提供時期や間に合わない場合の対応を相談できます。",
       "hasMath": false,
       "origin": "original",
       "reviewed": true,
@@ -631,31 +667,33 @@
       "role": "primary",
       "figure": "none",
       "relatedFormulas": [
-        "ip-confidentiality"
+        "information-security",
+        "confidentiality-duty",
+        "confidential-data-route"
       ],
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "easyExplanation": [
         {
-          "title": "正式な窓口へ依頼し、納期への影響を早めに伝えます",
-          "body": "必要な機密設計基準が来ないからといって、無断の入手方法へ切り替えるのは適切ではありません。②のように権限ある窓口へ提供を依頼し、版・用途・利用範囲を確認します。納期へ影響しそうな事実も早く共有し、作業の順序や予定を相談します。データを待つことと、何も連絡しないことは同じではありません。予定に影響する条件を早めに共有すれば、先に進められる作業や提供予定を調整できます。納期を守りたい気持ちだけで、機密の入手経路を無断で変えません。"
+          "title": "契約窓口に、必要な資料と納期を伝えます",
+          "body": "B社は資料の提供を了承していますが、渡す予定だった担当者と連絡が取れません。そこで①のように、契約窓口へ資料が必要な理由と納期への影響を伝え、B社の関係部署に正式な提供を依頼してもらいます。窓口が資料の中身を知らなくても、提供できる部署と調整できます。間に合わない場合にどう進めるかも、先に相談します。"
         },
         {
-          "title": "他の選択肢は、権限か業務連絡が欠けています",
-          "body": "①は、納期への影響を早めに共有しなければ、作業や予定を調整できません。 ③は、古いメモの版・出所・利用権限が不明では、今回使える基準か確認できません。 ④は、急ぎでも、機密データを無断の経路で入手してよいとはなりません。"
+          "title": "提供の了承と、持ち出す経路の了承",
+          "body": "② 資料の提供に同意を得ていても、派遣中の同僚が端末から取り出して社外へ送る方法には、別途B社の了承が必要です。\n\n③ 以前に知った社外秘の基準値を、自分のノートから今回の仕事へ無断で流用することはできません。\n\n④ 納期に影響することを早めに伝えれば、提供時期や間に合わない場合の対応を相談できます。"
         }
       ],
       "editorialReview": {
-        "officialPoint": "社外秘データの正規ルート入手：機密データの正式な入手",
-        "alignment": "保存済み固体2級第13章の問題・解説を参照し、現アプリの条件と各肢に対応する新規詳解を作成。公式例とアプリ例の数値を混ぜず、必要な計算と判断理由を確認。",
+        "officialPoint": "社外秘資料の提供遅延時に、契約窓口を通じて正式な提供と納期を調整する",
+        "alignment": "日本機械学会の2026年7月公表の正誤表（第10版6刷から7刷）を反映。実務担当者と連絡が取れない条件と契約窓口を使う①を設定し、②〜④も訂正後の公式の判断に対応。",
         "distractorMisconceptions": {
-          "1": "納期への影響を早めに共有しなければ、作業や予定を調整できません。",
-          "3": "古いメモの版・出所・利用権限が不明では、今回使える基準か確認できません。",
-          "4": "急ぎでも、機密データを無断の経路で入手してよいとはなりません。"
+          "2": "資料の提供に同意を得ていても、派遣中の同僚が端末から取り出して社外へ送る方法には、別途B社の了承が必要です。",
+          "3": "以前に知った社外秘の基準値を、自分のノートから今回の仕事へ無断で流用することはできません。",
+          "4": "納期に影響することを早めに伝えれば、提供時期や間に合わない場合の対応を相談できます。"
         },
-        "sha256": "385d13da8f051cd5ac9ac51a14d9cb8d42042d1e5572334fffb2165441480023"
+        "sha256": "791554e7bb18a76dfe9dd5cf8e1f4a81a7ff2149cc48ed0d3eb7f646ed1fb369"
       },
-      "answerSummary": "正解②：正規の窓口へ提供を依頼し、版・用途・利用範囲と納期への影響を確認する。",
+      "answerSummary": "正解①。契約窓口に納期への影響を伝え、B社内で資料の正式な提供を調整してもらいます。",
       "officialQuestionItems": [
         "main"
       ]

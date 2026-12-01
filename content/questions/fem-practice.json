@@ -35,6 +35,7 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "shape-function-basic",
         "isoparametric"
       ],
       "figureImage": "f5IsoConcept",
@@ -72,7 +73,7 @@
           "3": "共通の局所座標で定義する性質を誤りとする",
           "4": "一次と二次の存在を否定する"
         },
-        "sha256": "0496c759b847465af08b3790ee1a4004413b5ab8ae2f9f14100ae1bd449a8c8b"
+        "sha256": "b074aa1cee0ce9546d502dc0ca33d2687ba929e44537fbc8fc1378804462bedd"
       },
       "answerSummary": "正解は②です。位置と変位に同じ形状関数を使うことが定義です。「必ず二次以上」という②が誤りです。",
       "officialQuestionItems": [
@@ -102,6 +103,7 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "shape-function-basic",
         "isoparametric"
       ],
       "figureImage": "f5IsoSuperSub",
@@ -135,7 +137,7 @@
           "3": "座標側が高い場合と低い場合を逆にする",
           "4": "節点数の一致だけで同一補間と判定する"
         },
-        "sha256": "1704eab14f6075ec74fceefa8b7c0247cd8da37de857e64dd428b00d84adaee3"
+        "sha256": "3a47b8404204e5673e5ae7aa70e33488fe590124c08aa70b80d8912f3122adef"
       },
       "answerSummary": "正解は②です。座標と変位の補間が同じならアイソ、座標の次数が高ければスーパー、低ければサブです。",
       "officialQuestionItems": [
@@ -165,6 +167,7 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "shape-function-basic",
         "shape-func-4node",
         "higher-order"
       ],
@@ -199,7 +202,7 @@
           "3": "節点値が異なっても定数補間とする",
           "4": "Q8を三次ラグランジュとする"
         },
-        "sha256": "060b09bc6ed2e307a4d00c893b959d872c570a1a42d074039929e7a87b458011"
+        "sha256": "b0ac52ead997436cda778d7fc44be21d0fa3ef1509dde1dfb534a2c0fc33a338"
       },
       "answerSummary": "Q4の補間：Q4は双一次です。\nQ8の補間：Q8は二次セレンディピティです。",
       "sharedQuestion": "四隅に節点を持つ四辺形要素Q4と、各辺の中央にも節点を持つQ8を考えます。標準的な各要素で、節点の値から内部の値をどう補間するかを答えてください。",
@@ -320,8 +323,10 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "shape-function-basic",
         "isoparametric",
-        "shape-func-4node"
+        "shape-func-4node",
+        "jacobian"
       ],
       "figureImage": "f5QuadTriCoord",
       "figureHint": "四辺形の局所座標と三角形の面積座標を区別します。",
@@ -354,7 +359,7 @@
           "3": "正常な要素の一対一対応を否定する",
           "4": "同じ形状関数の使用を誤りとする"
         },
-        "sha256": "0194d8403a5bc173d39384ddf1000e09a0bd6b94f156fd9cfc2e91ed9b33e2a3"
+        "sha256": "6791b1f25bd890306dfb7ab7c78afd38e3803cbcd6ac02e2d6a1f36aec1139b7"
       },
       "answerSummary": "正解は①です。三角形の面積座標と、四辺形の正規化された局所座標を混同した①が誤りです。",
       "officialQuestionItems": [
@@ -384,8 +389,10 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "shape-function-basic",
         "isoparametric",
-        "shape-func-4node"
+        "shape-func-4node",
+        "jacobian"
       ],
       "figureImage": "f5CoordMap",
       "figureHint": "局所の点(0.5,0)と、全体の点(45,30)mmは同じ点です。",
@@ -398,7 +405,7 @@
           "3": "形状関数を二乗して重みを変える",
           "4": "節点座標を形状関数で割る"
         },
-        "sha256": "583d5d897fc4ff4f52ab34dd3365bf12719ef4b74fb3139e69d55e11c27f316f"
+        "sha256": "9dc8c4bd3e42bbfffa63f58672e8f0dc48ad6745ff5cecb00012c4723b4662e1"
       },
       "easyExplanation": [
         {
@@ -570,8 +577,8 @@
       "reviewed": true,
       "relatedFormulas": [
         "shape-func-4node",
-        "higher-order",
-        "isoparametric"
+        "deformation-modes",
+        "higher-order"
       ],
       "figureImage": "f5BendLimit",
       "figureHint": "純曲げの曲線と、Q4が表せる変位の項を対応させます。",
@@ -584,7 +591,7 @@
           "2": "y方向の一次変位が表せないとする",
           "3": "一次のせん断変位が表せないとする"
         },
-        "sha256": "20064634c9b4e03bdaa741b9b8c0685440f278baccacc33c563dc7ff6ab5e5b2"
+        "sha256": "8e1b4387685f55ee43e2590f2ed212a34116d5ce20174337ca7bfea88e14a1bb"
       },
       "easyExplanation": [
         {
@@ -811,8 +818,7 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
-        "shape-func-4node",
-        "higher-order"
+        "deformation-modes"
       ],
       "figureImage": "f5Incompatible",
       "figureHint": "付加変位を使っても、要素内で消去して全体へ渡せます。",
@@ -825,7 +831,7 @@
           "2": "節点での一致と辺全体の適合性を混同する",
           "3": "要素内での追加変数の消去を否定する"
         },
-        "sha256": "2fc942c5b28cef60a14db1c699a8c7b52921d76b4605fbad70cd6055e8ad0ab9"
+        "sha256": "db46c1d8117505c3a295a23b4ab1687f0f89aa71fe2459a518783e0f3ea92252"
       },
       "easyExplanation": [
         {
@@ -948,6 +954,7 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "shape-function-basic",
         "higher-order"
       ],
       "figureImage": "f5DispStrainOrder",
@@ -981,7 +988,7 @@
           "3": "二次式の微分を定数とする",
           "4": "補間できている変位のひずみを0とする"
         },
-        "sha256": "cd35c6ecbb9962bbe2c02a675d7a60dbc247deb14df6d24f67274e018b99f47e"
+        "sha256": "5556e500359cb0fa5da8c023845f0157cd2ae5af98f492fce9b118c476b4a97f"
       },
       "answerSummary": "正解は①です。変位を位置で微分するとひずみです。$u=ax^2$なら$\\varepsilon_x=2ax$となります。",
       "officialQuestionItems": [
@@ -1086,6 +1093,7 @@
       "officialRef": "問5-12",
       "role": "primary",
       "relatedFormulas": [
+        "pressure-nodal",
         "body-force"
       ],
       "preFigureImage": null,
@@ -1117,7 +1125,7 @@
           "2": "各部分へ働く遠心力を表面力とする",
           "3": "指定された等価分布モデルを元の表面圧力と混同する"
         },
-        "sha256": "6d506a9533562166911b6c51beb3171a967a6a487c25047c2c45a5a84901044f"
+        "sha256": "a5e65497677b186a0b962fdade68b9bd1f2a12fea8070611d3eda9db0aec2671"
       },
       "answerSummary": "正解は④です。圧力は面に作用する表面力です。重力など、物体内部に分布して扱う物体力と区別します。",
       "officialQuestionItems": [
@@ -1147,7 +1155,8 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
-        "body-force"
+        "body-force",
+        "dead-load"
       ],
       "figureImage": "f5DeadLoad",
       "figureHint": "変形しても向きが変わらない死荷重と、向きが追随する荷重を比べます。",
@@ -1180,7 +1189,7 @@
           "3": "時間変化する移動力を一定荷重とする",
           "4": "変位依存のばね力を一定荷重とする"
         },
-        "sha256": "92449a4cd698d57ac095d7d542c1e3cd28c15a08d992516fb477ab9e7ba2b751"
+        "sha256": "5ef94d0c7f275c8ec443847bb4c4ddba3b7a345e40d44432a283588a3b90b579"
       },
       "answerSummary": "正解は①です。死荷重は、変形によって大きさや全体座標での向きが変わらない荷重です。",
       "officialQuestionItems": [
@@ -1364,7 +1373,8 @@
       "officialRef": "問5-15",
       "role": "primary",
       "relatedFormulas": [
-        "bc-types"
+        "bc-types",
+        "displacement-bc-processing"
       ],
       "preFigureImage": null,
       "easyExplanation": [
@@ -1395,7 +1405,7 @@
           "2": "未知数処理と節点そのものの削除を混同する",
           "3": "材料を硬くすることで変位指定を代用する"
         },
-        "sha256": "21e37faaff91af63b46c4c4f70a4f8b8360d1b7d6c601aa3d05e375a41b8a991"
+        "sha256": "a53ab302168087eddf04d0a5d9afa86ac39eda056856c2d19deb6da5341b577d"
       },
       "answerSummary": "正解は④です。既知変位に対応する自由度を未知数から除き、未指定の変位を解きます。節点そのものを消すのではありません。",
       "officialQuestionItems": [
@@ -1425,7 +1435,8 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
-        "bc-types"
+        "bc-types",
+        "displacement-bc-processing"
       ],
       "figureImage": "f5DirichletValue",
       "figureHint": "変位を0以外に指定することもできます。",
@@ -1458,7 +1469,7 @@
           "2": "表面力指定と変位指定を混同する",
           "4": "一つの変位成分で全剛体運動が除けるとする"
         },
-        "sha256": "90d539c03849ef41d8f226a544b47c928cfd44372fa79698fe8a78da21915a33"
+        "sha256": "f4266675f09e03308073dc745f8bc033c0d57a11d72e13eec3eb17d2c79cc8f2"
       },
       "answerSummary": "正解は③です。変位の指定値は0に限りません。剛体運動を止めつつ、実際の支持条件を表します。",
       "officialQuestionItems": [
@@ -1618,7 +1629,8 @@
       "role": "primary",
       "relatedFormulas": [
         "bc-types",
-        "assembly"
+        "displacement-bc-processing",
+        "fem-algorithm"
       ],
       "easyExplanation": [
         {
@@ -1656,7 +1668,7 @@
           "3": "非零の既知変位の影響を捨てる",
           "4": "逆行列でなく元の剛性を掛ける"
         },
-        "sha256": "c43d9e4c9c207d6ee27e32672f909d1b7f81ac07e0446ac735765b6b75ba8548"
+        "sha256": "7fae471c2574cdfef4badeabfe3d807bb4250bc5047c457807c75d984535edaa"
       },
       "answerSummary": "正解は①です。既知変位の項を右辺へ移し、$\\boldsymbol\\delta_\\alpha=\\mathbf K_{\\alpha\\alpha}^{-1}(\\mathbf F_\\alpha-\\mathbf K_{\\alpha\\beta}\\boldsymbol\\delta_\\beta)$ とします。",
       "preFigures": [
@@ -1696,7 +1708,8 @@
       "role": "primary",
       "relatedFormulas": [
         "bc-types",
-        "assembly"
+        "displacement-bc-processing",
+        "fem-algorithm"
       ],
       "easyExplanation": [
         {
@@ -1734,7 +1747,7 @@
           "2": "既知変位項の移項符号を逆にする",
           "3": "未知自由度と異なる行と列を取り出す"
         },
-        "sha256": "68c58b314a78519b394f5b2942aa66b63ddc14ccb900e4161d5e885f2d57c953"
+        "sha256": "86fbe95676d61856f30caca511fe16db8ef12f6a72179fd26d7d53c1b89766e3"
       },
       "answerSummary": "正解は④です。$u_2=2,u_3=0$を代入すると、未知の$u_1,u_4$に対する右辺は$(14,2)^{\\mathsf T}$となります。",
       "preFigures": [
@@ -1770,6 +1783,8 @@
       "officialRef": "問5-21",
       "role": "primary",
       "relatedFormulas": [
+        "pressure-nodal",
+        "body-force",
         "bc-types"
       ],
       "figureImage": "f5NeumannLoad",
@@ -1803,7 +1818,7 @@
           "3": "載荷方向の変位を固定する",
           "4": "荷重自由度を方程式から削除する"
         },
-        "sha256": "eeb34199eef8769feaf4a474a1f4378a272ac43c683a8e97ea370ee5bd288593"
+        "sha256": "5ed6501ac978f54febf620535b6d63c1a4235f6defd3520fba54cfe0613b3d9e"
       },
       "answerSummary": "正解は①です。微小変形の線形解析では、荷重を加える操作は右辺への加算です。剛性行列を変更する操作ではありません。",
       "officialQuestionItems": [
@@ -1833,8 +1848,8 @@
       "officialRef": "問5-22",
       "role": "primary",
       "relatedFormulas": [
-        "thermal-strain-vector",
-        "thermal-stress"
+        "thermal-stress",
+        "thermal-strain-vector"
       ],
       "easyExplanation": [
         {
@@ -1862,7 +1877,7 @@
           "2": "熱ひずみの換算に比熱を選ぶ",
           "4": "温度が既知なのに熱伝導率を選ぶ"
         },
-        "sha256": "c04d099944bc3fdb9165b00e532612402e0adb34a45df28292d187bf790d4034"
+        "sha256": "4fcf23d60df90b143ecfd72bdf59242ecc012d73947fa5dc01fe26d6a006ab9f"
       },
       "answerSummary": "正解は③です。温度差から自由な伸び縮みを求めるには、線膨張係数が必要です。",
       "officialQuestionItems": [
@@ -1892,6 +1907,7 @@
       "officialRef": "問5-23",
       "role": "primary",
       "relatedFormulas": [
+        "thermal-stress",
         "thermal-strain-vector"
       ],
       "figureImage": "f5ThermalStrainFree",
@@ -1929,7 +1945,7 @@
           "3": "一様熱膨張にせん断ひずみも生じるとする",
           "4": "二方向にひずみを半分ずつ配る"
         },
-        "sha256": "fcf315e50f5f834d9d99e61f465028bfeb67b0b047f5568d4582b40a6fa4a9eb"
+        "sha256": "bb56d3987b367547d335c27a851cd6168f854f55b9a74a90cb1051752ad8866b"
       },
       "answerSummary": "x方向の熱ひずみ：$\\varepsilon_x^{\\mathrm{th}}=6\\times10^{-4}$です。\ny方向の熱ひずみ：$\\varepsilon_y^{\\mathrm{th}}=6\\times10^{-4}$です。\n熱せん断ひずみ：熱せん断ひずみは0です。",
       "officialQuestionItems": [
@@ -2122,7 +2138,7 @@
           "3": "三次元変形を平面ひずみだけで表す",
           "4": "体積内の応力を軸力だけのトラスで表す"
         },
-        "sha256": "6741392de338cf07be5aeb5a444b36f91df92e2a8b3c5e57d182d1c8b9bd64b5"
+        "sha256": "db99759b50cca0651543f8f774db3f98368d45ad826d890eb1ff2fbfe59c8528"
       },
       "answerSummary": "正解は①です。厚さ方向にも応力や変形が変化する厚肉部材は、三次元ソリッド要素で扱います。",
       "preFigures": [
@@ -2133,6 +2149,11 @@
       ],
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "thermal-strain-vector",
+        "plane-stress-strain-D",
+        "element-selection"
       ]
     },
     {
@@ -2188,11 +2209,16 @@
           "2": "面外ひずみを0として反りを求める",
           "3": "長方形板へ回転対称を仮定する"
         },
-        "sha256": "c32cc0b77ad06865b2e564647e9f41db6cd7f49ab25108ca3108c42c558f2736"
+        "sha256": "b2c855f6e823274cb5da294183a119beaeb8be5a046efebd649ab6c4e6bce5bf"
       },
       "answerSummary": "正解は④です。接着層を含む厚さ方向の状態まで求める設定では、各層を三次元ソリッド要素で表します。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "thermal-strain-vector",
+        "plane-stress-strain-D",
+        "element-selection"
       ]
     },
     {
@@ -2445,8 +2471,8 @@
       "officialRef": "問5-29",
       "role": "primary",
       "relatedFormulas": [
-        "assembly",
-        "bc-types"
+        "displacement-bc-processing",
+        "fem-algorithm"
       ],
       "figureImage": "f5SolveFlow",
       "figureHint": "各処理で何を作り、何を次へ渡すかをたどります。",
@@ -2459,7 +2485,7 @@
           "2": "変位の求解前に応力を出発点とする",
           "3": "要素剛性より前に組立と求解を行う"
         },
-        "sha256": "ea76f3afb02f913b4499dfc80eca511828de8187afa7e84294e9136e63943bf2"
+        "sha256": "9c80442f7b71f8021454c0e37d5f25d2bd066ebc6519749b3d79b4d5baebb61b"
       },
       "easyExplanation": [
         {

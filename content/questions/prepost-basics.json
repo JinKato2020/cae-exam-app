@@ -260,7 +260,8 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
-        "mesh-gradient-rule"
+        "mesh-gradient-rule",
+        "mesh-transition"
       ],
       "hasMath": false,
       "easyExplanation": [
@@ -291,7 +292,7 @@
           "3": "集中部を粗くする",
           "4": "拘束の有無だけで分割を限定"
         },
-        "sha256": "26d927f6b726eafefabeb3deeead7826fc31934db427305b27e657b9ec1800ed"
+        "sha256": "12eaf5b4e0655e6a3675ff610291fce325c54cff510b8d8c0a262b890edffa11"
       },
       "answerSummary": "正解は②です。応力やひずみの変化が急な場所を細かくし、評価点の値が安定するか確かめます。",
       "officialQuestionItems": [
@@ -323,6 +324,7 @@
       "reviewed": true,
       "relatedFormulas": [
         "mesh-gradient-rule",
+        "stress-concentration-mesh",
         "mesh-transition"
       ],
       "hasMath": false,
@@ -350,7 +352,7 @@
           "3": "拘束箇所だけへ限定",
           "4": "集中部を避ける"
         },
-        "sha256": "fab314c3d707fba6ef91bb543654209c89d2b102abc339f2b031e8e873b1287e"
+        "sha256": "6311c491efe24fc866baabccf687c46a233fe775e12e74fc1d101b9fe0f77e68"
       },
       "answerSummary": "正解は①です。孔や切欠きの周りの急な応力変化へ対応します。",
       "officialQuestionItems": [
@@ -383,6 +385,7 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "mesh-gradient-rule",
         "stress-concentration-mesh"
       ],
       "easyExplanation": [
@@ -413,7 +416,7 @@
           "2": "遠方のみを細分",
           "4": "空の孔内部を材料として分割"
         },
-        "sha256": "f16c5fbafa3e4b3bc7264d6019c69a9026e57a62304a7b34e12105584ab7b4d3"
+        "sha256": "481c1174beed285c518e44069aeb5dae821867fc02f05c18900fef4aaf7cd64c"
       },
       "answerSummary": "正解は③です。y軸上の上下の穴縁を重点化し、平面応力です。",
       "preFigures": [
@@ -452,8 +455,9 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
-        "beam-thickness-division",
-        "stress-concentration-mesh"
+        "mesh-gradient-rule",
+        "stress-concentration-mesh",
+        "beam-thickness-division"
       ],
       "editorialReview": {
         "officialPoint": "穴周辺の細分に加え、曲げを表す断面高さ方向にも要素を配置する。",
@@ -463,7 +467,7 @@
           "2": "長手方向の細分で断面高さ方向の不足を補えるという混同",
           "3": "穴の局所応力を固定端の細分だけで評価する誤り"
         },
-        "sha256": "9cd647f84cf5f55d900dec0d3804e81320c1014f38eab86f284fbeaa18f62a93"
+        "sha256": "554318eca6fb64419ef453a84e20a127439c04071475139564e946492a53cd28"
       },
       "easyExplanation": [
         {
@@ -522,6 +526,7 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "mesh-gradient-rule",
         "stress-concentration-mesh"
       ],
       "easyExplanation": [
@@ -548,7 +553,7 @@
           "3": "一様サイズを精度の保証と誤認",
           "4": "有限半径をゼロへ変える"
         },
-        "sha256": "fc4165a77a111013a542280b1a367dde132754d1a5a93e36774036aaf153b776"
+        "sha256": "bcc8caae5d742f031dbe9e05ebc65159a58f0f94c9cf2bbba112215144134ff6"
       },
       "answerSummary": "正解は②です。有限の先端半径を残して、周囲を細分します。",
       "preFigures": [
@@ -587,6 +592,7 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "mesh-gradient-rule",
         "stress-concentration-mesh"
       ],
       "easyExplanation": [
@@ -613,7 +619,7 @@
           "3": "対称条件が欠ける",
           "4": "接触域でなく中央だけ細分"
         },
-        "sha256": "da3aedc1ac19691a3ca0b34f5d0c4fbb10dbbeeb279766897548cf07766bc5bb"
+        "sha256": "8bb08fc43d773ed3b46014b4cd59b34bd52ab1431b7eeb972e6a4ecd5eb75115"
       },
       "answerSummary": "正解は①です。対称条件付きの四分の一で、接触域を細かくします。",
       "preFigures": [
@@ -651,6 +657,7 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "mesh-gradient-rule",
         "hot-spot-stress"
       ],
       "editorialReview": {
@@ -661,7 +668,7 @@
           "2": "評価点に節点があれば、途中の応力分布も十分に分かると考える",
           "4": "計算量と評価の目的を考えず、最小寸法なら最適だと考える"
         },
-        "sha256": "0f128e40d8dd8c930438d4942c825db1017f850b6b88228b09c2423f1081331f"
+        "sha256": "23c250dff72a4387cd6aeef44effe051825237cfbeb6dcc100e30f539684cd10"
       },
       "easyExplanation": [
         {
@@ -787,7 +794,8 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
-        "quad-shape-quality"
+        "quad-shape-quality",
+        "aspect-ratio"
       ],
       "easyExplanation": [
         {
@@ -813,7 +821,7 @@
           "3": "面積だけでスキューを判定",
           "4": "対角長だけでスキューを判定"
         },
-        "sha256": "bbfff733698d6fa071f50e8681f506e18aa06cde763776e73fadd6bd36a87b76"
+        "sha256": "d643d9d0f046653fe85fbf2f2dfdcbe1a4a7921b52080ba76793f638a18b6e91"
       },
       "answerSummary": "正解は①です。対辺の中点を結ぶ線が直角へ近い形です。",
       "preFigures": [
@@ -852,7 +860,8 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
-        "quad-shape-quality"
+        "quad-shape-quality",
+        "aspect-ratio"
       ],
       "easyExplanation": [
         {
@@ -882,7 +891,7 @@
           "3": "上下幅を無視して高さのみで判定",
           "4": "角度180近傍のつぶれを推奨"
         },
-        "sha256": "26b1b722056147cf98cca96cedfd8df2b1122e2a5dcbe32874f20affede72e89"
+        "sha256": "8919c0849d0094cea606f9578a40825a5422af7520d24704db15f5ecf03c2d9d"
       },
       "answerSummary": "正解は②です。対角線でできる二三角形の面積比を見ます。",
       "preFigures": [
@@ -918,7 +927,9 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
-        "quad-shape-quality"
+        "quad-shape-quality",
+        "aspect-ratio",
+        "neg-jacobian"
       ],
       "preFigureImage": "s2Before10_15",
       "editorialReview": {
@@ -929,7 +940,7 @@
           "2": "BとCは上辺長さが異なるため、形のゆがみを比較できない。",
           "3": "CとDでは、斜めに偏ったDの方が望ましい。"
         },
-        "sha256": "7cbca78a341e8297e0aaa4bef90f9b0e9c3349309aadb625e6dcb5d199563221"
+        "sha256": "596a805831e8ba42bbb2c02db15da50e27f1ae444f22cfac43cbb3951553ff56"
       },
       "easyExplanation": [
         {
@@ -979,8 +990,10 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "quad-shape-quality",
+        "aspect-ratio",
         "neg-jacobian",
-        "aspect-ratio"
+        "gauss-integration"
       ],
       "easyExplanation": [
         {
@@ -1006,7 +1019,7 @@
           "2": "スキューは形状指標",
           "3": "アスペクト比は形状指標"
         },
-        "sha256": "6883808fc961d1a68c725b857d491f5c97187f9ac14722022e99d74450e50539"
+        "sha256": "ea1f6fe3a7b0af1fae82b799f3875802f7d9df3a7b931f227641c62bee4dc31f"
       },
       "answerSummary": "正解は④です。数値積分の次数は、形状品質の指標そのものではありません。",
       "officialQuestionItems": [
@@ -1094,7 +1107,8 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
-        "mapping-method"
+        "mapping-method",
+        "sweeping-method"
       ],
       "preFigureImage": "s2Before10_18",
       "editorialReview": {
@@ -1105,7 +1119,7 @@
           "2": "誤答候補の取り違え：同じ領域のまま、要素の次数だけを一次から二次に変える。",
           "4": "誤答候補の取り違え：失敗した単一領域のまま、要素番号だけを振り直す。"
         },
-        "sha256": "b42c3991149e31bd9dfb804d038d8daa891c9a86a7e5147cfffe19fc96299b30"
+        "sha256": "523fc30fb89716f1557827791dafd795daad2b864aaa3a237493471ae7f3bfdc"
       },
       "easyExplanation": [
         {
@@ -1165,6 +1179,7 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "mapping-method",
         "sweeping-method"
       ],
       "preFigureImage": "s2Before10_19",
@@ -1176,7 +1191,7 @@
           "3": "誤答候補の取り違え：外表面だけを四辺形で分割し、内部の層を作る操作は省く。",
           "4": "誤答候補の取り違え：ソース面と反対面を別々に分割し、両面の節点の対応は設けない。"
         },
-        "sha256": "cd5486a544cc35ee3d3fad0a018d889e788284f64e40bcb14f0797a741de2b3d"
+        "sha256": "2f1dec5297c16b81979c93f4dff6c6b497b6e0328fa92a8b1d6a2470e1afce59"
       },
       "easyExplanation": [
         {
@@ -1238,7 +1253,8 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
-        "delaunay-method"
+        "delaunay-method",
+        "advancing-front"
       ],
       "easyExplanation": [
         {
@@ -1284,7 +1300,7 @@
           "2": "三次元の基本要素を六面体と取り違える。",
           "4": "角度の指定だけで局所要素寸法が決まると考える。"
         },
-        "sha256": "1d62cd3d181c7b3a98f51e942b0d14bc3bb615975f9dadcc27f46391e23c3e52"
+        "sha256": "189fd93491810c0815580840c74eebf425b11fd5ca6495700f6c4d8bde1a51f8"
       },
       "answerSummary": "③。穴の周りを細かくするなど、場所ごとに要素サイズを指定して四面体メッシュを作れます。",
       "officialQuestionItems": [
@@ -1314,7 +1330,8 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
-        "cad-format-iges"
+        "cad-format-iges",
+        "cad-format-others"
       ],
       "easyExplanation": [
         {
@@ -1334,7 +1351,7 @@
           "2": "CAD形状でなく画像形式",
           "4": "IGESでなく別の交換仕様"
         },
-        "sha256": "70d0629e73048ccefcb1d0eb4d163a8d9a9d181b3941ea213fc248bbb8f9d14d"
+        "sha256": "51ac45d51b39db3bbfe308f670dbc452b14cda3ec2f12f002953544d5233bd09"
       },
       "answerSummary": "正解は③です。CAD交換の中間形式IGESです。",
       "officialQuestionItems": [
@@ -1417,7 +1434,8 @@
       "reviewed": true,
       "relatedFormulas": [
         "cad-format-iges",
-        "pdq-tolerance"
+        "pdq-tolerance",
+        "healing-terms"
       ],
       "easyExplanation": [
         {
@@ -1443,7 +1461,7 @@
           "2": "2次元のみと限定",
           "3": "特定一社のみと限定"
         },
-        "sha256": "b38eadb5488a9f85554d0ccbb36199cf6ce3cc64b1a718faff2b8df7148bd683"
+        "sha256": "68adf8392e0f816918020df6c91827fe2d33aa4bb99d519e848c36d6aa44acf5"
       },
       "answerSummary": "正解は④です。実装と許容値の違いを考え、形と単位を確認します。",
       "officialQuestionItems": [
@@ -1473,7 +1491,8 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
-        "parametric-design"
+        "parametric-design",
+        "assembly-topology"
       ],
       "easyExplanation": [
         {
@@ -1493,7 +1512,7 @@
           "3": "解析の応力積分と混同",
           "4": "三角形変換だけと限定"
         },
-        "sha256": "57eb0110bdab23f5ad4332ae99e154d1cc53833c87bed85dcdd2eda8e2ed14f6"
+        "sha256": "fe171fce8808f63db1d45103acc2de5298313e7fad897dca09f53c8a4c260fa2"
       },
       "answerSummary": "正解は①です。寸法や拘束に従って形状を更新します。",
       "officialQuestionItems": [
@@ -1722,6 +1741,7 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "pdq-tolerance",
         "healing-terms"
       ],
       "easyExplanation": [
@@ -1748,7 +1768,7 @@
           "2": "応力平均と形状修復を混同",
           "3": "メッシュの位置修正と形状修復を混同"
         },
-        "sha256": "8b6b0412bd200d5e7bf36ba67b11933e3fb6cc2ea16b4aa55aaee7ac52367f9c"
+        "sha256": "7eec6c7ab686e4a837931f7b5eb7e5dc41461f51351aa2a453c4a9f00f59ceab"
       },
       "answerSummary": "正解は④です。形状データの不具合を直すヒーリングです。",
       "officialQuestionItems": [
@@ -1778,6 +1798,7 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "parametric-design",
         "assembly-topology"
       ],
       "editorialReview": {
@@ -1788,7 +1809,7 @@
           "2": "配置を拘束する条件という正しい記述を誤りと判断する",
           "4": "位置関係と形状のつながりを区別する正しい記述を誤りと判断する"
         },
-        "sha256": "5b9cac0f68cce92c17ba14ab107d04f24c2f307bb9218b92190d6b0f034686bc"
+        "sha256": "56aae8e56b00a06f97fbf2f3132b1a3ac11bab174d56cad8153f37bbeb274b75"
       },
       "easyExplanation": [
         {
@@ -1840,7 +1861,9 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
-        "output-quantities"
+        "output-quantities",
+        "brittle-ductile-failure",
+        "contour-cautions"
       ],
       "easyExplanation": [
         {
@@ -1860,7 +1883,7 @@
           "3": "物理量とファイル名等を混ぜる",
           "4": "単位名や目的を数値場と混同"
         },
-        "sha256": "153e01a88d7f18c747c44def1c4df331fd3532e29b0cba88f905cdcdcc73c5da"
+        "sha256": "a52db8a79e4ce02e83f33925883eba56a12c123eee396ec8670183071569c1ab"
       },
       "answerSummary": "正解は①です。応力の成分・ミーゼス・主応力・変位です。",
       "officialQuestionItems": [
@@ -1892,8 +1915,9 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "output-quantities",
         "brittle-ductile-failure",
-        "output-quantities"
+        "contour-vector-reading"
       ],
       "easyExplanation": [
         {
@@ -1943,7 +1967,7 @@
           "2": "局所のひずみだけで、部品の移動や干渉を判断する",
           "4": "面内変位だけで、面外の干渉を判断する"
         },
-        "sha256": "47e0a85db84414de13c55bf89a97587172e82e13c099f3246091013102f79ba3"
+        "sha256": "7bb8d1c4c9c950900136c65e83aba1bd219eb49748c2b29c0a6a0f3e8bee8f84"
       },
       "answerSummary": "正解は③です。初期降伏はミーゼス応力を一軸引張試験の値と比べ、引張りで開く面を調べるときは最大主応力の値と向きを見ます。",
       "officialQuestionItems": [
@@ -1975,6 +1999,7 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "gauss-integration",
         "stress-evaluation"
       ],
       "easyExplanation": [
@@ -2015,7 +2040,7 @@
           "3": "外挿で誤差増加の場合は適切",
           "4": "平均化が差を隠す場合は適切"
         },
-        "sha256": "3f75c604f0641b694f00b9aaa788d2301e346dac172aad3460f27818f71701c2"
+        "sha256": "f2293d84d24a30fee0bb7795d9c408992d302393714c5f546ad036c7a61a7630"
       },
       "answerSummary": "②。積分点が節点より多いとは限りません。例えば通常の4節点四辺形要素では、積分点も4点です。",
       "officialQuestionItems": [
@@ -2047,7 +2072,8 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
-        "stress-evaluation"
+        "stress-evaluation",
+        "contour-cautions"
       ],
       "easyExplanation": [
         {
@@ -2077,7 +2103,7 @@
           "2": "変位を応力と同値にする",
           "3": "積分点値から境界の厳密連続を保証"
         },
-        "sha256": "8dcb5586eea6a09f72217ee3bd1f565aeccdd2eff81637e5cc81cd23eadc0fb9"
+        "sha256": "77c1d3aa2e644c6df600436f5318a565e75190ee39ba31c6848217da3eb263fd"
       },
       "answerSummary": "正解は④です。計算した応力へ、外挿や補間を施して描画します。",
       "officialQuestionItems": [
@@ -2109,7 +2135,8 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
-        "shading-methods"
+        "shading-methods",
+        "depth-buffer"
       ],
       "easyExplanation": [
         {
@@ -2145,7 +2172,7 @@
           "3": "スムーズな陰影を隠線処理と混同する",
           "4": "画素ごとの奥行き判断だけで速さと画質が決まるとする"
         },
-        "sha256": "38f0ebc54735cc3c2869377b4e780251ca6616f3b2e09c3b52c05452d7b07913"
+        "sha256": "aab1759fad0a0db0013c55f17c24a0cd8c7cef0af67088540bf3a01afa0935ea"
       },
       "answerSummary": "②。フラットシェーディングは、面の向きから明るさを決め、一枚の面を同じ明るさで塗ります。",
       "officialQuestionItems": [
@@ -2175,6 +2202,7 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "depth-buffer",
         "visualization-order"
       ],
       "easyExplanation": [
@@ -2201,7 +2229,7 @@
           "3": "画像を作り終えてから、描画に使う外面を取り出しています。",
           "4": "手前に隠れる部分を判定する前に、画像を完成させています。"
         },
-        "sha256": "1ad463a865bc53c10278a8fdccaf7d1978aa509060f441f5092353a1261deada"
+        "sha256": "ce1998a61b6662710ac1d256579ea4497992e832f978ae4fecf4916e726617e2"
       },
       "answerSummary": "②。外側の面を取り出し、見る向きを決めてから、その向きで見える部分を画像にします。",
       "officialQuestionItems": [
@@ -2233,8 +2261,9 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "stress-evaluation",
         "visualization-order",
-        "stress-evaluation"
+        "contour-cautions"
       ],
       "easyExplanation": [
         {
@@ -2260,7 +2289,7 @@
           "2": "切断情報を作る前に断面の最終画像を作れるとする誤解。",
           "4": "補間先の位置を決める前に値を補間する順序の誤解。"
         },
-        "sha256": "f8d4b0e11d39194d1654c2005cd1ad072dcbef01d132b2ffd8ab5d4c05cd57a9"
+        "sha256": "8a52926f85a5de3e704d5dfc8d94948673ab5a74148b98ccb80fddb76245fcd3"
       },
       "answerSummary": "③。切る面を決め、交差する要素から断面の形を作り、交点の値を求めます。",
       "officialQuestionItems": [
@@ -2295,7 +2324,8 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
-        "contour-vector-reading"
+        "output-quantities",
+        "contour-cautions"
       ],
       "easyExplanation": [
         {
@@ -2321,7 +2351,7 @@
           "3": "一様引張と面外曲げを混同",
           "4": "固定端条件に反する剛体移動"
         },
-        "sha256": "588483a61f8acf4d6c86dd617615cf6b08c0f49f66ed28eabeadf159c33d83fc"
+        "sha256": "dc98ca69b97ae9f287b1a0e16921cc083686223f34935a3bc96708b776ce0fd3"
       },
       "answerSummary": "正解は①です。z方向変位の大きさが最も妥当です。",
       "preFigures": [
@@ -2360,6 +2390,8 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "output-quantities",
+        "brittle-ductile-failure",
         "contour-vector-reading"
       ],
       "easyExplanation": [
@@ -2394,7 +2426,7 @@
           "2": "スカラーと方向を混同",
           "3": "応力成分の方向を同一とする"
         },
-        "sha256": "059b761a0a8e2fe74a1cd5900f899a4c24e5f86fc686b24a9cb9fb0bcd9c6841"
+        "sha256": "9585c40dead558057e8eadf05ee035efe795c4cc70745b49e5bd8afdc7d83c00"
       },
       "answerSummary": "④。自由表面に垂直な主応力は0です。面内の100 MPaと40 MPaがともに引張りなので、0が最小主応力になります。",
       "preFigures": [
@@ -2433,6 +2465,8 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "output-quantities",
+        "brittle-ductile-failure",
         "contour-vector-reading"
       ],
       "easyExplanation": [
@@ -2459,7 +2493,7 @@
           "3": "主方向一定と保証",
           "4": "方向変化から応力0と断定"
         },
-        "sha256": "4fe17b65efdfb9cd90e39977115fd34dccbc572f0943ed5fca3dd02c462e876f"
+        "sha256": "a465adcc5c5df9bfb4a506e2f533e1021b9e369f56c32019a2d17d575b16d9c0"
       },
       "answerSummary": "正解は②です。最大となる成分がxからyへ入れ替わります。",
       "preFigures": [
@@ -2496,6 +2530,7 @@
       "origin": "original",
       "reviewed": true,
       "relatedFormulas": [
+        "output-quantities",
         "contour-cautions"
       ],
       "preFigureImage": "s2Before10_40",
@@ -2507,7 +2542,7 @@
           "2": "誤答候補の取り違え：自由端だけ集中",
           "4": "誤答候補の取り違え：正負が交互に変わる"
         },
-        "sha256": "e6897bf1547d9c6eaaa93ebe8c61d7bba6e7592f5c49189e03b790d23a190352"
+        "sha256": "a27669a475a000adfaadbd7745826c7de4fe62c4117575b5a63efaf6dcdafe9b"
       },
       "easyExplanation": [
         {

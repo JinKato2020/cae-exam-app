@@ -68,11 +68,17 @@
           "3": "解析の用途を破損後だけに限る",
           "4": "全ての実験を必ず置換できるとする"
         },
-        "sha256": "d1e470d2264ce6be805e8c3b98cba8c63ca95d2b706f1746cc3b1c627cabc10f"
+        "sha256": "db2a448a9a82e651d3442a4febfc346ef9e1a541726b148a430cb80d95d9ed13"
       },
       "answerSummary": "正解は①です。解析は、開発の複数の段階で判断を助けます。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "analysis-purpose",
+        "idealization",
+        "simplify",
+        "units"
       ]
     },
     {
@@ -305,8 +311,10 @@
       "officialRef": "問8-5",
       "role": "primary",
       "relatedFormulas": [
-        "element-types",
-        "submodeling"
+        "mesh-refine",
+        "simplify",
+        "submodeling",
+        "element-types"
       ],
       "preFigureImage": "s2Before8_5",
       "figureHint": "回答前：容器胴と低温流体を注入するノズル、肉厚が変化する交差部の拡大断面。胴と交差部の要素使い分けを問う。",
@@ -318,7 +326,7 @@
           "3": "局所化だけで薄肉シェルの厚さ方向の近似制約も解消されるとする",
           "4": "局所応力に必要な肉厚変化を省略する"
         },
-        "sha256": "c3e168350bffe183ddb6265ed6f35f925ae8238b5a5f6abfb4bf5856de64477a"
+        "sha256": "2166f85c9d07ee7e76294f5310dc03d2a43c0a854bebfa56a8886f097da8f5d9"
       },
       "easyExplanation": [
         {
@@ -372,8 +380,9 @@
       "officialRef": "問8-6",
       "role": "primary",
       "relatedFormulas": [
-        "axisymmetric",
+        "symmetry",
         "mesh-refine",
+        "axisymmetric",
         "element-types"
       ],
       "preFigureImage": "model8SkirtVesselSetup",
@@ -407,7 +416,7 @@
           "3": "局所評価なのに全体を同じ極小寸法とする",
           "4": "厚肉部の表現をシェルの局所細分化だけで代替する"
         },
-        "sha256": "3e81eddac8983d3614fa44b9ad46ca3352103db7a61b1f03888a821bcf4a14e5"
+        "sha256": "c89c23ac59f9a0a35d6deebc8e90afd3cfb5858d6579c655bcff68d8666d1148"
       },
       "answerSummary": "正解は②です。軸対称ソリッドで、取付け部を重点的に細分します。",
       "preFigures": [
@@ -443,7 +452,10 @@
       "officialRef": "問8-7",
       "role": "primary",
       "relatedFormulas": [
-        "axisymmetric"
+        "idealization",
+        "symmetry",
+        "axisymmetric",
+        "element-types"
       ],
       "preFigureImage": "model8LNGTankSetup",
       "figureImage": "model8LNGTank",
@@ -476,7 +488,7 @@
           "2": "利用可能な軸対称性を使わず全周立体モデルとする",
           "4": "断面モデルで済む問題を一ラジアンの立体で扱う"
         },
-        "sha256": "8d9490520681a0d8ee930f5f94b4925c5c6c38f77ffe0ea0f6624aa94d65dad3"
+        "sha256": "f3863fb9a8d28e294c584866f3786c5181c0707a0193cf65a7572116cd4a223d"
       },
       "answerSummary": "正解は③です。厚肉を持つr-z断面を軸対称ソリッドで表します。",
       "preFigures": [
@@ -512,6 +524,8 @@
       "officialRef": "問8-8",
       "role": "primary",
       "relatedFormulas": [
+        "idealization",
+        "symmetry",
         "axisymmetric"
       ],
       "preFigureImage": "model8DumbbellSetup",
@@ -545,7 +559,7 @@
           "2": "丸棒を厚さのない平板の平面応力とする",
           "3": "対称性があっても全周三次元だけが可能とする"
         },
-        "sha256": "afafdf5fa7db251a718d08022668816625023e48d6ec6b9a7240472c297371e3"
+        "sha256": "e45453418d12f0620d18eb0a54859409900c84f6bdbe0e08d9200b020149b5a5"
       },
       "answerSummary": "正解は④です。丸棒の断面を軸対称ソリッドで解きます。",
       "preFigures": [
@@ -581,6 +595,7 @@
       "officialRef": "問8-9",
       "role": "primary",
       "relatedFormulas": [
+        "idealization",
         "plane-stress-strain"
       ],
       "preFigureImage": "model8PlateHoleSetup",
@@ -614,7 +629,7 @@
           "3": "円孔があるだけで荷重と全形状も軸対称とする",
           "4": "利用できる平面応力近似を使わず立体化する"
         },
-        "sha256": "baa8ad07c8bd366eadb76179c1bfa75ea0ba71677fdb6bcfed95d6052550f02d"
+        "sha256": "877d48c6fa9ac8f713f912295c90445c0fad3f366c3056bcd805ceb68ad81ab1"
       },
       "answerSummary": "正解は①です。薄板の面内応力には平面応力要素です。",
       "preFigures": [
@@ -650,6 +665,9 @@
       "officialRef": "問8-10",
       "role": "primary",
       "relatedFormulas": [
+        "mesh-refine",
+        "simplify",
+        "submodeling",
         "axisymmetric",
         "element-types"
       ],
@@ -684,7 +702,7 @@
           "3": "軸対称シェルで離散した接触と根元を扱う",
           "4": "局所の厚さ内部の応力を一般シェルだけで評価する"
         },
-        "sha256": "7bcaeed2ad70ccebc8d0e5107f57bf69145e7bb8024a0ef39f17433003608a79"
+        "sha256": "5d00238f56489debc8978eeb4556fc497fe35fd69aa92895d190983470fe45a9"
       },
       "answerSummary": "正解は②です。ボルト周りの局所形状を三次元で残します。",
       "preFigures": [
@@ -720,8 +738,9 @@
       "officialRef": "問8-11",
       "role": "primary",
       "relatedFormulas": [
+        "element-types",
         "beam-truss-formulation",
-        "element-types"
+        "beam-kinematics"
       ],
       "preFigureImage": "model8TowerSetup",
       "figureImage": "model8Tower",
@@ -754,7 +773,7 @@
           "2": "曲げを伝える柱と横材をトラスにする",
           "4": "斜材をモーメントも伝える配管要素にする"
         },
-        "sha256": "c712c7adcca71abbb5e58f61c03dac4dd51bbc2c6546879c59c6b6f024c4416a"
+        "sha256": "d1e52ec1a2482ad5a868c4707bd2822da551763e2ee60f1505ba4c1ed2e026b2"
       },
       "answerSummary": "正解は③です。曲げを負担する部材ははり、軸力だけの斜材はトラスです。",
       "preFigures": [
@@ -790,6 +809,7 @@
       "officialRef": "問8-12",
       "role": "primary",
       "relatedFormulas": [
+        "idealization",
         "plane-stress-strain"
       ],
       "preFigureImage": "model8TunnelSetup",
@@ -823,7 +843,7 @@
           "2": "長手のひずみ拘束を応力0とする",
           "3": "立体の代替表現を横断面の標準二次元要素と混同する"
         },
-        "sha256": "0c9b0e7a45d2d3723fbfdf0a18e8e47cd1d582ef59ce48b796b2a830a34d0aa1"
+        "sha256": "6d7074afcc8d905a73ab5c1e09327faed1b8cb917eba87d7ef012a71fb69b6ad"
       },
       "answerSummary": "正解は④です。長手方向のひずみを0とする平面ひずみです。",
       "preFigures": [
@@ -859,6 +879,8 @@
       "officialRef": "問8-13",
       "role": "primary",
       "relatedFormulas": [
+        "idealization",
+        "simplify",
         "element-types"
       ],
       "preFigureImage": "model8HookSetup",
@@ -892,7 +914,7 @@
           "3": "円形の厚い断面を平面応力へ置換する",
           "4": "曲がった立体を平面ひずみへ置換する"
         },
-        "sha256": "6816025a7fc5440b3641e6afcbd6612e73b100dd76d64f5de2e9e74d8c37d388"
+        "sha256": "fc966bfd80c91bcf791657b350f7412de01323260670fb614274ac169c026fc6"
       },
       "answerSummary": "正解は①です。太い曲がったフックの局所応力を立体で扱います。",
       "preFigures": [
@@ -929,7 +951,7 @@
       "role": "primary",
       "relatedFormulas": [
         "element-types",
-        "beam-truss-formulation"
+        "beam-kinematics"
       ],
       "preFigureImage": "model8ChannelBeamSetup",
       "figureImage": "model8ChannelBeam",
@@ -962,7 +984,7 @@
           "3": "ねじりを平面ひずみだけで扱う",
           "4": "ねじりを平面応力だけで扱う"
         },
-        "sha256": "545b6b7638bf7cd796522e3eb15719f84a6416e4df5550456167e3e9e4143f5a"
+        "sha256": "8ad765ed88a87dec4daf7a5eab8b3a20f2ad714808574bc6cd8922722d9d6ca2"
       },
       "answerSummary": "正解は②です。反りを含む局所の軸ひずみを三次元で評価します。",
       "preFigures": [
@@ -998,8 +1020,8 @@
       "officialRef": "問8-15",
       "role": "primary",
       "relatedFormulas": [
-        "nonaxisym-fourier",
-        "axisymmetric"
+        "axisymmetric",
+        "nonaxisym-fourier"
       ],
       "preFigureImage": "model8SiloSetup",
       "figureImage": "model8Silo",
@@ -1012,7 +1034,7 @@
           "2": "対応要素があるのに過度な全周立体細分化を選ぶ",
           "4": "回転体の周方向作用を平面応力板へ置き換える"
         },
-        "sha256": "ac8177148ac85a20551da315b2737f9589f2daab2d87c229f926cb42d695004c"
+        "sha256": "a09fd43e0a13f0d64399955c7ba199d5aca414ca1f0dee6974afb818640fe357"
       },
       "easyExplanation": [
         {
@@ -1237,6 +1259,8 @@
       "officialRef": "問8-18",
       "role": "primary",
       "relatedFormulas": [
+        "units",
+        "plane-stress-strain",
         "d-matrix"
       ],
       "easyExplanation": [
@@ -1271,7 +1295,7 @@
           "3": "平面ひずみの3行3列を三次元に使う",
           "4": "材料係数を含まない単位行列を材料則とする"
         },
-        "sha256": "a6920bdd809f9c29b227eab66dcc341b967191ae41d1b0d04d06d4ae711c3dc9"
+        "sha256": "0cab07b162bf864f615d15f1a452a3e771074f013a113af50fb902dc46016b17"
       },
       "answerSummary": "正解は②です。六つの応力に、六つのひずみが対応します。",
       "officialQuestionItems": [
@@ -1303,8 +1327,8 @@
       "officialRef": "問8-19",
       "role": "primary",
       "relatedFormulas": [
-        "d-matrix",
-        "plane-stress-strain"
+        "plane-stress-strain",
+        "d-matrix"
       ],
       "easyExplanation": [
         {
@@ -1334,7 +1358,7 @@
           "2": "平面応力のDを平面ひずみへ使う",
           "4": "変形しても応力が全て0の材料とする"
         },
-        "sha256": "7d95787e21e5f417306d3475cf3d8724552bb8dd08059ae1ddc00b9f450924b9"
+        "sha256": "25e8b9e2c04b04e1b2243daf1fdd66069ec63001ce1154800857fc225419ec97"
       },
       "answerSummary": "正解は③です。まず面外ひずみ0から、面外応力を求めます。",
       "officialQuestionItems": [
@@ -1364,8 +1388,8 @@
       "officialRef": "問8-20",
       "role": "primary",
       "relatedFormulas": [
-        "d-matrix",
-        "plane-stress-strain"
+        "plane-stress-strain",
+        "d-matrix"
       ],
       "easyExplanation": [
         {
@@ -1389,7 +1413,7 @@
           "2": "せん断の柔らかさの係数をDの前係数とする",
           "3": "分母の1+νを落とす"
         },
-        "sha256": "dd711619369bd67afdcf7788e9393946b271bb30aeb3663b65cb0b56dafa1c50"
+        "sha256": "61ef3f8d3d778ce4aab058cc133f6981dc2cb12b7d2db06c79235610f43ea6c7"
       },
       "answerSummary": "正解は④です。せん断の一成分からCを取り出せます。",
       "officialQuestionItems": [
@@ -1492,6 +1516,7 @@
       "officialRef": "問8-22",
       "role": "primary",
       "relatedFormulas": [
+        "units",
         "beam-truss-formulation"
       ],
       "easyExplanation": [
@@ -1530,7 +1555,7 @@
           "3": "局所軸方向と直交方向を交換する",
           "4": "両端変位の差でなく和に力を比例させる"
         },
-        "sha256": "c26098776ad17bdc62737019b7e22386b3bbb4dae6509822c343b48376d9de78"
+        "sha256": "1f5c72de3b1c6d427f42dd3304b1f0b5bf6b5bbf9a1a9854ffdc4d5c52b2002d"
       },
       "answerSummary": "正解は②です。軸方向だけが、微小な伸びへ抵抗します。",
       "preFigures": [
@@ -1569,7 +1594,7 @@
       "officialRef": "問8-23",
       "role": "primary",
       "relatedFormulas": [
-        "beam-truss-formulation"
+        "beam-kinematics"
       ],
       "editorialReview": {
         "officialPoint": "Euler–Bernoulliの変位",
@@ -1579,7 +1604,7 @@
           "2": "中立軸からの距離zを落とす",
           "4": "回転角の代わりにたわみ自体をzへ掛ける"
         },
-        "sha256": "a9653e89c5c461f0b77a1dbeec2aad7c9b8bb66d9cccd686b6284d4ba0c53f75"
+        "sha256": "16f019051fa39e34c51d80cb21e8da66ce56db0ab5719d6fedad50dd9f440c8a"
       },
       "easyExplanation": [
         {
@@ -1641,8 +1666,10 @@
       "officialRef": "問8-24",
       "role": "primary",
       "relatedFormulas": [
+        "idealization",
         "plane-stress-strain",
-        "axisymmetric"
+        "axisymmetric",
+        "element-types"
       ],
       "easyExplanation": [
         {
@@ -1672,7 +1699,7 @@
           "2": "軸対称の周方向応力を落とす",
           "3": "異なる面外条件でも解が必ず同じとする"
         },
-        "sha256": "4fdd5febdb522a1bc37f32b7f09e856af5d0f832e79266b3f6e19036fceb7218"
+        "sha256": "92423961fe419815b19cc0bf11a837491b3ff84b1d9db141b0bdc52575ed220f"
       },
       "answerSummary": "正解は④です。平面ひずみはεzを0とし、σzは一般に残ります。",
       "officialQuestionItems": [
@@ -1705,7 +1732,8 @@
       "officialRef": "問8-25",
       "role": "primary",
       "relatedFormulas": [
-        "plane-stress-strain"
+        "plane-stress-strain",
+        "d-matrix"
       ],
       "easyExplanation": [
         {
@@ -1735,7 +1763,7 @@
           "3": "面外拘束によるポアソン効果を無視する",
           "4": "面外拘束をx方向も完全固定とする"
         },
-        "sha256": "49b570d347cba27ff7beb74f9d34dc9f770fbbf9b0c6e304db5aa03e15dab190"
+        "sha256": "0e73edcf40d746d9d213d7cef6eeeace05af18533a2da82561eb7256a6401844"
       },
       "answerSummary": "正解は①です。本来のひずみの1−ν²倍になり、小さくなります。",
       "preFigures": [
@@ -1773,7 +1801,8 @@
       "officialRef": "問8-26",
       "role": "primary",
       "relatedFormulas": [
-        "plane-stress-strain"
+        "plane-stress-strain",
+        "d-matrix"
       ],
       "easyExplanation": [
         {
@@ -1803,7 +1832,7 @@
           "3": "面外応力0の別モデルを選ぶ",
           "4": "モデル名と面外成分の式を混在させる"
         },
-        "sha256": "ca0bc5cbe267593c0f196a840070d2d9f9ad36aa3810b22ee0bf7b1d61a2bb69"
+        "sha256": "22c2fb9e61c6ff768146167e81359ed119391555aa447b331f195f74deb11f94"
       },
       "answerSummary": "モデル名：平面ひずみです。\n面外ひずみ：$\\varepsilon_z=0$です。\n面外応力：面外ひずみが0でも、それを保つ応力は一般に生じます。",
       "sharedQuestion": "厚い等方線形弾性体のz方向の伸縮と面外せん断を無視し、x-y断面で解析する。初期ひずみはなく、ヤング率E、ポアソン比 $0<\\nu<0.5$ とする。モデル名と面外成分をそれぞれ答えてください。",

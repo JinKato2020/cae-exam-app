@@ -34,7 +34,8 @@
       "officialRef": "問3-1",
       "role": "primary",
       "relatedFormulas": [
-        "fourier-law"
+        "fourier-law",
+        "lambda-vs-h"
       ],
       "figure": "helpful",
       "figureImage": "solid2Ch3Review01After",
@@ -79,7 +80,7 @@
           "3": "内部伝導を放射の法則とする",
           "4": "熱容量と温度勾配への比例を混同する"
         },
-        "sha256": "b19983d50d0ad6175ae270245deca97dcc26a266a6cd413ccccb69b635cecccc"
+        "sha256": "4b8dddc996e6f449d2723825040fbef846aa621b35be99993a7a9d7df18f972e"
       },
       "answerSummary": "法則の名称：フーリエ則は、物体内部の温度勾配による熱伝導を表します。\n熱流束の方向：温度が高くなる向きとは逆へ、熱は流れます。",
       "sharedQuestion": "固体内で、単位距離あたりの温度上昇を2倍にすると、単位面積を通る熱の流れも2倍になりました。熱伝導率は正の一定値です。この関係の名称と、温度が $x$ 方向に増す場合の熱流束の向きを答えてください。",
@@ -218,6 +219,7 @@
       "officialRef": "問3-2",
       "role": "primary",
       "relatedFormulas": [
+        "fourier-law",
         "elastic-thermal-analogy"
       ],
       "figureImage": "solid2Ch3Review02After",
@@ -262,7 +264,7 @@
           "2": "材料係数を勾配の位置へ並べる",
           "3": "供給源を最初の未知量とする"
         },
-        "sha256": "008f8ff18a287bacec14364d761ad5a14b7f91530ceaca67d2c6b48ceefdf5dd"
+        "sha256": "a0fb61091b72363dd1412d8d6470e42d00d650b01fa21758268b524e6af8a07f"
       },
       "answerSummary": "変位に対応する量：変位に対応する未知量は温度です。\nひずみに対応する量：ひずみに対応するのは温度勾配です。\n応力に対応する量：応力に対応するのは熱流束です。\n荷重に対応する量：外力に対応する入力源は熱の供給源です。",
       "officialQuestionItems": [
@@ -461,6 +463,8 @@
       "officialRef": "問3-3",
       "role": "primary",
       "relatedFormulas": [
+        "steady-heat-equation",
+        "steady-temp-profiles",
         "thermal-diffusivity"
       ],
       "figureImage": "solid2Ch3Review03After",
@@ -501,7 +505,7 @@
           "2": "時間変化全体を定常解とする",
           "4": "途中に変化があるため最終状態も求められないとする"
         },
-        "sha256": "153a1a3583545d799b85ab4ad330d6489d580feb9f45f6a8e651397ba87b5a08"
+        "sha256": "594b318935c0e24f19985ba47f7a9382ef617e0e81ed0c9458a6ae4eafdcbc2b"
       },
       "answerSummary": "正解は③です。時間が十分経過した後の温度分布です。場所による温度差や熱の流れは残っていても構いません。",
       "officialQuestionItems": [
@@ -612,6 +616,7 @@
       "officialRef": "問3-5",
       "role": "primary",
       "relatedFormulas": [
+        "fourier-law",
         "steady-temp-profiles",
         "thermal-resistance",
         "heat-transfer-rate-resistance"
@@ -660,7 +665,7 @@
           "2": "熱伝導率の大小と傾きの関係を逆にする",
           "3": "厚さと熱伝導率の寄与を同時に反映しない"
         },
-        "sha256": "ef2c0be5f4a177f8c5f536aa62614bb26a06a5529e1aaf2f5e6fcddf041b9953"
+        "sha256": "78b383f9fcc5c12c177f0f004d880c87aed66317bfdae99515670e488d0a5530"
       },
       "answerSummary": "正解は④です。図IIIです。界面の温度は連続し、熱伝導率が小さいB層では傾きがA層の3倍になります。",
       "preFigures": [
@@ -696,8 +701,8 @@
       "officialRef": "問3-6",
       "role": "primary",
       "relatedFormulas": [
-        "heat-boundary-conditions",
-        "fourier-law"
+        "fourier-law",
+        "heat-boundary-conditions"
       ],
       "figureImage": "solid2Ch3Review06After",
       "figureHint": "回答後専用。境界条件と等温線を日本語・規定色で説明。",
@@ -746,7 +751,7 @@
           "2": "等温線と境界の交わり方を逆にする",
           "3": "断熱を温度0とし流束と勾配の係数を落とす"
         },
-        "sha256": "30d6eba41f635a9756921037e7fe079ea1c81e3526826987831a7459cfcccb93"
+        "sha256": "8caaec42d82fba73e6f142f4f800bde4e368f916fa3b5fd49bd6a624c558b971"
       },
       "answerSummary": "正解は④です。温度固定のFは等温線に沿い、断熱境界Dでは等温線が境界に直角になります。Hには指定の流入熱流束を与えます。",
       "preFigures": [
@@ -871,8 +876,8 @@
       "officialRef": "問3-8",
       "role": "primary",
       "relatedFormulas": [
-        "steady-heat-equation",
-        "fourier-law"
+        "fourier-law",
+        "steady-heat-equation"
       ],
       "figureImage": "solid2Ch3Review08After",
       "figureHint": "回答後専用。内部発熱＋熱流束を日本語・規定色で説明。",
@@ -921,7 +926,7 @@
           "2": "内部発熱による傾きの変化を落とす",
           "3": "負の傾きが右ほど急になる条件に反するDを選ぶ"
         },
-        "sha256": "e95af8afe79ffc7fe70e94ed776a2154d6eddb3e90ae8c9e276c6224282b44ab"
+        "sha256": "f322feeb2fc4ca41e6cbd55932304c9bc9a2f0fddd7195101c98491c1983d455"
       },
       "answerSummary": "正解は④です。曲線Cです。内部発熱で熱流束が増すため、温度は右へ行くほど急に下がります。",
       "preFigures": [
@@ -956,6 +961,9 @@
       "officialRef": "問3-9",
       "role": "primary",
       "relatedFormulas": [
+        "fourier-law",
+        "steady-temp-profiles",
+        "thermal-resistance",
         "cylinder-conduction",
         "heat-transfer-rate-resistance"
       ],
@@ -1002,7 +1010,7 @@
           "2": "面積差があると定常熱流量も保存されないとする",
           "4": "外面でなく内面の流束を選ぶ"
         },
-        "sha256": "9dbb55d44de0ed274ea5c3f83cb96e5ff7e6115f7795eb9cfc3d70f7d49e39ac"
+        "sha256": "5812b052f4d340db05f14f2eba470fa2e3be1a2cd42d26af2fc3dd4a85d51c23"
       },
       "answerSummary": "管長1m当たりの熱損失：円筒内外の温度差と対数の半径比から、約55.8 W/mです。\n外表面の熱流束：管長当たりの熱損失を、外周2πbで割ります。",
       "officialQuestionItems": [
@@ -1135,6 +1143,9 @@
       "officialRef": "問3-10",
       "role": "primary",
       "relatedFormulas": [
+        "thermal-resistance",
+        "rate-limiting-resistance",
+        "newton-cooling",
         "overall-heat-transfer",
         "heat-transfer-rate-resistance"
       ],
@@ -1180,7 +1191,7 @@
           "3": "直列の各伝熱係数をそのまま足す",
           "4": "分母に逆数でなく係数の和を入れる"
         },
-        "sha256": "d3f6cbbc5e6c1d3b28b2ffcb42a5c7a24d43cab3f01817f50139d80164479f3b"
+        "sha256": "2bdfc81997a6b85613dc4825607de46633f30658de9b8cca22550813c3ab993c"
       },
       "answerSummary": "正解は①です。$K=1/(1/h_h+t/\\lambda+1/h_c)$ です。高温側の伝達・壁内の伝導・低温側の伝達を足し合わせます。",
       "officialQuestionItems": [
@@ -1210,8 +1221,9 @@
       "officialRef": "問3-11",
       "role": "primary",
       "relatedFormulas": [
-        "overall-heat-transfer",
+        "thermal-resistance",
         "rate-limiting-resistance",
+        "overall-heat-transfer",
         "heat-transfer-rate-resistance"
       ],
       "figureImage": "solid2Ch3Review11After",
@@ -1260,7 +1272,7 @@
           "3": "hの25%増を逆数の25%減とする",
           "4": "板厚項の低下を過大に見積もる"
         },
-        "sha256": "93a556aa3306ce2e8e7057e069d6ecf27bfee0b6afc88116f84f92273be188f9"
+        "sha256": "1c0701a873ddca057b51b71d00b34f3551b0785178dd52aa7101b80cb341dc68"
       },
       "answerSummary": "Kが最大になる案：1/Kの中で支配的な高温側の項を下げる案Aが最も効果的です。\n選んだ案の変更後の値：0.20を1.25で割り、壁と低温側の項を加えます。",
       "officialQuestionItems": [
@@ -1312,8 +1324,8 @@
           ],
           "explanation": "【基礎】1/Kの中で支配的な高温側の項を下げる案Aが最も効果的です。\n【考え方】正解は1です。$q=K\\Delta T$なので温度差が同じなら、$K$が大きいほど多く熱が通ります。$1/K$は三項の和です。最初は$0.20+0.04+0.01=0.25\\,\\mathrm{m^2K/W}$です。\n【ポイント】熱伝達率hの25%増は$h_{\\rm new}=1.25h$です。逆数は$1/h_{\\rm new}=(1/h)/1.25$で、0.8倍、つまり20%減になります。一方、板厚25%減は$t_{\\rm new}=0.75t$なので、$t/\\lambda$も0.75倍です。 hとtでは1/Kの式の中の入り方が逆です。全ての項を一律25%減らすのでなく、何を変更した案かを式へ戻して読みます。\n【引っかけ】2：「案B：板厚を25％減」ではなく、案A：高温側の熱伝達率を25％増です。$q=K\\Delta T$なので温度差が同じなら、$K$が大きいほど多く熱が通ります。$1/K$は三項の和です。最初は$0.20+0.04+0.01=0.25\\,\\mathrm{m^2K/W}$です。",
           "relatedFormulas": [
-            "overall-heat-transfer",
             "rate-limiting-resistance",
+            "overall-heat-transfer",
             "heat-transfer-rate-resistance"
           ],
           "editorialReview": {
@@ -1322,7 +1334,7 @@
             "distractorMisconceptions": {
               "2": "「案B：板厚を25％減」ではなく、案A：高温側の熱伝達率を25％増です。$q=K\\Delta T$なので温度差が同じなら、$K$が大きいほど多く熱が通ります。$1/K$は三項の和です。最初は$0.20+0.04+0.01=0.25\\,\\mathrm{m^2K/W}$です。"
             },
-            "sha256": "d626d088f9f744c55fec1a94d8ff7f35552199dc88d159722987801e2ede068a"
+            "sha256": "a9b9e2fbe36537d368824404a4175cfbd4142749c741d9d093b7317d49f67a95"
           },
           "explanationMode": "guided"
         },
@@ -1367,8 +1379,8 @@
           ],
           "explanation": "【基礎】0.20を1.25で割り、壁と低温側の項を加えます。\n【考え方】正解は1です。案Aでは高温側の項が$0.20/1.25=0.16$です。他の2項は変えないので、$1/K=0.16+0.04+0.01=0.21\\ \\mathrm{m^2K/W}$です。熱伝達率を25％増やす操作を、逆数の項を25％引く操作と取り違えないようにします。\n【ポイント】元の1/Kは0.25です。案Aでは高温側の項が0.20から0.16へ下がり、和の減少は0.04です。案Bは壁項0.04から0.03で0.01減、案Cは低温側0.01から0.008で0.002減です。 どの案でも熱を通しやすくなりますが、最も大きく分母を減らすAがKを最大にします。元々大きい項を改善する方が効きやすいことを、この数値から理解できます。\n【引っかけ】2：「$0.20\\ \\mathrm{m^2K/W}$」ではなく、$0.21\\ \\mathrm{m^2K/W}$です。案Aでは高温側の項が$0.20/1.25=0.16$です。他の2項は変えないので、$1/K=0.16+0.04+0.01=0.21\\ \\mathrm{m^2K/W}$です。熱伝達率を25％増やす操作を、逆数の項を25％引く操作と取り違えないようにします。",
           "relatedFormulas": [
-            "overall-heat-transfer",
             "rate-limiting-resistance",
+            "overall-heat-transfer",
             "heat-transfer-rate-resistance"
           ],
           "editorialReview": {
@@ -1377,7 +1389,7 @@
             "distractorMisconceptions": {
               "2": "「$0.20\\ \\mathrm{m^2K/W}$」ではなく、$0.21\\ \\mathrm{m^2K/W}$です。案Aでは高温側の項が$0.20/1.25=0.16$です。他の2項は変えないので、$1/K=0.16+0.04+0.01=0.21\\ \\mathrm{m^2K/W}$です。熱伝達率を25％増やす操作を、逆数の項を25％引く操作と取り違えないようにします。"
             },
-            "sha256": "cbc4f17976ea313680264247f3433435c24b4725cddab6a6dd18bdea34f3c7a0"
+            "sha256": "7e360494a79cb278f1366fc2fbcb92a50740662aaf47553316fb72d72b8ae598"
           },
           "explanationMode": "guided"
         }
@@ -1406,8 +1418,10 @@
       "officialRef": "問3-12",
       "role": "primary",
       "relatedFormulas": [
-        "overall-heat-transfer",
+        "thermal-resistance",
+        "rate-limiting-resistance",
         "newton-cooling",
+        "overall-heat-transfer",
         "heat-transfer-rate-resistance"
       ],
       "figure": "helpful",
@@ -1422,7 +1436,7 @@
           "3": "四区間のうち一部の温度低下を落とす",
           "4": "壁内の温度低下を落とす"
         },
-        "sha256": "c8f938dbac713ee090e2051d91323b0422160af2eff49c6d209c4967e3e5fa45"
+        "sha256": "36db0a16f104cde1c78d77a2a0f1a2d621b10690bac9a69c63c871090c597110"
       },
       "easyExplanation": [
         {
@@ -1496,8 +1510,8 @@
           ],
           "explanation": "【基礎】2つの表面での熱伝達と、2層の熱伝導を全て含めます。\n【考え方】正解は2です。高温側の熱伝達、Aの伝導、Bの伝導、低温側の熱伝達を順に通ります。同じ熱流束が通るので、$1/K=1/h_1+d_1/\\lambda_1+d_2/\\lambda_2+1/h_2$です。\n【ポイント】$1/K=1/20+0.04/0.4+0.08/0.8+1/5=0.05+0.10+0.10+0.20=0.45\\,\\mathrm{m^2K/W}$です。$q=K(160-20)=140/0.45\\approx311.1\\,\\mathrm{W/m^2}$です。\n【引っかけ】1：「$400\\ \\mathrm{W/m^2}$」ではなく、$311\\ \\mathrm{W/m^2}$です。高温側の熱伝達、Aの伝導、Bの伝導、低温側の熱伝達を順に通ります。同じ熱流束が通るので、$1/K=1/h_1+d_1/\\lambda_1+d_2/\\lambda_2+1/h_2$です。",
           "relatedFormulas": [
-            "overall-heat-transfer",
             "newton-cooling",
+            "overall-heat-transfer",
             "heat-transfer-rate-resistance"
           ],
           "editorialReview": {
@@ -1506,7 +1520,7 @@
             "distractorMisconceptions": {
               "1": "「$400\\ \\mathrm{W/m^2}$」ではなく、$311\\ \\mathrm{W/m^2}$です。高温側の熱伝達、Aの伝導、Bの伝導、低温側の熱伝達を順に通ります。同じ熱流束が通るので、$1/K=1/h_1+d_1/\\lambda_1+d_2/\\lambda_2+1/h_2$です。"
             },
-            "sha256": "3472a51d6a65d8b8f640fb3d57db629c2b4618e32cf1ee1cc4a44fee005bafdf"
+            "sha256": "2d0205e4562a42b030024ba675d121ab5b04c25478a050185f16f02ff4b71bad"
           },
           "explanationMode": "guided"
         },
@@ -1547,8 +1561,8 @@
           ],
           "explanation": "【基礎】外側流体温度20℃に、熱流束÷低温側熱伝達率を加えます。\n【考え方】正解は2です。低温側では$q=h_2(T_s-20)$です。したがって$T_s=20+q/h_2=20+311.1/5\\approx82.2\\,{}^\\circ\\mathrm{C}$です。温度差があるから流体へ熱が出るので、壁表面を20℃にしてはいけません。 熱流束と表面温度が合う②です。\n【ポイント】$q=311.11\\,\\mathrm{W/m^2}$を使うと、高温側の熱伝達で$q/h_1=15.56$K下がるので表面は144.44℃です。Aで$q(0.10)=31.11$K下がり界面は113.33℃、Bでも31.11 K下がり低温側表面は82.22℃です。 最後の熱伝達で$q/h_2=62.22$K下がれば流体20℃へ戻ります。$15.56+31.11+31.11+62.22=140$Kとなり、全体の温度差と整合します。\n【引っかけ】1：「$20\\ {}^\\circ\\mathrm C$」ではなく、$82.2\\ {}^\\circ\\mathrm C$です。低温側では$q=h_2(T_s-20)$です。したがって$T_s=20+q/h_2=20+311.1/5\\approx82.2\\,{}^\\circ\\mathrm{C}$です。温度差があるから流体へ熱が出るので、壁表面を20℃にしてはいけません。 熱流束と表面温度が合う②です。",
           "relatedFormulas": [
-            "overall-heat-transfer",
             "newton-cooling",
+            "overall-heat-transfer",
             "heat-transfer-rate-resistance"
           ],
           "editorialReview": {
@@ -1557,7 +1571,7 @@
             "distractorMisconceptions": {
               "1": "「$20\\ {}^\\circ\\mathrm C$」ではなく、$82.2\\ {}^\\circ\\mathrm C$です。低温側では$q=h_2(T_s-20)$です。したがって$T_s=20+q/h_2=20+311.1/5\\approx82.2\\,{}^\\circ\\mathrm{C}$です。温度差があるから流体へ熱が出るので、壁表面を20℃にしてはいけません。\n\n熱流束と表面温度が合う②です。"
             },
-            "sha256": "ccea75ddbb62dc72ef7440e55de05c5546fd005bef0e79c84d50c67b4e99be40"
+            "sha256": "78345131eae9568f72ca142e870122cf080fa04b4ec9061606fc1d31a017ec33"
           },
           "explanationMode": "guided"
         }
@@ -1589,6 +1603,8 @@
       "officialRef": "問3-13",
       "role": "primary",
       "relatedFormulas": [
+        "fourier-law",
+        "newton-cooling",
         "lambda-vs-h"
       ],
       "easyExplanation": [
@@ -1631,7 +1647,7 @@
           "3": "熱伝導率と熱伝達率の場所を逆にする",
           "4": "断熱性を高い熱伝導率と結び付ける"
         },
-        "sha256": "06bdeacd471416c2ec0690c5b435cc135f161b12ad7ad0f75712a4e1a72ca6e7"
+        "sha256": "07f1e1b69c3223c8d476764fcdae831753ca2467cecfdd1b9f3848a9f48a1197"
       },
       "answerSummary": "正解は①です。金属は一般に、電気も熱もよく伝えます。材料内部の熱伝導率と、表面と流体の間の熱伝達率を区別します。",
       "officialQuestionItems": [
@@ -1662,7 +1678,9 @@
       "role": "primary",
       "relatedFormulas": [
         "newton-cooling",
-        "heat-transfer-rate-resistance"
+        "overall-heat-transfer",
+        "heat-transfer-rate-resistance",
+        "lambda-vs-h"
       ],
       "figureImage": "solid2Ch3Review14After",
       "figureHint": "回答後専用。熱伝達率と温度落差を日本語・規定色で説明。",
@@ -1707,7 +1725,7 @@
           "3": "壁内の直線性または低下量の比を誤る",
           "4": "熱流束一定の条件に合わない温度分布を選ぶ"
         },
-        "sha256": "a78a5ab62adf39ef6ae5d9a1c6ee1e63e9bc0cbfe9908f5c20db396fb359c7d9"
+        "sha256": "b0a564c9afbd5264311411043e079d7af7160bebecbe1ab722c176e5460ad3a5"
       },
       "answerSummary": "正解は①です。図IVです。高温側の熱伝達率が4倍なら、その側の温度降下は低温側の1/4になります。",
       "preFigures": [
@@ -1743,6 +1761,7 @@
       "officialRef": "問3-15",
       "role": "primary",
       "relatedFormulas": [
+        "thermal-resistance",
         "cylinder-conduction",
         "newton-cooling",
         "heat-transfer-rate-resistance"
@@ -1758,7 +1777,7 @@
           "3": "熱伝達率だけを比べ円筒面積を無視する",
           "4": "非零の熱移動でも全区間同じ温度とする"
         },
-        "sha256": "83b2a650ceb78b7a8fb61759ffc5929d00702d8ec2c9767745730bbfccd95f4e"
+        "sha256": "b89ef2162dd2c1c9aa9e190c1790d22eb76876766e4e1cea93b5371da74aab37"
       },
       "easyExplanation": [
         {
@@ -1906,8 +1925,8 @@
       "officialRef": "問3-17",
       "role": "primary",
       "relatedFormulas": [
-        "heat-boundary-conditions",
-        "newton-cooling"
+        "newton-cooling",
+        "heat-boundary-conditions"
       ],
       "easyExplanation": [
         {
@@ -1945,7 +1964,7 @@
           "3": "内面の熱交換を断熱にして切断面へ任意流束を与える",
           "4": "内外流体の条件を交換する"
         },
-        "sha256": "2e9e341d57a8a7be23e1f455e2a0e7e5c653e9bdc57e1a9c9421d633092bf21b"
+        "sha256": "1f39e21c0926f861f5d0e1bb48aac02bcc17816322e2476f74f866979e6ddc90"
       },
       "answerSummary": "内面の条件：内面は高温流体との熱伝達境界です。\n外面の条件：外面は外気との熱伝達境界です。\n軸方向切断面：軸方向切断面は断熱です。",
       "preFigures": [
@@ -1988,8 +2007,8 @@
           ],
           "explanation": "【基礎】内面は高温流体との熱伝達境界です。\n【考え方】正解は1です。流体温度を $T_f$、内壁温度を $T_s$ とすると、壁へ入る熱流束は $h(T_f-T_s)$ です。有限のhでは流体と壁の温度差が必要なので、壁を流体温度へ固定しません。\n【ポイント】内面は高温流体との熱伝達境界です。\n【引っかけ】2：「流体温度と同じ固定温度」ではなく、高温流体との熱伝達境界です。流体温度を $T_f$、内壁温度を $T_s$ とすると、壁へ入る熱流束は $h(T_f-T_s)$ です。有限のhでは流体と壁の温度差が必要なので、壁を流体温度へ固定しません。",
           "relatedFormulas": [
-            "heat-boundary-conditions",
-            "newton-cooling"
+            "newton-cooling",
+            "heat-boundary-conditions"
           ],
           "editorialReview": {
             "officialPoint": "配管の熱境界条件／個別の質問：内面の条件",
@@ -1997,7 +2016,7 @@
             "distractorMisconceptions": {
               "2": "「流体温度と同じ固定温度」ではなく、高温流体との熱伝達境界です。流体温度を $T_f$、内壁温度を $T_s$ とすると、壁へ入る熱流束は $h(T_f-T_s)$ です。有限のhでは流体と壁の温度差が必要なので、壁を流体温度へ固定しません。"
             },
-            "sha256": "f567f80b7e27bcf8b16cc181b49960fa037bb2694b98ca8d2db032596671555f"
+            "sha256": "ecc49c4c051c79f5039adae9ed312ba83184968e024c19d7d8eff1c69edcbff9"
           },
           "explanationMode": "guided"
         },
@@ -2028,8 +2047,8 @@
           ],
           "explanation": "【基礎】外面は外気との熱伝達境界です。\n【考え方】正解は2です。外壁から空気へ熱が出るので $q=h(T_s-T_\\infty)$ とします。外気の温度と熱伝達率を指定し、壁の温度を解析で求めます。断熱にすると必要な放熱を止めてしまいます。\n【ポイント】外面は外気との熱伝達境界です。\n【引っかけ】1：「断熱境界」ではなく、外気との熱伝達境界です。外壁から空気へ熱が出るので $q=h(T_s-T_\\infty)$ とします。外気の温度と熱伝達率を指定し、壁の温度を解析で求めます。断熱にすると必要な放熱を止めてしまいます。",
           "relatedFormulas": [
-            "heat-boundary-conditions",
-            "newton-cooling"
+            "newton-cooling",
+            "heat-boundary-conditions"
           ],
           "editorialReview": {
             "officialPoint": "配管の熱境界条件／個別の質問：外面の条件",
@@ -2037,7 +2056,7 @@
             "distractorMisconceptions": {
               "1": "「断熱境界」ではなく、外気との熱伝達境界です。外壁から空気へ熱が出るので $q=h(T_s-T_\\infty)$ とします。外気の温度と熱伝達率を指定し、壁の温度を解析で求めます。断熱にすると必要な放熱を止めてしまいます。"
             },
-            "sha256": "3e92a01774d145f4e94c5268da0c16e20f0cd2e627bc6224898bc1fe360a4b2c"
+            "sha256": "bbdd1738b7e960dcbf1e42fe91a317ee0415b077810b7d55311eafd883d7d88b"
           },
           "explanationMode": "guided"
         },
@@ -2078,8 +2097,8 @@
           ],
           "explanation": "【基礎】軸方向切断面は断熱です。\n【考え方】正解は2です。軸方向$z$へ進んでも条件が同じで、端部の影響も無視するので$\\partial T/\\partial z=0$です。$q_z=-\\lambda\\,\\partial T/\\partial z=0$となり、軸方向の切断面は断熱です。\n【ポイント】今回軸方向に熱が流れないのは、材料・寸法・流体温度・熱伝達率が一様で、端部の影響から十分離れているためです。配管端や熱源の近くなど、z方向へ温度が変わる状況まで同じ断熱条件を使うと、必要な熱移動を止めてしまいます。 図の切断面に任意の熱を追加せず、設問の一様という前提に対応した条件を使います。\n【引っかけ】1：「一定温度境界」ではなく、断熱境界です。軸方向$z$へ進んでも条件が同じで、端部の影響も無視するので$\\partial T/\\partial z=0$です。$q_z=-\\lambda\\,\\partial T/\\partial z=0$となり、軸方向の切断面は断熱です。",
           "relatedFormulas": [
-            "heat-boundary-conditions",
-            "newton-cooling"
+            "newton-cooling",
+            "heat-boundary-conditions"
           ],
           "editorialReview": {
             "officialPoint": "配管の熱境界条件／個別の質問：軸方向切断面",
@@ -2087,7 +2106,7 @@
             "distractorMisconceptions": {
               "1": "「一定温度境界」ではなく、断熱境界です。軸方向$z$へ進んでも条件が同じで、端部の影響も無視するので$\\partial T/\\partial z=0$です。$q_z=-\\lambda\\,\\partial T/\\partial z=0$となり、軸方向の切断面は断熱です。"
             },
-            "sha256": "1245f90b47762275c4685eddff02b8db6c7c22ef1b470cbaf9a87ad8c2e69bb4"
+            "sha256": "519b8474ec57f2465b79295ad620a2acd45ae81e5bb1ed0961b5f78ece4b1b67"
           },
           "explanationMode": "guided"
         }

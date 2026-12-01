@@ -37,8 +37,9 @@
       "officialRef": "問4-1",
       "role": "primary",
       "relatedFormulas": [
+        "discretization-workflow",
         "shape-function",
-        "discretization-workflow"
+        "boundary-dof"
       ],
       "easyExplanation": [
         {
@@ -64,7 +65,7 @@
           "3": "節点変位から要素内を補間できる。",
           "4": "支配方程式の離散化はFEMの基本である。"
         },
-        "sha256": "08bc995759c1955d9902947c993de24d3889a8926f9a218b39d21a5d9475540b"
+        "sha256": "3dd3187dd85d481a0b8003ad2a6369e11dc60749d7c663a750dd77336d0a991a"
       },
       "answerSummary": "正解①。要素数だけでは必要な記憶容量は決まりません。",
       "officialQuestionItems": [
@@ -96,8 +97,8 @@
       "officialRef": "問4-2",
       "role": "primary",
       "relatedFormulas": [
-        "weighted-residual",
         "discretization-workflow",
+        "weighted-residual",
         "rayleigh-ritz",
         "finite-difference"
       ],
@@ -145,7 +146,7 @@
           "2": "エネルギーから式を作る方法を解法と混同する",
           "4": "差分による微分の置換を離散化から除外する"
         },
-        "sha256": "c237d66603305dfae541e27cae4663a083db07a32077d5c35bef47941afbf2e1"
+        "sha256": "3afe836a6669da133844dd9e4f5b8d3ef3a58939819787d34bf8721951904656"
       },
       "answerSummary": "正解は③です。ガウス・ザイデル法です。これは離散化してできた連立方程式を解く方法で、離散化そのものではありません。",
       "officialQuestionItems": [
@@ -178,7 +179,6 @@
       "role": "primary",
       "relatedFormulas": [
         "weighted-residual",
-        "discretization-workflow",
         "rayleigh-ritz"
       ],
       "easyExplanation": [
@@ -225,7 +225,7 @@
           "3": "元の方程式が不要とする",
           "4": "残差の二乗をガラーキン法の定義とする"
         },
-        "sha256": "cedf87c11d80ba7fb7ea83f2639a80df8a020333214e981770ea7cf954311d8b"
+        "sha256": "043bf423ae0e39a3b063601cf1a80ee64bc2ec223c8042a93ff7bdb45a260a82"
       },
       "answerSummary": "正解は①です。重み付き残差法では近似のずれを重み付き積分で0にします。重みに形状関数を用いるのがガラーキン法です。",
       "officialQuestionItems": [
@@ -521,6 +521,7 @@
       "officialRef": "問4-6",
       "role": "primary",
       "relatedFormulas": [
+        "min-potential",
         "energy-methods",
         "strain-energy"
       ],
@@ -564,7 +565,7 @@
           "3": "補ひずみエネルギーを動的問題だけの量とする",
           "4": "面積比を常に2倍とする"
         },
-        "sha256": "e15e6e70c3ce36718afaa22e79a750f02bbc1263025fccf4acfd43f3ed5168b9"
+        "sha256": "70970f7692d47de5d43d9f6a5e34f5dfe985332a5a44b467166694897fa5dd1e"
       },
       "answerSummary": "線形弾性：原点からの直線が長方形を二つの同面積の三角形へ分けます。\n非線形弾性：二つの和は $\\sigma\\varepsilon$ ですが、曲線は長方形を半分には分けません。",
       "officialQuestionItems": [
@@ -707,9 +708,9 @@
       "officialRef": "問4-7",
       "role": "primary",
       "relatedFormulas": [
+        "rayleigh-ritz",
         "min-potential",
-        "strain-energy",
-        "rayleigh-ritz"
+        "strain-energy"
       ],
       "easyExplanation": [
         {
@@ -755,7 +756,7 @@
           "2": "拘束違反の変位まで候補に入れる",
           "4": "荷重点変位の最大化を平衡条件とする"
         },
-        "sha256": "4b3e1843b583788ce4de2e291c985665d08e6996878ab9e22f824061edc0f6ce"
+        "sha256": "cbab5e38c1d04e337c4d17ec6fee86c55b3d1d87fae86fe1cce28f6010609d83"
       },
       "answerSummary": "正解は③です。保存力のもとで安定な弾性の釣合いを考えると、変位条件を満たす候補の中で全ポテンシャルエネルギーが最小になります。",
       "officialQuestionItems": [
@@ -787,8 +788,9 @@
       "officialRef": "問4-8",
       "role": "primary",
       "relatedFormulas": [
-        "energy-methods",
-        "virtual-work"
+        "force-displacement-method",
+        "virtual-work",
+        "energy-methods"
       ],
       "easyExplanation": [
         {
@@ -826,7 +828,7 @@
           "2": "応力法の未知量と原理を変位法へ交換する",
           "4": "材料定数を主未知量とし変位ひずみ関係を省く"
         },
-        "sha256": "3d91f8c2afafb7aa2336b714136fe7f4240c0a0be0438011736aa821a01dc255"
+        "sha256": "9f7f5d0610ed97aae87ca0ae410898e15e51667c05c0c85ab3e187ab17708ec3"
       },
       "answerSummary": "変位法の未知量：変位法では節点変位を主な未知量とします。\n変位法の原理：変位法には仮想仕事の原理が対応します。\n応力法の未知量：応力法は応力や部材力を主な未知量とします。\n応力法の原理：応力法には補仮想仕事の原理が対応します。",
       "officialQuestionItems": [
@@ -868,8 +870,8 @@
           ],
           "explanation": "【基礎】変位法では節点変位を主な未知量とします。\n【考え方】正解は2です。変位法は、節点がどれだけ動くかを最初に求める方法です。変位からひずみ、材料の式から応力へ進みます。応力法は、応力や部材力などを主な未知量にして組み立てます。\n【ポイント】水平を保つ板を二本の軸ばねで支え、剛性を100、200 N/mm、下向き荷重を300 Nとします。板の変位δを未知量にすれば、二つの力は$100\\delta,200\\delta$です。和を300へ等しくして$\\delta=1$mm、力は100、200 Nです。 これは変位を最初に決める考え方で、変位から各部の力へ進んでいます。\n【引っかけ】1：「要素の応力」ではなく、節点変位です。変位法は、節点がどれだけ動くかを最初に求める方法です。変位からひずみ、材料の式から応力へ進みます。応力法は、応力や部材力などを主な未知量にして組み立てます。",
           "relatedFormulas": [
-            "energy-methods",
-            "virtual-work"
+            "virtual-work",
+            "energy-methods"
           ],
           "editorialReview": {
             "officialPoint": "変位法・応力法と仮想仕事／個別の質問：変位法の未知量",
@@ -877,7 +879,7 @@
             "distractorMisconceptions": {
               "1": "「要素の応力」ではなく、節点変位です。変位法は、節点がどれだけ動くかを最初に求める方法です。変位からひずみ、材料の式から応力へ進みます。応力法は、応力や部材力などを主な未知量にして組み立てます。"
             },
-            "sha256": "b0fd7c836a7afc8d0073876af56baede4e4b3b8117bd8de7f8df21cacf5ebb12"
+            "sha256": "e937ed36797f4c1a7d3fd3b65affc07fc2dc8469d9df6059f0b961c1ca24c0e7"
           },
           "explanationMode": "guided"
         },
@@ -908,8 +910,8 @@
           ],
           "explanation": "【基礎】変位法には仮想仕事の原理が対応します。\n【考え方】正解は1です。拘束に反しない仮想変位を与え、内部と外部の仮想仕事が等しくなる条件から釣合い式を作ります。\n【ポイント】変位法には仮想仕事の原理が対応します。\n【引っかけ】2：「補仮想仕事の原理」ではなく、仮想仕事の原理です。拘束に反しない仮想変位を与え、内部と外部の仮想仕事が等しくなる条件から釣合い式を作ります。",
           "relatedFormulas": [
-            "energy-methods",
-            "virtual-work"
+            "virtual-work",
+            "energy-methods"
           ],
           "editorialReview": {
             "officialPoint": "変位法・応力法と仮想仕事／個別の質問：変位法の原理",
@@ -917,7 +919,7 @@
             "distractorMisconceptions": {
               "2": "「補仮想仕事の原理」ではなく、仮想仕事の原理です。拘束に反しない仮想変位を与え、内部と外部の仮想仕事が等しくなる条件から釣合い式を作ります。"
             },
-            "sha256": "a606565665b6f6f09130792033b3e7861e18d061ec6efe744a64f52503dff0a8"
+            "sha256": "b75479748fae333da05ea133af98751b55b5b06092a10887795912013fcc983a"
           },
           "explanationMode": "guided"
         },
@@ -948,8 +950,8 @@
           ],
           "explanation": "【基礎】応力法は応力や部材力を主な未知量とします。\n【考え方】正解は1です。同じ問題で最初に$N_1,N_2$を未知数とすれば、釣合いは$N_1+N_2=300$です。これだけでは分担が決まりません。二本の伸びが共通という条件$N_1/100=N_2/200$を加えて、$N_2=2N_1$、$N_1=100,N_2=200$Nとなります。 応力法が変位やひずみを一切使わない方法ではないことが分かります。未知量を何にするかと、満たすべき物理条件の有無は別です。\n【ポイント】応力法は応力や部材力を主な未知量とします。\n【引っかけ】2：「材料定数」ではなく、応力・部材力です。同じ問題で最初に$N_1,N_2$を未知数とすれば、釣合いは$N_1+N_2=300$です。これだけでは分担が決まりません。二本の伸びが共通という条件$N_1/100=N_2/200$を加えて、$N_2=2N_1$、$N_1=100,N_2=200$Nとなります。 応力法が変位やひずみを一切使わない方法ではないことが分かります。未知量を何にするかと、満たすべき物理条件の有無は別です。",
           "relatedFormulas": [
-            "energy-methods",
-            "virtual-work"
+            "virtual-work",
+            "energy-methods"
           ],
           "editorialReview": {
             "officialPoint": "変位法・応力法と仮想仕事／個別の質問：応力法の未知量",
@@ -957,7 +959,7 @@
             "distractorMisconceptions": {
               "2": "「材料定数」ではなく、応力・部材力です。同じ問題で最初に$N_1,N_2$を未知数とすれば、釣合いは$N_1+N_2=300$です。これだけでは分担が決まりません。二本の伸びが共通という条件$N_1/100=N_2/200$を加えて、$N_2=2N_1$、$N_1=100,N_2=200$Nとなります。\n\n応力法が変位やひずみを一切使わない方法ではないことが分かります。未知量を何にするかと、満たすべき物理条件の有無は別です。"
             },
-            "sha256": "6142c99979e718b6248b7dd3b2b37eeac0652cbc56e80d39e68ab5cc39684f61"
+            "sha256": "6e4ecbb5fda2adc5b180ca144e9b16320564344986cc09416fcb950ecdeb5528"
           },
           "explanationMode": "guided"
         },
@@ -994,8 +996,8 @@
           ],
           "explanation": "【基礎】応力法には補仮想仕事の原理が対応します。\n【考え方】正解は2です。応力・力の仮想的な変化を用い、変形の適合条件を満たすよう定式化します。変位やひずみの関係を使わなくなるわけではありません。\n【ポイント】応力法には補仮想仕事の原理が対応します。\n【引っかけ】1：「仮想仕事の原理」ではなく、補仮想仕事の原理です。応力・力の仮想的な変化を用い、変形の適合条件を満たすよう定式化します。変位やひずみの関係を使わなくなるわけではありません。",
           "relatedFormulas": [
-            "energy-methods",
-            "virtual-work"
+            "virtual-work",
+            "energy-methods"
           ],
           "editorialReview": {
             "officialPoint": "変位法・応力法と仮想仕事／個別の質問：応力法の原理",
@@ -1003,7 +1005,7 @@
             "distractorMisconceptions": {
               "1": "「仮想仕事の原理」ではなく、補仮想仕事の原理です。応力・力の仮想的な変化を用い、変形の適合条件を満たすよう定式化します。変位やひずみの関係を使わなくなるわけではありません。"
             },
-            "sha256": "abd07ab7d6f273b1cb23fc822ccc25051eb2c960bead43b0b016d410e3169821"
+            "sha256": "470291a407620489141ac2f7ffaeae9e7fdb873da26a89be6dfa37e456c1a9f9"
           },
           "explanationMode": "guided"
         }
@@ -1198,6 +1200,7 @@
       "officialRef": "問4-11",
       "role": "primary",
       "relatedFormulas": [
+        "weak-form",
         "virtual-work",
         "strain-displacement"
       ],
@@ -1245,7 +1248,7 @@
           "2": "平衡の積分形を変位ひずみ関係だけとする",
           "4": "弱形式を変位拘束だけの罰則とする"
         },
-        "sha256": "c6b7888bdca63f585f363657eaf3981110d5c035d1c7b0d24ae23140acdc3ed1"
+        "sha256": "650b99032c1163ddd457feac34af211d00956e022b6352e3e149c0576d237e36"
       },
       "answerSummary": "正解は③です。仮想仕事の原理は、力の釣合いと表面力の条件を積分で表します。材料の応力とひずみの関係は別に必要です。",
       "officialQuestionItems": [
@@ -1344,6 +1347,7 @@
       "role": "primary",
       "relatedFormulas": [
         "virtual-work",
+        "b-matrix",
         "thermal-force"
       ],
       "easyExplanation": [
@@ -1402,7 +1406,7 @@
           "2": "初期ひずみの応力換算に必要なDがない",
           "4": "初期応力と初期ひずみの項が逆"
         },
-        "sha256": "0d7e3f4bf79c4b3d96c9432f6e402f7b15c8e78790d13bd43307f11e2f37a817"
+        "sha256": "2a0c01c14c89e88b276cd69d688b89d75e9d4ecd318c8d756c670b6de53c292b"
       },
       "answerSummary": "③。ア $[B]^T\\{\\sigma_0\\}$、イ $[B]^T[D]\\{\\varepsilon_0\\}$です。",
       "sharedQuestion": "初期応力 $\\{\\sigma_0\\}$、初期ひずみ $\\{\\varepsilon_0\\}$ をもつ二次元弾性体を考える。$\\{\\sigma\\}=[D](\\{\\varepsilon\\}-\\{\\varepsilon_0\\})+\\{\\sigma_0\\}$、$\\{\\varepsilon\\}=[B]\\{u\\}$、$\\{\\delta\\varepsilon\\}=[B]\\{\\delta u\\}$ とする。内部仮想仕事は $\\int_V\\{\\delta\\varepsilon\\}^T\\{\\sigma\\}\\,dV$ である。\n\n釣り合い式の右辺に置く等価節点力を求める。初期応力による項はアを体積積分して負号を付けたもの、初期ひずみによる項はイを体積積分したものとする。",
@@ -1577,10 +1581,9 @@
       "officialRef": "問4-14",
       "role": "primary",
       "relatedFormulas": [
+        "weak-form",
         "virtual-work",
-        "weighted-residual",
-        "discretization-workflow",
-        "rayleigh-ritz"
+        "weighted-residual"
       ],
       "easyExplanation": [
         {
@@ -1626,7 +1629,7 @@
           "3": "境界項が出るのに表面力条件を無視する",
           "4": "ガラーキン法と部分積分を両立不可とする"
         },
-        "sha256": "2d219dc56db37b47232a9b527371cf3c9c7a1b40a354a035a3abbe188b8d0270"
+        "sha256": "0ad5f67ad5a72cc96eae6029b16a47f889ccea4f80016529a80faf7e3ab56a1e"
       },
       "answerSummary": "領域内の式：小さな体積を取り出し、周囲の応力による力と物体力の合計をゼロにします。\n力を指定する境界：領域内の釣合いだけでは、どの荷重を加えた問題なのか決まりません。\n重みの役割：変位固定境界ではゼロとなる仮想変位を掛け、部分積分で応力と仮想ひずみの内部仕事を導きます。",
       "officialQuestionItems": [
@@ -1667,10 +1670,9 @@
           ],
           "explanation": "【基礎】小さな体積を取り出し、周囲の応力による力と物体力の合計をゼロにします。\n【考え方】正解は1です。小さな体積を取り出し、周囲の応力による力と物体力の合計をゼロにします。\n【ポイント】軸力を$N(x)=EAu^\\prime(x)$、単位長さ当たりの分布力をpとすると、静的な棒の平衡は$N^\\prime+p=0$です。仮想変位vを掛けて$0=\\int_0^L v(N^\\prime+p)dx$とします。 ここではvが仮想変位の略記で、実際の変位uと同じ関数である必要はありません。元の式をどれだけ満たすかを、その試しの動きで評価しています。\n【引っかけ】2：「熱伝導方程式」ではなく、釣合い方程式です。小さな体積を取り出し、周囲の応力による力と物体力の合計をゼロにします。",
           "relatedFormulas": [
-            "virtual-work",
-            "weighted-residual",
             "discretization-workflow",
-            "rayleigh-ritz"
+            "weighted-residual",
+            "virtual-work"
           ],
           "editorialReview": {
             "officialPoint": "弱形式の導出／個別の質問：領域内の式",
@@ -1678,7 +1680,7 @@
             "distractorMisconceptions": {
               "2": "「熱伝導方程式」ではなく、釣合い方程式です。小さな体積を取り出し、周囲の応力による力と物体力の合計をゼロにします。"
             },
-            "sha256": "f8077101652b2fe84583f39e5f335cef79ca6f089236920117d22962f96a8fab"
+            "sha256": "04372c20d397352179ea3abae1ad0373f414c9cb2e30f262183c022031e871c9"
           },
           "explanationMode": "guided"
         },
@@ -1723,10 +1725,9 @@
           ],
           "explanation": "【基礎】領域内の釣合いだけでは、どの荷重を加えた問題なのか決まりません。\n【考え方】正解は2です。領域内の釣合いだけでは、どの荷重を加えた問題なのか決まりません。表面力の条件も必要です。\n【ポイント】$(vN)^\\prime=v^\\prime N+vN^\\prime$から、$vN^\\prime=(vN)^\\prime-v^\\prime N$です。積分すると$0=[vN]_0^L-\\int_0^L v^\\prime N\\,dx+\\int_0^L vp\\,dx$となります。 内部の項を移すと$\\int_0^L Nv^\\prime dx=[vN]_0^L+\\int_0^L pv\\,dx$です。左が応力と仮想ひずみによる内部仕事、右が端面力と分布力の外部仕事です。負号は普通の積の微分と移項から生じています。\n【引っかけ】1：「全表面の変位が必ずゼロという条件」ではなく、応力から求めた表面力が指定値に一致する条件です。領域内の釣合いだけでは、どの荷重を加えた問題なのか決まりません。表面力の条件も必要です。",
           "relatedFormulas": [
-            "virtual-work",
-            "weighted-residual",
             "discretization-workflow",
-            "rayleigh-ritz"
+            "weighted-residual",
+            "virtual-work"
           ],
           "editorialReview": {
             "officialPoint": "弱形式の導出／個別の質問：力を指定する境界",
@@ -1734,7 +1735,7 @@
             "distractorMisconceptions": {
               "1": "「全表面の変位が必ずゼロという条件」ではなく、応力から求めた表面力が指定値に一致する条件です。領域内の釣合いだけでは、どの荷重を加えた問題なのか決まりません。表面力の条件も必要です。"
             },
-            "sha256": "21f599ad854792ec34ce10e20163f136d0fff89097474cf62788e6a338c80904"
+            "sha256": "45f297054bc70020cf2b9870cefbe87cd7f4fff0ceecdad6145f0f57f776d66f"
           },
           "explanationMode": "guided"
         },
@@ -1773,10 +1774,9 @@
           ],
           "explanation": "【基礎】変位固定境界ではゼロとなる仮想変位を掛け、部分積分で応力と仮想ひずみの内部仕事を導きます。\n【考え方】正解は1です。変位固定境界ではゼロとなる仮想変位を掛け、部分積分で応力と仮想ひずみの内部仕事を導きます。\n【ポイント】平衡式へ$N=EAu^\\prime$を入れると、元の式にはuの二階微分が現れます。部分積分後の式にはuの一階微分とvの一階微分が現れます。これが弱形式と呼ぶ理由の一つで、要素ごとに一次式で近似するFEMへつなげやすくなります。 ガラーキン法は重みの選び方なので、部分積分を禁止するものではありません。慣性がないのは今回は静的な式から始めたためで、部分積分が慣性を消したのではありません。\n【引っかけ】2：「実際の応力だけ」ではなく、許容仮想変位です。変位固定境界ではゼロとなる仮想変位を掛け、部分積分で応力と仮想ひずみの内部仕事を導きます。",
           "relatedFormulas": [
-            "virtual-work",
-            "weighted-residual",
             "discretization-workflow",
-            "rayleigh-ritz"
+            "weighted-residual",
+            "virtual-work"
           ],
           "editorialReview": {
             "officialPoint": "弱形式の導出／個別の質問：重みの役割",
@@ -1784,7 +1784,7 @@
             "distractorMisconceptions": {
               "2": "「実際の応力だけ」ではなく、許容仮想変位です。変位固定境界ではゼロとなる仮想変位を掛け、部分積分で応力と仮想ひずみの内部仕事を導きます。"
             },
-            "sha256": "22867a6a651bfa085b3fd50fcc1344a123b4e871ab013e81d95450f18e17c3e3"
+            "sha256": "c0bb4f9d546e550ede26164443664ae4866c751a0bc3f5bb834da22235055277"
           },
           "explanationMode": "guided"
         }
@@ -2345,7 +2345,8 @@
       "role": "primary",
       "relatedFormulas": [
         "shape-function",
-        "b-matrix"
+        "b-matrix",
+        "area-coordinate"
       ],
       "easyExplanation": [
         {
@@ -2387,7 +2388,7 @@
           "3": "一定ひずみを0と同一視する",
           "4": "節点変位を使わず面積だけで決める"
         },
-        "sha256": "f9e7751b9531500572068796e65ed4dbc045e374909c8b1aaaf0c16c4b832ff9"
+        "sha256": "08f84b3ed1972bdf32b4ecc60caee241ad5076cc415c6ad4c1c893b0ddb00c9c"
       },
       "answerSummary": "正解は②です。三節点一次三角形では、要素内のひずみは一定です。変位が一次式なので、微分すると定数になります。",
       "officialQuestionItems": [
@@ -2420,7 +2421,8 @@
       "role": "primary",
       "relatedFormulas": [
         "shape-function",
-        "b-matrix"
+        "b-matrix",
+        "d-matrix"
       ],
       "easyExplanation": [
         {
@@ -2466,7 +2468,7 @@
           "3": "材料行列Dの役割をBとする",
           "4": "Bを剛性行列Kとする"
         },
-        "sha256": "1161e98ee6d8209aa85b0c41c797ef50ea395b373930d063fad21b0fd6046724"
+        "sha256": "9568e687e02999f2a50f1324b220dcbce10b37b925fe78d0fe4c38bc902be95b"
       },
       "answerSummary": "正解は②です。B行列は、形状関数を座標で微分して作る「節点変位からひずみへの換算」です。",
       "officialQuestionItems": [
@@ -2498,8 +2500,8 @@
       "officialRef": "問4-20",
       "role": "primary",
       "relatedFormulas": [
-        "b-matrix",
-        "strain-displacement"
+        "strain-displacement",
+        "b-matrix"
       ],
       "easyExplanation": [
         {
@@ -2545,7 +2547,7 @@
           "3": "せん断行の交差した微分を落とす",
           "4": "工学せん断の片方を負にする"
         },
-        "sha256": "8f5a77b7fad5350603e0ce3929930d750dfcc0b998cabf9971f42867400ea57c"
+        "sha256": "d2f2dc4cd99d9be3dad94f08a87db9d28fa5edc4509272e84e3aea8a8bae09e7"
       },
       "answerSummary": "第1行・u列：$\\varepsilon_x=\\partial u/\\partial x$ なので、uの形状関数をxで微分します。\n第2行・v列：$\\varepsilon_y=\\partial v/\\partial y$ なので、vの形状関数をyで微分します。\n第3行・u列：せん断ひずみのuに対応する項は $\\partial u/\\partial y$。\n第3行・v列：せん断ひずみのvに対応する項は $\\partial v/\\partial x$。",
       "officialQuestionItems": [
@@ -2591,8 +2593,8 @@
           ],
           "explanation": "【基礎】$\\varepsilon_x=\\partial u/\\partial x$ なので、uの形状関数をxで微分します。\n【考え方】正解は2です。$\\varepsilon_x=\\partial u/\\partial x$ なので、uの形状関数をxで微分します。\n【ポイント】節点$i$の変位は$u_i,v_i$の順なので、Bの2列もその順です。3行は$\\varepsilon_x,\\varepsilon_y,\\gamma_{xy}$の順です。行列を暗記する前に、一つずつの式へ戻します。\n【引っかけ】1：「$y$」ではなく、$x$です。$\\varepsilon_x=\\partial u/\\partial x$ なので、uの形状関数をxで微分します。",
           "relatedFormulas": [
-            "b-matrix",
-            "strain-displacement"
+            "strain-displacement",
+            "b-matrix"
           ],
           "editorialReview": {
             "officialPoint": "B行列の成分と自由度の順序／個別の質問：第1行・u列",
@@ -2600,7 +2602,7 @@
             "distractorMisconceptions": {
               "1": "「$y$」ではなく、$x$です。$\\varepsilon_x=\\partial u/\\partial x$ なので、uの形状関数をxで微分します。"
             },
-            "sha256": "2b0db6daff7169ef7fa33fdfba2fb8401e5cb65e6607d8d47557e156796fd64e"
+            "sha256": "090d0863d5e2da67f0e9cde6b9eba33ff6a81e0446539bdda084ed300b2f587b"
           },
           "explanationMode": "guided"
         },
@@ -2631,8 +2633,8 @@
           ],
           "explanation": "【基礎】$\\varepsilon_y=\\partial v/\\partial y$ なので、vの形状関数をyで微分します。\n【考え方】正解は1です。$\\varepsilon_y=\\partial v/\\partial y$ なので、vの形状関数をyで微分します。\n【ポイント】$\\varepsilon_y=\\partial v/\\partial y$ なので、vの形状関数をyで微分します。\n【引っかけ】2：「$x$」ではなく、$y$です。$\\varepsilon_y=\\partial v/\\partial y$ なので、vの形状関数をyで微分します。",
           "relatedFormulas": [
-            "b-matrix",
-            "strain-displacement"
+            "strain-displacement",
+            "b-matrix"
           ],
           "editorialReview": {
             "officialPoint": "B行列の成分と自由度の順序／個別の質問：第2行・v列",
@@ -2640,7 +2642,7 @@
             "distractorMisconceptions": {
               "2": "「$x$」ではなく、$y$です。$\\varepsilon_y=\\partial v/\\partial y$ なので、vの形状関数をyで微分します。"
             },
-            "sha256": "36878f058d49c5c6d8b8c1b738c974d209567418e2b5767acf8bc00161b62a7b"
+            "sha256": "8ce6904ba969077d5232b84b27ecf73e77b3b8c30a4179bc01bd1a5bf9c5dc7f"
           },
           "explanationMode": "guided"
         },
@@ -2675,8 +2677,8 @@
           ],
           "explanation": "【基礎】せん断ひずみのuに対応する項は $\\partial u/\\partial y$。\n【考え方】正解は2です。せん断ひずみのuに対応する項は $\\partial u/\\partial y$。変位と異なる方向で微分します。\n【ポイント】$\\gamma_{xy}=u_{,y}+v_{,x}=\\sum_i(N_{i,y}u_i+N_{i,x}v_i)$です。したがって$\\mathbf B_i=\\begin{bmatrix}N_{i,x}&0\\\\0&N_{i,y}\\N_{i,y}&N_{i,x}\\end{bmatrix}$で②です。 最後の行は足し算で、負号や2分の1は入りません。\n【引っかけ】1：「$x$」ではなく、$y$です。せん断ひずみのuに対応する項は $\\partial u/\\partial y$。変位と異なる方向で微分します。",
           "relatedFormulas": [
-            "b-matrix",
-            "strain-displacement"
+            "strain-displacement",
+            "b-matrix"
           ],
           "editorialReview": {
             "officialPoint": "B行列の成分と自由度の順序／個別の質問：第3行・u列",
@@ -2684,7 +2686,7 @@
             "distractorMisconceptions": {
               "1": "「$x$」ではなく、$y$です。せん断ひずみのuに対応する項は $\\partial u/\\partial y$。変位と異なる方向で微分します。"
             },
-            "sha256": "d918c6c871a4254f3e54f04778faf5b79d62e1045c93e083da43e1ba17d8fe13"
+            "sha256": "b841a206acc4db8a2900166a1d6e1bdb76192fc13e5b9020213c23b9e97bca08"
           },
           "explanationMode": "guided"
         },
@@ -2733,8 +2735,8 @@
           ],
           "explanation": "【基礎】せん断ひずみのvに対応する項は $\\partial v/\\partial x$。\n【考え方】正解は1です。せん断ひずみのvに対応する項は $\\partial v/\\partial x$。行はひずみ、列は変位という並びを確認します。\n【ポイント】正しい$\\mathbf B_i$に$[u_i,v_i]^T$を掛けると、第1行は$N_{i,x}u_i$、第2行は$N_{i,y}v_i$、第3行は$N_{i,y}u_i+N_{i,x}v_i$です。 これを全節点分足せば、$u_{,x},v_{,y},u_{,y}+v_{,x}$となります。行列の三行を、既に知っている三つのひずみの式へ戻せることが正しさの確認になります。\n【引っかけ】2：「$y$」ではなく、$x$です。せん断ひずみのvに対応する項は $\\partial v/\\partial x$。行はひずみ、列は変位という並びを確認します。",
           "relatedFormulas": [
-            "b-matrix",
-            "strain-displacement"
+            "strain-displacement",
+            "b-matrix"
           ],
           "editorialReview": {
             "officialPoint": "B行列の成分と自由度の順序／個別の質問：第3行・v列",
@@ -2742,7 +2744,7 @@
             "distractorMisconceptions": {
               "2": "「$y$」ではなく、$x$です。せん断ひずみのvに対応する項は $\\partial v/\\partial x$。行はひずみ、列は変位という並びを確認します。"
             },
-            "sha256": "7bf5b1105da7dc13835a7d69d5aeb456b83072f584faaa9be30172a994eac8cf"
+            "sha256": "bd7cbd6da4a3ffe61ab535c38e27636ccae3a32fe466b247e473d2a64e0f7039"
           },
           "explanationMode": "guided"
         }
@@ -2774,6 +2776,7 @@
       "officialRef": "問4-21",
       "role": "primary",
       "relatedFormulas": [
+        "b-matrix",
         "d-matrix"
       ],
       "easyExplanation": [
@@ -2828,7 +2831,7 @@
           "3": "Gを独立な第三の定数とする",
           "4": "面内のせん断を面外の垂直成分と混同する"
         },
-        "sha256": "926ae9058d840060eebb0a2ddb3903041ff35088c5baabf15318a1e9e0c1f242"
+        "sha256": "368c32b75e00fdad6518fc38b20d81d8acc673a42c94b868d60f5d7d661320d4"
       },
       "answerSummary": "正解は①です。独立な材料定数は2個です。ただし平面応力と平面ひずみは、面外条件が違うためD行列も異なります。",
       "officialQuestionItems": [
@@ -3036,8 +3039,8 @@
       "officialRef": "問4-24",
       "role": "primary",
       "relatedFormulas": [
-        "stiffness-properties",
-        "element-stiffness"
+        "element-stiffness",
+        "stiffness-properties"
       ],
       "easyExplanation": [
         {
@@ -3079,7 +3082,7 @@
           "2": "剛性をもつ自由度の対角を負とする",
           "3": "一次元ばねの負の結合を一般の全成分へ広げる"
         },
-        "sha256": "e82e59a8254c51e9243f3940e30d02aac2c562622a6a12d794549ba1fdeacc0b"
+        "sha256": "dcaf066aeadc0e5bb1b79254e515293db5d9d03c766f557612938dc6ab1c47f2"
       },
       "answerSummary": "正解は④です。通常の線形弾性の剛性行列は対称です。非対角成分の符号は部材の向きなどに依存し、常に負とは限りません。",
       "officialQuestionItems": [
@@ -3111,8 +3114,8 @@
       "officialRef": "問4-25",
       "role": "primary",
       "relatedFormulas": [
-        "stiffness-properties",
-        "shape-function"
+        "shape-function",
+        "stiffness-properties"
       ],
       "easyExplanation": [
         {
@@ -3158,7 +3161,7 @@
           "3": "要素数の偶奇で説明する",
           "4": "回転自由度を含む全行列へ一般化する"
         },
-        "sha256": "933cab063b430a40025e033866a40efa3a1475d7e532ae795e7956f30a1bbedd"
+        "sha256": "9e437b39929e7f122a5a46403398fa309f44db1cd903ce0125a89b644bbd60d8"
       },
       "answerSummary": "正解は②です。未拘束の一次元ばね系を一様に移動しても伸びは生じないため、各行の和は0です。",
       "officialQuestionItems": [
@@ -3191,8 +3194,7 @@
       "officialRef": "問4-26",
       "role": "primary",
       "relatedFormulas": [
-        "stiffness-properties",
-        "element-stiffness"
+        "stiffness-properties"
       ],
       "easyExplanation": [
         {
@@ -3238,7 +3240,7 @@
           "2": "符号を含む寄与をさらに引き算する",
           "4": "共有点の変位まで足す"
         },
-        "sha256": "d96282bc5513232f0ad9dda4d0cb7cec0cdc59e2d7f6b14f0164e0609a380658"
+        "sha256": "ae3fba84157ae7697c99f7b74a4da343a3155acee9be38fbbd2b9623a9cac52d"
       },
       "answerSummary": "変位の連続：同じ節点の変位は共有します。\n節点力の重ね合わせ：符号付きの寄与を足します。",
       "preFigures": [
@@ -3280,8 +3282,7 @@
           ],
           "explanation": "【基礎】同じ節点の変位は共有します。\n【考え方】正解は2です。二つのばねが節点2でつながっているなら、その点が同時に二つの位置へ動くことはできません。したがって$u_2=u_2^{(1)}=u_2^{(2)}$です。変位を足すのではなく、同じ値を共有します。\n【ポイント】同じ節点の変位は共有します。\n【引っかけ】1：「$u_2=u_2^{(1)}+u_2^{(2)}$」ではなく、$u_2=u_2^{(1)}=u_2^{(2)}$です。二つのばねが節点2でつながっているなら、その点が同時に二つの位置へ動くことはできません。したがって$u_2=u_2^{(1)}=u_2^{(2)}$です。変位を足すのではなく、同じ値を共有します。",
           "relatedFormulas": [
-            "stiffness-properties",
-            "element-stiffness"
+            "stiffness-properties"
           ],
           "editorialReview": {
             "officialPoint": "共有節点での重ね合わせ／個別の質問：変位の連続",
@@ -3289,7 +3290,7 @@
             "distractorMisconceptions": {
               "1": "「$u_2=u_2^{(1)}+u_2^{(2)}$」ではなく、$u_2=u_2^{(1)}=u_2^{(2)}$です。二つのばねが節点2でつながっているなら、その点が同時に二つの位置へ動くことはできません。したがって$u_2=u_2^{(1)}=u_2^{(2)}$です。変位を足すのではなく、同じ値を共有します。"
             },
-            "sha256": "605320c666e66e9d7d57573159c404d514ba9d6a81e864d1af6f7020158bcd53"
+            "sha256": "44a5bc91fb522dd0a5ba60e97c38f9f2675d7f0985482257f5d6afb74c38a5b5"
           },
           "explanationMode": "guided"
         },
@@ -3326,8 +3327,7 @@
           ],
           "explanation": "【基礎】符号付きの寄与を足します。\n【考え方】正解は1です。節点2には要素①と②の両方から力が伝わるので、全体の節点力は$f_2=f_2^{(1)}+f_2^{(2)}$です。各寄与にはあらかじめ座標の符号を含めるため、組立てでは符号付きの値を足します。\n【ポイント】符号付きの寄与を足します。\n【引っかけ】2：「$f_2=f_2^{(1)}-f_2^{(2)}$」ではなく、$f_2=f_2^{(1)}+f_2^{(2)}$です。節点2には要素①と②の両方から力が伝わるので、全体の節点力は$f_2=f_2^{(1)}+f_2^{(2)}$です。各寄与にはあらかじめ座標の符号を含めるため、組立てでは符号付きの値を足します。",
           "relatedFormulas": [
-            "stiffness-properties",
-            "element-stiffness"
+            "stiffness-properties"
           ],
           "editorialReview": {
             "officialPoint": "共有節点での重ね合わせ／個別の質問：節点力の重ね合わせ",
@@ -3335,7 +3335,7 @@
             "distractorMisconceptions": {
               "2": "「$f_2=f_2^{(1)}-f_2^{(2)}$」ではなく、$f_2=f_2^{(1)}+f_2^{(2)}$です。節点2には要素①と②の両方から力が伝わるので、全体の節点力は$f_2=f_2^{(1)}+f_2^{(2)}$です。各寄与にはあらかじめ座標の符号を含めるため、組立てでは符号付きの値を足します。"
             },
-            "sha256": "668072b6ecb1532dd7b856d642105621d1a549309e74178023364084a3038a50"
+            "sha256": "3342326a0940cbc717683c197fa3a2f3c41b951df3577e976c2ec6c7e5ea885b"
           },
           "explanationMode": "guided"
         }
@@ -3531,8 +3531,8 @@
       "officialRef": "問4-29",
       "role": "primary",
       "relatedFormulas": [
-        "area-coordinate",
-        "shape-function"
+        "shape-function",
+        "area-coordinate"
       ],
       "easyExplanation": [
         {
@@ -3582,7 +3582,7 @@
           "3": "四面体の重心も各1/3とする",
           "4": "頂点で1と0の対応を逆にする"
         },
-        "sha256": "f169b1289450e26abee79096417dcbb086df0151d93978910ec2f35864dbea05"
+        "sha256": "165b1cc3025d863b7afa5214231e5d10b12fed57256d9200a66c56b0b84f1af3"
       },
       "answerSummary": "正解は②です。面積座標・体積座標は、小領域の面積・体積の全体に対する割合です。単位はなく、和は1です。",
       "preFigures": [

@@ -313,7 +313,7 @@
       "role": "primary",
       "officialRef": "問7-5",
       "relatedFormulas": [
-        "element-quality"
+        "order-precision-time"
       ],
       "easyExplanation": [
         {
@@ -343,7 +343,7 @@
           "3": "補間次数を精度と無関係とする",
           "4": "高次化で計算時間が必ず半減するとする"
         },
-        "sha256": "15ed1a819202668869e47543bbafcc667d46e288d2bd4cc1ba0518c3c08d1387"
+        "sha256": "f9bc4c4f23a725ac9a2b24c7f74122d106cf2e6bb69792ad76e4e489c540ec36"
       },
       "answerSummary": "正解は①です。表現力は増えますが、計算の仕事も増えます。",
       "officialQuestionItems": [
@@ -375,7 +375,7 @@
       "role": "primary",
       "officialRef": "問7-6",
       "relatedFormulas": [
-        "element-quality"
+        "order-precision-time"
       ],
       "easyExplanation": [
         {
@@ -405,7 +405,7 @@
           "3": "高次だけが大幅に遅いとする",
           "4": "節点数一致から精度まで完全一致とする"
         },
-        "sha256": "f75f883679bc854b4ca1fd8a44c14bc11acd9038d5d59d43dff88e0e8d8de66c"
+        "sha256": "25ef721cfcf9a4b674396a6cf367ae0c4d422a1724aa767c10771c6dbd0233e5"
       },
       "answerSummary": "正解は②です。今回は総節点数を同じにした比較です。",
       "officialQuestionItems": [
@@ -435,6 +435,7 @@
       "role": "primary",
       "officialRef": "問7-7",
       "relatedFormulas": [
+        "order-precision-time",
         "quadratic-element-field"
       ],
       "preFigureImage": "elem7QuadTempEdgeSetup",
@@ -484,7 +485,7 @@
           "2": "二次補間の値が必ず節点値の範囲内とする",
           "4": "全てのAからの直線で単調増加とする"
         },
-        "sha256": "0e76c19eb49d309c61b1b7f3e9f050ae3dd5fa46abf0b80461bbd6f200790944"
+        "sha256": "6a5c6a9c594a0ef60ca9f007f5116f0a1476ce73d0ab823951ccd1bcff87d25d"
       },
       "answerSummary": "正解は③です。辺ABの温度には、Cの温度は入りません。",
       "preFigures": [
@@ -523,8 +524,8 @@
       "role": "primary",
       "officialRef": "問7-8",
       "relatedFormulas": [
-        "eight-node-arc",
-        "isoparametric"
+        "isoparametric",
+        "eight-node-arc"
       ],
       "editorialReview": {
         "officialPoint": "円弧の二次近似",
@@ -534,7 +535,7 @@
           "2": "二次要素の辺を必ず直線とする",
           "4": "アイソで座標と変位の次数を別に固定する"
         },
-        "sha256": "43741e3b214cd59be05fa6852e049cd5298772c2e3f254ee0dd36a39601d656d"
+        "sha256": "2c124888c2a03c80b8410d9a9cbbe818339a40d6b6c6c25318e10d25476bf3d1"
       },
       "easyExplanation": [
         {
@@ -600,7 +601,8 @@
       "role": "primary",
       "officialRef": "問7-9",
       "relatedFormulas": [
-        "element-types"
+        "element-types",
+        "beam-dof-nodal"
       ],
       "easyExplanation": [
         {
@@ -642,7 +644,7 @@
           "3": "分類をソリッドとトラスだけに限る",
           "4": "全要素が同じ断面仮定を持つとする"
         },
-        "sha256": "0f5a57ba5cce8f342d8c9c4ef9c88bcddb1553004b2c4ad24d585b6c2aabfdd3"
+        "sha256": "ec0273f5a0ba6e1ce1845a8445cdf4c8266fe98bb43a26ceef85979ae036348f"
       },
       "answerSummary": "正解は①です。構造要素と、連続体要素を区別します。",
       "officialQuestionItems": [
@@ -674,6 +676,7 @@
       "role": "primary",
       "officialRef": "問7-10",
       "relatedFormulas": [
+        "element-types",
         "beam-dof-nodal"
       ],
       "editorialReview": {
@@ -684,7 +687,7 @@
           "2": "せん断力を節点未知量とする",
           "4": "回転角でなく曲率を基本節点量とする"
         },
-        "sha256": "ef9b651f3d4b93be3cb0089db2da82600fd00e3db7a0ed0890905a8d1cf662dd"
+        "sha256": "b4575bd6ccf86d242e799c3cb19a37441c49d1ce2143e8acff250b66d9afa58b"
       },
       "easyExplanation": [
         {
@@ -855,6 +858,7 @@
       "role": "primary",
       "officialRef": "問7-11",
       "relatedFormulas": [
+        "order-precision-time",
         "element-quality",
         "tet-hex-selection"
       ],
@@ -880,7 +884,7 @@
           "3": "一様引張の結果だけで応力集中の精度を決める",
           "4": "四面体と六面体の優劣を無条件に固定する"
         },
-        "sha256": "2ac2e737307a336e041dba2390093fa0ba83aaf576051dd5866dc4e1e306551b"
+        "sha256": "fad78957822db2bea515f7492cc0732e882488f20119ce5c0792f9332038994c"
       },
       "answerSummary": "正解は②です。同じ要素数なら、二次では通常節点が増えます。",
       "officialQuestionItems": [
@@ -912,6 +916,7 @@
       "role": "primary",
       "officialRef": "問7-12",
       "relatedFormulas": [
+        "element-quality",
         "tet-hex-selection"
       ],
       "easyExplanation": [
@@ -942,7 +947,7 @@
           "2": "四辺形の細長さを無条件の精度向上とする",
           "3": "四面体の複雑形状への自動分割の適性を否定する"
         },
-        "sha256": "439c52a1d194d5f64e6380f4ac76ea1f22554697152132a8b9781c58b938cb46"
+        "sha256": "22363401122b91dc2b716a78f80e15eb6bb465741e1b91ef27fbf12b8fb69e3b"
       },
       "answerSummary": "正解は④です。品質のよい六面体は、精度を求める解析で使われます。",
       "officialQuestionItems": [
@@ -974,6 +979,7 @@
       "role": "primary",
       "officialRef": "問7-13",
       "relatedFormulas": [
+        "continuity",
         "cst"
       ],
       "editorialReview": {
@@ -984,7 +990,7 @@
           "2": "長手方向の細分化で高さの分割を代替する",
           "4": "変位の形状関数で本来の一定応力を変えられるとする"
         },
-        "sha256": "b254fd296d2163fdcf19f8d8e28571e7457754b8457610b0a89cef540e157637"
+        "sha256": "42a7879acfc269d8ab364dd66268a2c5cba057255100ce9deb27ab9fa0f61481"
       },
       "easyExplanation": [
         {
@@ -1043,7 +1049,9 @@
       "role": "primary",
       "officialRef": "問7-14",
       "relatedFormulas": [
-        "element-quality"
+        "order-precision-time",
+        "eight-node-arc",
+        "locking"
       ],
       "easyExplanation": [
         {
@@ -1077,7 +1085,7 @@
           "2": "二次要素は粗いと線形の応力を表せないとする",
           "4": "同じ分割数でないと次数の利点を使えないとする"
         },
-        "sha256": "1f8de69b2fe6b4174adb785869d592e3c6605e806904e1868550b3a6193351ba"
+        "sha256": "5b0db07e1e35ea5782b7611572de06179e47e4e4951aa4983ee251117f8795a5"
       },
       "answerSummary": "正解は③です。変位の二次変化から、ひずみの一次変化を表せます。",
       "preFigures": [
@@ -1116,6 +1124,7 @@
       "role": "primary",
       "officialRef": "問7-15",
       "relatedFormulas": [
+        "order-precision-time",
         "element-quality"
       ],
       "easyExplanation": [
@@ -1146,7 +1155,7 @@
           "3": "全体変位と局所応力の精度を区別する記述を誤りとする",
           "4": "目的に応じた別の分割検討を誤りとする"
         },
-        "sha256": "ae80c45fc78088c5df14902da3974b94349af9c0f7dc332c61bcbbde2c46f767"
+        "sha256": "c587d7a00b9ecbe1a3c3c72ce9a3e3a758eccec0edf4e093cfa0fa61ca9cd4a7"
       },
       "answerSummary": "正解は②です。曲げだけの理論値は、絶対の上限ではありません。",
       "preFigures": [
@@ -1186,7 +1195,9 @@
       "officialRef": "問7-16",
       "relatedFormulas": [
         "cst",
-        "isoparametric"
+        "order-precision-time",
+        "isoparametric",
+        "locking"
       ],
       "easyExplanation": [
         {
@@ -1216,7 +1227,7 @@
           "2": "最も硬く出るBよりAを小さい変位へ置く",
           "4": "二次のCをAより硬い応答へ対応させる"
         },
-        "sha256": "0d834dd2b6192b2b75395a9da7adee0e28bdb4fe27293bcab90a9176621c8e1f"
+        "sha256": "ba25904b2cfecc0fb5c51633ce1a6aa6a68ace51e87bbb4df3cff4b06321e4df"
       },
       "answerSummary": "正解は③です。本問の順序はB→D→A→Cです。",
       "preFigures": [
@@ -1255,6 +1266,7 @@
       "role": "primary",
       "officialRef": "問7-17",
       "relatedFormulas": [
+        "element-quality",
         "stiffness-position-independent"
       ],
       "easyExplanation": [
@@ -1289,7 +1301,7 @@
           "3": "同じ総要素数から精度一致を結論する",
           "4": "高さの細分化だけで長手の粗さの影響が消えるとする"
         },
-        "sha256": "856581dbeb5c953586094b2af2839386e2e3acc4f8de3ac59e2a13c60966cb1a"
+        "sha256": "3b2318cf035cb99b37de648f4150e912d1f3b59308125654e8bcea912626d829"
       },
       "answerSummary": "正解は①です。同じ形の要素を移動しただけでは、硬さは変わりません。",
       "preFigures": [

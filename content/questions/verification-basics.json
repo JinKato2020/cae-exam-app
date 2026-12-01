@@ -37,6 +37,8 @@
       "figureImage": "solid2_review_11_1_after",
       "figureHint": "円孔帯板の与件P4000N、W100mm、d20mm、t2mm、最小断面基準α2.5、FEM外挿52.5MPa。回答後は理論62.5MPaと誤差16%。",
       "relatedFormulas": [
+        "vv",
+        "calculation-verification",
         "theory-compare",
         "stress-concentration-check"
       ],
@@ -69,7 +71,7 @@
           "3": "公称応力を分母にして、理論最大応力基準と取り違える。",
           "4": "外挿すれば理論値との誤差が消えると考える。"
         },
-        "sha256": "a271d5e051829502f645146f5ba76cf83b37938bd5befd0f32ed720782bf3771"
+        "sha256": "c0d44c70c84c69b0618ecdf89e1dc70a70e8d234f92cea4a183f5d2c74bcf2e2"
       },
       "answerSummary": "正解①：16.0%。",
       "preFigures": [
@@ -108,6 +110,8 @@
       "figureImage": "solid2_review_11_2_after",
       "figureHint": "立体円板の全周固定・全面圧力と、中心軸から外周までのr-z断面4節点四辺形メッシュを対応させる。Aを中心軸上に示す。回答後は最大たわみ形と公式値1.638mm、FEM候補1.66mmを比較。",
       "relatedFormulas": [
+        "vv",
+        "theory-compare",
         "formula-book-check"
       ],
       "preFigureImage": "solid2_review_11_2_before",
@@ -119,7 +123,7 @@
           "3": "全周固定を単純支持に取り違える",
           "4": "ヤング率を1桁小さく入力"
         },
-        "sha256": "46336df2c4c925c0d0ecc74dbb860e369e7dd950223b317e086bd25bfd821d12"
+        "sha256": "6c822d2b07e7ff43a90a8716fa21c52b48459cee8a22e3a84ca4296fb55f6ba2"
       },
       "easyExplanation": [
         {
@@ -183,8 +187,9 @@
       "figureImage": "ver11CylExtrap",
       "figureHint": "白地660x420。内圧円筒の軸対称モデルで、内表面から5mm・15mmの要素中心応力を直線外挿し距離0の内表面応力を推定する図",
       "relatedFormulas": [
-        "extrapolation-check",
-        "theory-compare"
+        "calculation-verification",
+        "theory-compare",
+        "extrapolation-check"
       ],
       "easyExplanation": [
         {
@@ -214,7 +219,7 @@
           "3": "外挿する傾きの符号を逆にする。",
           "4": "15mmの内部値を表面値として使う。"
         },
-        "sha256": "41ed8559bdb5b890a22b12e4ae07e09fd7bd61de58f6441653ddbe929fa3071e"
+        "sha256": "eeee7703f893598e071da835a4b55c91ef5391bda746dd1f4dcb66be1d8d448c"
       },
       "answerSummary": "正解①：2.2%。",
       "preFigures": [
@@ -468,7 +473,8 @@
       "figureImage": "solid2_review_11_7_after",
       "figureHint": "左200mm荷重の単純支持ばり。回答後は荷重点で最大となる三角形の曲げモーメント図。",
       "relatedFormulas": [
-        "qualitative-beam"
+        "qualitative-beam",
+        "free-body"
       ],
       "easyExplanation": [
         {
@@ -498,7 +504,7 @@
           "3": "単純支持端で曲げモーメントが最大とする。",
           "4": "一様断面なら曲げモーメントも全長一定とする。"
         },
-        "sha256": "fb4eae02aa011feeaf5b63b7ff1598a9b9d2eda34da5a893aea576b752a32eb0"
+        "sha256": "2a034f00cf0e6dbc7eb485911fee67cc0950abe27e9908691d6ffd204fd00c3d"
       },
       "answerSummary": "正解②：荷重点x=200 mm。",
       "preFigures": [
@@ -538,7 +544,9 @@
       "figureImage": "ver11RigidDiagrams",
       "figureHint": "左端固定のはり1、鉛直下向きの剛体腕、自由なはり2の右端引張P。回答後は両はりと腕の変形、Bへ渡るPと反時計回りPa。",
       "relatedFormulas": [
-        "free-body"
+        "free-body",
+        "rigid-inclusion",
+        "reaction-balance"
       ],
       "easyExplanation": [
         {
@@ -572,7 +580,7 @@
           "2": "変形しない剛体を力も伝えない部材とする。",
           "4": "伝達力の向きとモーメントの力×長さの単位を誤る。"
         },
-        "sha256": "1c403d186356896d3c7cfacac71f64f65f61e19fab9b2bfa8b369b1dbf47b86b"
+        "sha256": "edbd7b6531f42881b6e0478c72629e944abdc82dd61908ecd664cdc2a32a8de7"
       },
       "answerSummary": "正解③：はり1には軸力Pと曲げモーメントPaが作用し、剛体腕は回転する。はり2は軸伸びをするが、曲げモーメントはゼロ。",
       "preFigures": [
@@ -768,6 +776,7 @@
       "figureImage": "ver11ReactSum",
       "figureHint": "下端拘束板の下向きFy・右向きFxと反力合力を対比。力とモーメントのつり合いを確認。",
       "relatedFormulas": [
+        "free-body",
         "reaction-balance"
       ],
       "easyExplanation": [
@@ -798,7 +807,7 @@
           "3": "つり合いの一致だけで材料やメッシュ精度も保証されたとする。",
           "4": "不一致の原因を荷重入力だけへ限定する。"
         },
-        "sha256": "66e00fe0db64a74a491c9d9f4237d11c8d05731fc49ace237edcafed97c061f5"
+        "sha256": "8b8c5c0e49fea4c980b48ebd44f8331a50c2816e988dd135ad199bb8935e4938"
       },
       "answerSummary": "正解①：力とモーメントのつり合いを確認し、不一致なら入力・集計・収束などを調べる。",
       "preFigures": [
@@ -1024,8 +1033,8 @@
       "figureImage": "ver11UnitMismatch",
       "figureHint": "Eの200000MPa/200MPaを表で比較。応力は同じ、変位・ひずみは誤計算で1000倍、補正は1000で割る。",
       "relatedFormulas": [
-        "input-mistake",
-        "unit-system"
+        "unit-system",
+        "input-mistake"
       ],
       "easyExplanation": [
         {
@@ -1055,7 +1064,7 @@
           "3": "応力を補正し、誤った変位を据え置く。",
           "4": "明記された線形条件でも比例換算で復元できないとする。"
         },
-        "sha256": "2cd8a32706f851f4b47fa9714222d41602bd1734da902fed37d98c374638350a"
+        "sha256": "ed158ff848b113efce7d535988f6b01d292170624edc2c2f5e9f8954f8180f79"
       },
       "answerSummary": "応力の補正：この条件では応力は同じです。\n変位の補正：誤計算の変位を1000で割ります。",
       "figureExempt": false,
@@ -1092,8 +1101,8 @@
           ],
           "explanation": "【基礎】この条件では応力は同じです。\n【考え方】正解は1です。応力はE×ひずみです。誤計算ではEが1/1000、ひずみが1000倍なので、その積は変わりません。例えば本来0.1mmの変位が誤計算では100mmとなっても、本問の微小変位線形弾性という計算式の中では、応力の倍率は相殺します。実物が100mm動いても微小変形とみなせる、という意味ではありません。\n【ポイント】この条件では応力は同じです。\n【引っかけ】2：「1000分の1」ではなく、同じです。応力はE×ひずみです。誤計算ではEが1/1000、ひずみが1000倍なので、その積は変わりません。例えば本来0.1mmの変位が誤計算では100mmとなっても、本問の微小変位線形弾性という計算式の中では、応力の倍率は相殺します。実物が100mm動いても微小変形とみなせる、という意味ではありません。",
           "relatedFormulas": [
-            "input-mistake",
-            "unit-system"
+            "unit-system",
+            "input-mistake"
           ],
           "editorialReview": {
             "officialPoint": "単位系不整合の影響：GPaとMPaの混同／個別の質問：応力の補正",
@@ -1101,7 +1110,7 @@
             "distractorMisconceptions": {
               "2": "「1000分の1」ではなく、同じです。応力はE×ひずみです。誤計算ではEが1/1000、ひずみが1000倍なので、その積は変わりません。例えば本来0.1mmの変位が誤計算では100mmとなっても、本問の微小変位線形弾性という計算式の中では、応力の倍率は相殺します。実物が100mm動いても微小変形とみなせる、という意味ではありません。"
             },
-            "sha256": "7d0ae400c3623cd601694efe0aa5ce1056e8c7fbdb9dd489f68ae40a6783b1c4"
+            "sha256": "3203c771e0e31a00dd540e45f949530f315cd07d7a2a57b42b13a9f306e48e1a"
           },
           "explanationMode": "guided"
         },
@@ -1138,8 +1147,8 @@
           ],
           "explanation": "【基礎】誤計算の変位を1000で割ります。\n【考え方】正解は1です。正しい200GPaは $200\\times1000=200000\\,\\mathrm{MPa}$ です。mm-N系へ200と入れると、材料を本来の1/1000のEとして計算します。力が同じ線形解析では、変位とひずみはEに反比例するので、誤計算の値は正しい値の1000倍です。したがって $u_{\\mathrm{correct}}=u_{\\mathrm{wrong}}/1000$ です。\n【ポイント】誤計算の変位を1000で割ります。\n【引っかけ】2：「1000を掛ける」ではなく、1000で割るです。正しい200GPaは $200\\times1000=200000\\,\\mathrm{MPa}$ です。mm-N系へ200と入れると、材料を本来の1/1000のEとして計算します。力が同じ線形解析では、変位とひずみはEに反比例するので、誤計算の値は正しい値の1000倍です。したがって $u_{\\mathrm{correct}}=u_{\\mathrm{wrong}}/1000$ です。",
           "relatedFormulas": [
-            "input-mistake",
-            "unit-system"
+            "unit-system",
+            "input-mistake"
           ],
           "editorialReview": {
             "officialPoint": "単位系不整合の影響：GPaとMPaの混同／個別の質問：変位の補正",
@@ -1147,7 +1156,7 @@
             "distractorMisconceptions": {
               "2": "「1000を掛ける」ではなく、1000で割るです。正しい200GPaは $200\\times1000=200000\\,\\mathrm{MPa}$ です。mm-N系へ200と入れると、材料を本来の1/1000のEとして計算します。力が同じ線形解析では、変位とひずみはEに反比例するので、誤計算の値は正しい値の1000倍です。したがって $u_{\\mathrm{correct}}=u_{\\mathrm{wrong}}/1000$ です。"
             },
-            "sha256": "0ca8226637f53edb0268f234aedd12da5e90d93aaf96ec950940158c68309655"
+            "sha256": "e373ceb48cf35d65f61e342e0d2269889402736df27b104a3b2f865b1483a697"
           },
           "explanationMode": "guided"
         }
@@ -1180,8 +1189,10 @@
       "preFigureImage": "s2Before11_16",
       "figureHint": "数理モデルA→計算モデルBのコード検証Cと、物理モデルD→実験の二枝。結果比較を妥当性確認と示す独自簡略図。",
       "relatedFormulas": [
+        "vv",
         "asme-flow",
-        "code-verification"
+        "code-verification",
+        "calculation-verification"
       ],
       "editorialReview": {
         "officialPoint": "数理モデル・計算モデルとV&V",
@@ -1191,7 +1202,7 @@
           "3": "A=数理モデル、B=計算モデル、C=妥当性確認、D=物理モデル",
           "4": "A=物理モデル、B=数理モデル、C=コード検証、D=計算モデル"
         },
-        "sha256": "1e9936646edebe113915d681e70375500418248001962dc4a614ce1bf0bcc552"
+        "sha256": "b8fd03f56086ee04079a768133acafe2edffe75d88ac704c91e11ce35be44d43"
       },
       "easyExplanation": [
         {
@@ -1428,6 +1439,7 @@
       "figureHint": "計算と実験の二経路を対比し、検証と妥当性確認の目的を区別する。",
       "relatedFormulas": [
         "vv",
+        "asme-flow",
         "code-verification",
         "calculation-verification"
       ],
@@ -1463,7 +1475,7 @@
           "2": "分割や反復による数値誤差を計算の検証とする正しい説明。",
           "4": "実験との比較を用途に照らす妥当性確認の正しい説明。"
         },
-        "sha256": "33f48ab7e262401f7882392467841050dd7f89751eb2ac5f05eb83a97c94db4f"
+        "sha256": "b82397b7e72fcf26df00a00d3778a2df587bd7b1f678035cdd6c1c1108b0e38e"
       },
       "answerSummary": "正解③：理論解が既知の問題を計算し、その理論解と合うか調べる活動を妥当性確認と呼ぶ。",
       "figureExempt": false,

@@ -37,8 +37,7 @@
       "officialRef": "問2-1",
       "role": "primary",
       "relatedFormulas": [
-        "shear",
-        "poisson"
+        "material-constants"
       ],
       "easyExplanation": [
         {
@@ -68,7 +67,7 @@
           "3": "除荷の傾きがヤング率と無関係と考えている。",
           "4": "弾性定数を独立とみなし、弾性除荷の傾きも取り違えている。"
         },
-        "sha256": "c6d1de0bbe4524134df43adbb6950ecf8da62556774a8ae2fe18f57e9a75cace"
+        "sha256": "ad7c5f0817c02451856ca196ea20b916e90127202bc505cfcbf43542cd55c694"
       },
       "answerSummary": "②。炭素鋼のヤング率の桁を示したイが正しい。",
       "officialQuestionItems": [
@@ -86,8 +85,7 @@
           "origin": "original",
           "reviewed": true,
           "relatedFormulas": [
-            "shear",
-            "poisson"
+            "material-constants"
           ],
           "id": "solid2-2-1-item-constants",
           "officialQuestionItem": "constants",
@@ -119,7 +117,7 @@
             "distractorMisconceptions": {
               "1": "三つの量に別々の名前があっても、三つを独立には選べません。"
             },
-            "sha256": "14eacf8beab53e0ce1cbf4b7fd4aaae69af1f6fd3ee5bd0736ad68c72c21f8ad"
+            "sha256": "2bb9cec82c482e512c03e4381e6cf750c058cb1fd7446db304660004756c72cf"
           }
         },
         {
@@ -130,8 +128,7 @@
           "origin": "original",
           "reviewed": true,
           "relatedFormulas": [
-            "shear",
-            "poisson"
+            "material-constants"
           ],
           "id": "solid2-2-1-item-modulus",
           "officialQuestionItem": "modulus",
@@ -163,7 +160,7 @@
             "distractorMisconceptions": {
               "2": "数値の200を使うときの単位は $\\mathrm{GPa}$ です。"
             },
-            "sha256": "82c8f0bd3fcda342e4b2d7723a3e96ae049e1666b5d5fceb94641752f2961db7"
+            "sha256": "589623deee180fe733a673ff129b103ef7519d7177464b824d7f2f6d4eecef71"
           }
         },
         {
@@ -174,8 +171,7 @@
           "origin": "original",
           "reviewed": true,
           "relatedFormulas": [
-            "shear",
-            "poisson"
+            "material-constants"
           ],
           "id": "solid2-2-1-item-unload",
           "officialQuestionItem": "unload",
@@ -207,7 +203,7 @@
             "distractorMisconceptions": {
               "1": "塑性変形が残ることと、除荷の傾きが変わることは別です。"
             },
-            "sha256": "57fa81264b0c7c107d668ab03db910c3d8ab5eb6e9e23972a6d72bef02589921"
+            "sha256": "ba39a79d09b3da9c87793d926cd75c16d675216769bcfefa75eaa13ac1a9c578"
           }
         }
       ]
@@ -238,9 +234,8 @@
       "officialRef": "問2-2",
       "role": "primary",
       "relatedFormulas": [
-        "poisson",
-        "normal-stress",
-        "hooke"
+        "material-constants",
+        "uniaxial-hooke"
       ],
       "easyExplanation": [
         {
@@ -282,7 +277,7 @@
           "3": "引張荷重のkNをNへ換算しない",
           "4": "横ひずみと軸ひずみの比を逆にする"
         },
-        "sha256": "8030e5b3ea8454194d0df68b21195ac86a80584a6415ee5eefb975fbc60dbb0d"
+        "sha256": "9f8ff7f7aacb5ee4dc8967f773441c5ec3f9c2de93774266c350ff401721123d"
       },
       "answerSummary": "ヤング率：荷重を面積で割った応力を、軸方向ひずみで割ります。\nポアソン比：横ひずみ÷軸ひずみにマイナスを付けるので、正の0.30です。",
       "preFigures": [
@@ -324,9 +319,8 @@
           ],
           "explanation": "【基礎】荷重を面積で割った応力を、軸方向ひずみで割ります。\n【考え方】正解は2です。応力は単位面積が受け持つ力です。まず $20\\,\\mathrm{kN}=20000\\,\\mathrm N$ と直し、$\\sigma=P/A=20000/100=200\\,\\mathrm{N/mm^2}=200\\,\\mathrm{MPa}$ とします。 kNの20をそのままNとして入れると、結果が1000分の1になります。\n【ポイント】弾性範囲の単軸引張りでは $\\sigma=E\\varepsilon_a$ です。両辺を $\\varepsilon_a$ で割ると、$E=\\sigma/\\varepsilon_a$。 数値を入れると $E=200/0.001=200000\\,\\mathrm{MPa}=200\\,\\mathrm{GPa}$ です。大きな応力でも伸びる割合が小さいほど、伸びにくい材料、つまり大きいヤング率になります。\n【引っかけ】1：「$0.20\\ \\mathrm{GPa}$」ではなく、$200\\ \\mathrm{GPa}$です。応力は単位面積が受け持つ力です。まず $20\\,\\mathrm{kN}=20000\\,\\mathrm N$ と直し、$\\sigma=P/A=20000/100=200\\,\\mathrm{N/mm^2}=200\\,\\mathrm{MPa}$ とします。 kNの20をそのままNとして入れると、結果が1000分の1になります。",
           "relatedFormulas": [
-            "poisson",
-            "normal-stress",
-            "hooke"
+            "material-constants",
+            "uniaxial-hooke"
           ],
           "editorialReview": {
             "officialPoint": "荷重・断面積・軸ひずみ・横ひずみからヤング率とポアソン比を求める／個別の質問：ヤング率",
@@ -334,7 +328,7 @@
             "distractorMisconceptions": {
               "1": "「$0.20\\ \\mathrm{GPa}$」ではなく、$200\\ \\mathrm{GPa}$です。応力は単位面積が受け持つ力です。まず $20\\,\\mathrm{kN}=20000\\,\\mathrm N$ と直し、$\\sigma=P/A=20000/100=200\\,\\mathrm{N/mm^2}=200\\,\\mathrm{MPa}$ とします。\n\nkNの20をそのままNとして入れると、結果が1000分の1になります。"
             },
-            "sha256": "66e75d91b8c23107bc5233f88d7e5295ac1daf252f8a32267461a43f1c9da5c9"
+            "sha256": "9e74fd0c6d4d22e8eb93d1d90a47cfb5709cc110ecc8055c0e4a0cbfd21c7211"
           },
           "explanationMode": "guided"
         },
@@ -375,9 +369,8 @@
           ],
           "explanation": "【基礎】横ひずみ÷軸ひずみにマイナスを付けるので、正の0.30です。\n【考え方】正解は1です。定義は $\\nu=-\\varepsilon_t/\\varepsilon_a$ です。分子が横、分母が軸で、先頭に負号があります。 $\\nu=-(-0.30\\times10^{-3})/(1.00\\times10^{-3})=0.30$。共通の $10^{-3}$ は約分できます。 軸ひずみの30%の大きさで、横は逆向きに縮んだという意味です。ひずみ同士の比なので単位はありません。\n【ポイント】例えば軸の基準長さが1000 mmなら1 mm伸び、横の基準長さが100 mmなら0.03 mm縮みます。変化した長さだけで $0.03/1$ とすると、異なる基準長さを無視してしまいます。 それぞれを元の長さで割ったひずみの比を使うことが大切です。\n【引っかけ】2：「$-0.30$」ではなく、$0.30$です。定義は $\\nu=-\\varepsilon_t/\\varepsilon_a$ です。分子が横、分母が軸で、先頭に負号があります。 $\\nu=-(-0.30\\times10^{-3})/(1.00\\times10^{-3})=0.30$。共通の $10^{-3}$ は約分できます。 軸ひずみの30%の大きさで、横は逆向きに縮んだという意味です。ひずみ同士の比なので単位はありません。",
           "relatedFormulas": [
-            "poisson",
-            "normal-stress",
-            "hooke"
+            "material-constants",
+            "uniaxial-hooke"
           ],
           "editorialReview": {
             "officialPoint": "荷重・断面積・軸ひずみ・横ひずみからヤング率とポアソン比を求める／個別の質問：ポアソン比",
@@ -385,7 +378,7 @@
             "distractorMisconceptions": {
               "2": "「$-0.30$」ではなく、$0.30$です。定義は $\\nu=-\\varepsilon_t/\\varepsilon_a$ です。分子が横、分母が軸で、先頭に負号があります。\n\n$\\nu=-(-0.30\\times10^{-3})/(1.00\\times10^{-3})=0.30$。共通の $10^{-3}$ は約分できます。\n\n軸ひずみの30%の大きさで、横は逆向きに縮んだという意味です。ひずみ同士の比なので単位はありません。"
             },
-            "sha256": "44366e6f3323f3dda14f34a3109ba21c72e81cceb278195ad7ee780ac602f744"
+            "sha256": "232c26b2a42d62e5883b7ee6e688cb767d767fd43340aa50cc33ada0056db7d7"
           },
           "explanationMode": "guided"
         }
@@ -419,7 +412,8 @@
       "officialRef": "問2-3",
       "role": "primary",
       "relatedFormulas": [
-        "poisson"
+        "material-constants",
+        "uniaxial-hooke"
       ],
       "easyExplanation": [
         {
@@ -451,7 +445,7 @@
           "2": "コンクリートを非圧縮とみなす",
           "4": "横変形の小ささを体積不変と混同する"
         },
-        "sha256": "eb0bcbfa3b41243141d65142cff761c76112d5cd3de757aed08261ac78f3a44b"
+        "sha256": "b6e18fef838b27be2c84453746a775dab9c5828bcfe9034e4636c36fe1cb9f6a"
       },
       "answerSummary": "③のゴムです。微小変形で $\\nu$ が0.5に近いほど、形を変えても体積は変わりにくくなります。",
       "officialQuestionItems": [
@@ -484,7 +478,8 @@
       "officialRef": "問2-4",
       "role": "primary",
       "relatedFormulas": [
-        "stress-strain-curve"
+        "stress-strain-curve",
+        "material-tests"
       ],
       "easyExplanation": [
         {
@@ -518,7 +513,7 @@
           "3": "一様伸びと破断伸びを入れ替えている。",
           "4": "応力の読み方と伸びの段階の両方が逆。"
         },
-        "sha256": "b94bf3fdb5645030cfd2d09f6acb7ac8930260edf3b3fba2210e89cb958a5e03"
+        "sha256": "e837e7858fedbd0ef02f4e284800409b7616a25ee99970db097b2555ee196b81"
       },
       "answerSummary": "①。頂点の高さで引張強さ、頂点の横位置で一様伸びを読みます。",
       "preFigures": [
@@ -735,7 +730,8 @@
       "officialRef": "問2-5",
       "role": "primary",
       "relatedFormulas": [
-        "offset-yield"
+        "stress-strain-curve",
+        "proof-stress"
       ],
       "easyExplanation": [
         {
@@ -773,7 +769,7 @@
           "2": "引張強さの一定割合と考える",
           "3": "破断ひずみの割合と考える"
         },
-        "sha256": "777fed0fada012c3605538846801e5a9771978e2c97a637261993f96e86e4c5e"
+        "sha256": "cf69c0f1af37715354333a9af6cfdb7b8eb2a1e17be4d4d2ab04d68da3961640"
       },
       "answerSummary": "④。ひずみ0.002から初期弾性直線に平行な線を引き、曲線との交点の応力を読みます。",
       "preFigures": [
@@ -960,8 +956,7 @@
       "officialRef": "問2-8",
       "role": "primary",
       "relatedFormulas": [
-        "normal-stress",
-        "hooke"
+        "uniaxial-hooke"
       ],
       "figure": "helpful",
       "easyExplanation": [
@@ -1004,7 +999,7 @@
           "2": "荷重またはひずみの倍率を半分にする",
           "3": "荷重またはひずみの倍率を2倍にする"
         },
-        "sha256": "d0b8f03f33a87c6044477539f03b7bdc1d758b574971595418965dfa6e80b5a9"
+        "sha256": "3cb135fb8c5a79f73b74de17fe36f6d9b43018c499424aa96fe229137a8855ca"
       },
       "answerSummary": "④、200 GPaです。応力50 MPaをひずみ0.00025で割り、MPaからGPaへ換算します。",
       "officialQuestionItems": [
@@ -1035,8 +1030,8 @@
       "officialRef": "問2-9",
       "role": "primary",
       "relatedFormulas": [
-        "composite-bar",
-        "bar-elongation"
+        "bar-elongation",
+        "compatibility"
       ],
       "figure": "required",
       "easyExplanation": [
@@ -1075,7 +1070,7 @@
           "3": "柔らかい側だけで変位を求める",
           "4": "共通変位への抵抗を正しく加算しない"
         },
-        "sha256": "d61a1159d513c834bfeda0e475c798c84070b8127c6820dae678a37158cbd25d"
+        "sha256": "ed573ca7c6ed767a7aa95f4618a116bbdbc77d187dd8ce464b48e157f5681487"
       },
       "answerSummary": "①、0.048 mmです。Bが動くと左右の区間が同時に抵抗するので、剛性を足します。",
       "preFigures": [
@@ -1194,7 +1189,8 @@
       "officialRef": "問2-11",
       "role": "primary",
       "relatedFormulas": [
-        "bar-elongation"
+        "bar-elongation",
+        "compatibility"
       ],
       "preFigureImage": "s2RigidBarWireSetup",
       "easyExplanation": [
@@ -1229,7 +1225,7 @@
           "3": "中央から先端への距離の比を逆に掛ける",
           "4": "倍率を余分に掛ける"
         },
-        "sha256": "675edd8c8ba17e5706702ba56e331d9c485a8b4959ca320d9d7b13ea4855e029"
+        "sha256": "8ea0967709ceefd867cb8d5c7b8c8f056663c62b900aa49ca64817014ebb39d6"
       },
       "answerSummary": "②。ワイヤの取付点は1.0 mm下がります。先端は支点からの距離が2倍なので、2.0 mm下がります。",
       "preFigures": [
@@ -1267,8 +1263,8 @@
       "officialRef": "問2-12",
       "role": "primary",
       "relatedFormulas": [
-        "composite-bar",
-        "bar-elongation"
+        "bar-elongation",
+        "compatibility"
       ],
       "preFigureImage": "s2RigidPlate2BarsSetup",
       "easyExplanation": [
@@ -1311,7 +1307,7 @@
           "3": "細い棒の軸力を棒1の値とする",
           "4": "棒1だけが全荷重を支えるとする"
         },
-        "sha256": "e8d0cfbc6df33f4732f969a3ef8bbe7645a85f090fd6a340a113d0ddd685f0ec"
+        "sha256": "2d1030e52a53d7d3418ef6c45a78240d702b500264a0df68a4c144d7f0da9ef6"
       },
       "answerSummary": "①。板が水平なので伸びは共通です。面積比2対1で荷重を分担し、棒1は20 kNです。",
       "preFigures": [
@@ -1385,7 +1381,7 @@
           "2": "直交二面のせん断を独立とみなす",
           "4": "y面にはせん断がないとする"
         },
-        "sha256": "daae1e3713f24b47dc2dd4e3abe2f05145abf79788d54ea65d6018f8c6fc26c1"
+        "sha256": "f782851c9e256d3fbabcf06adec69ec2888dd30143b0602a2864b4e398ff61b0"
       },
       "answerSummary": "③。共役せん断応力は $\\tau_{xy}=\\tau_{yx}$ です。四面の力が作る二組の回転作用を打ち消します。",
       "preFigures": [
@@ -1396,6 +1392,9 @@
       ],
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "shear-stress"
       ]
     },
     {
@@ -1423,7 +1422,8 @@
       "officialRef": "問2-14",
       "role": "primary",
       "relatedFormulas": [
-        "mohr"
+        "principal-stress-mohr",
+        "shear-stress"
       ],
       "preFigureImage": "s2Before2_14",
       "editorialReview": {
@@ -1434,7 +1434,7 @@
           "2": "モーメントが加算される配置を選ぶ",
           "3": "左右自由面に必要な表面力がない点を見落とす"
         },
-        "sha256": "32ec682fadac566d6b705ae641448f4e4216150df71b5e55dd6facb841bf8341"
+        "sha256": "218f14f0a0d0a6722a46bb2ef6c8ac2c5b946fa3650fa9baefc1527aa49c5795"
       },
       "easyExplanation": [
         {
@@ -1599,6 +1599,7 @@
       "role": "primary",
       "relatedFormulas": [
         "principal-stress-mohr",
+        "plane-principal",
         "torsion-shaft"
       ],
       "easyExplanation": [
@@ -1629,7 +1630,7 @@
           "2": "二つの主応力をともに引張とする",
           "4": "主応力の大きさを2倍にする"
         },
-        "sha256": "a26118cca7aca2d7b1c44b2f7e56174af55562525e91cca27e94d581d72924e1"
+        "sha256": "e96448eeab7f0b55cb022e0fc2ca254d45171a2db62884c8c6283f130b303165"
       },
       "answerSummary": "正解は③です。モール円の横軸は「面を引っ張る・押す応力」、縦軸は「面に沿ってずらす応力」です。主応力を知りたければ、ずらす応力がゼロになる横軸上の点を探します。",
       "preFigures": [
@@ -1665,7 +1666,8 @@
       "officialRef": "問2-17",
       "role": "primary",
       "relatedFormulas": [
-        "principal-stress-mohr"
+        "principal-stress-mohr",
+        "plane-principal"
       ],
       "figureImage": "s2MohrLoadComparison",
       "easyExplanation": [
@@ -1706,7 +1708,7 @@
           "3": "軸引張を加えても円の中心が移らないとする",
           "4": "単軸引張の円の中心を原点とする"
         },
-        "sha256": "e415becc61883592f8f960b7ca27b334b80355dfd723b8470a2cf4990cad4501"
+        "sha256": "82a589ea3bc92083fe773ea76986a37c9675a761ddbe082699b5039626a33882"
       },
       "answerSummary": "②の純トルクです。四つの候補のうち、モール円の中心が0、半径がsになるのは②です。",
       "preFigureImage": "s2align2_17",
@@ -1745,7 +1747,8 @@
       "officialRef": "問2-18",
       "role": "primary",
       "relatedFormulas": [
-        "mohr",
+        "principal-stress-mohr",
+        "plane-principal",
         "stress-transformation"
       ],
       "preFigureImage": "s2PrincipalSetup",
@@ -1781,7 +1784,7 @@
           "2": "元のx面の応力と倍角を選ぶ",
           "3": "倍角を選ぶ"
         },
-        "sha256": "766fc7f023394baa38801c5c9ffe9e07135b73b5258b9de8a4ec7d7333016b4d"
+        "sha256": "f5489d38997b6b0587fe035a5a2565171b33e17676d2ba4820bd8b16d3eea729"
       },
       "answerSummary": "最大主応力は65 MPaです。中心45 MPaに半径20 MPaを足します。\n正接が√3となる鋭角は60°です。実物の主軸角はその半分の30°です。",
       "preFigures": [
@@ -1823,7 +1826,6 @@
           ],
           "explanation": "【基礎】円の中心は $C=(55+35)/2=45\\,\\mathrm{MPa}$。元の面の点Aは、中心から横に $55-45=10$、縦に $10\\sqrt3$ だけ離れています（単位はMPa）。\n【考え方】半径は三平方の定理から $R=\\sqrt{10^2+(10\\sqrt3)^2}=\\sqrt{100+300}=20\\,\\mathrm{MPa}$。最大主応力は円の右端なので $\\sigma_1=C+R=45+20=65\\,\\mathrm{MPa}$ です。 正解は①です。\n【ポイント】最大値は平均に半径を足して求めます。\n【引っかけ】②の55 MPaは元のx面の応力です。この面にはせん断も働きます。",
           "relatedFormulas": [
-            "mohr",
             "stress-transformation"
           ],
           "editorialReview": {
@@ -1832,7 +1834,7 @@
             "distractorMisconceptions": {
               "2": "元のx面の応力を選ぶ"
             },
-            "sha256": "a1c99b1f952cc976a247f19838b88f5b22801732f256bc8bec64cd976d968caf"
+            "sha256": "a84482e22841582ec3111086229a410f9cf8e07bfe7f941c844f5d557cab1715"
           },
           "explanationMode": "guided"
         },
@@ -1877,7 +1879,6 @@
           ],
           "explanation": "【基礎】主方向はせん断応力が0になる面の法線方向です。\n【考え方】主方向ではせん断応力が0なので $\\tan(2\\theta_p)=2\\tau_{xy}/(\\sigma_x-\\sigma_y)$ です。代入すると $\\tan(2\\theta_p)=2(10\\sqrt3)/(55-35)=20\\sqrt3/20=\\sqrt3$ です。\n【ポイント】$\\tan60^\\circ=\\sqrt3$ です。モール円の中心から元の面の点Aへは右に10、上に $10\\sqrt3$ 進むので、右端（最大主応力）までの中心角は鋭角の $60^\\circ$。これは倍角なので $\\theta_p=60^\\circ/2=30^\\circ$ です。 正解は②です。\n【引っかけ】①の60°はモール円での角度です。実物の角度にするには2で割ります。",
           "relatedFormulas": [
-            "mohr",
             "stress-transformation"
           ],
           "editorialReview": {
@@ -1886,7 +1887,7 @@
             "distractorMisconceptions": {
               "1": "倍角60°を選ぶ"
             },
-            "sha256": "f78870c07b339bd012fe68e4945e5010cdd874addeff134d4e9cb69bc4425a5f"
+            "sha256": "2563fffbcef6096f51f7b5d9cfddbb72b1f7982e02dc6cb960bad5a0df039596"
           },
           "explanationMode": "guided"
         }
@@ -1916,7 +1917,8 @@
       "officialRef": "問2-19",
       "role": "primary",
       "relatedFormulas": [
-        "mohr"
+        "plane-principal",
+        "principal-stress-3d"
       ],
       "easyExplanation": [
         {
@@ -1956,7 +1958,7 @@
           "2": "主応力の和が元の垂直応力の和と一致しない",
           "4": "和が一致するだけで正解とする"
         },
-        "sha256": "29dd3424e04edf4dad4979cf5588603f6ea23af27d7def044a3c23ca9178ef75"
+        "sha256": "a0f7276ce2dc9dca9579d099fb432ee74b1f0e4d960e6aa5c567d46e7271f409"
       },
       "answerSummary": "最大主応力：主応力は、せん断応力を含む応力行列の固有値です。\n中間主応力：特性方程式の根は40、−20、−20 MPaです。\n最小主応力：−20 MPaは重根なので、2つの主応力が同じ値になります。",
       "officialQuestionItems": [
@@ -2005,7 +2007,8 @@
           ],
           "explanation": "【基礎】主応力は、せん断応力を含む応力行列の固有値です。\n【考え方】正解は1です。主方向では、その方向の面に働く応力ベクトルが面の法線と同じ直線上にあり、せん断がなくなります。法線を$\\mathbf n$とすると$\\mathbf S\\mathbf n=\\sigma\\mathbf n$です。 これが固有値の式なので、主応力は応力行列の固有値です。\n【ポイント】主方向の法線$\\mathbf n$には$(\\mathbf S-\\sigma\\mathbf I)\\mathbf n=\\mathbf0$が成立します。係数行列が逆行列を持つと、両辺へ掛けて$\\mathbf n=\\mathbf0$しか残りません。 面の向きを表す非零の矢印が必要なので、逆行列を持たない条件$\\det(\\mathbf S-\\sigma\\mathbf I)=0$を使います。\n【引っかけ】2：「$20\\ \\mathrm{MPa}$」ではなく、$40\\ \\mathrm{MPa}$です。主方向では、その方向の面に働く応力ベクトルが面の法線と同じ直線上にあり、せん断がなくなります。法線を$\\mathbf n$とすると$\\mathbf S\\mathbf n=\\sigma\\mathbf n$です。 これが固有値の式なので、主応力は応力行列の固有値です。",
           "relatedFormulas": [
-            "mohr"
+            "plane-principal",
+            "principal-stress-3d"
           ],
           "editorialReview": {
             "officialPoint": "三次元応力状態から主応力を求める／個別の質問：最大主応力",
@@ -2013,7 +2016,7 @@
             "distractorMisconceptions": {
               "2": "「$20\\ \\mathrm{MPa}$」ではなく、$40\\ \\mathrm{MPa}$です。主方向では、その方向の面に働く応力ベクトルが面の法線と同じ直線上にあり、せん断がなくなります。法線を$\\mathbf n$とすると$\\mathbf S\\mathbf n=\\sigma\\mathbf n$です。\n\nこれが固有値の式なので、主応力は応力行列の固有値です。"
             },
-            "sha256": "4177fb524db25947c3fd28bd85ea154cff71f3ecb7afde551918a91d85944d7f"
+            "sha256": "1ac95fa81eaf67be2100bceef111e8c1842c62b5085e1f2b70265c300d2d5c86"
           },
           "explanationMode": "guided"
         },
@@ -2044,7 +2047,8 @@
           ],
           "explanation": "【基礎】特性方程式の根は40、−20、−20 MPaです。\n【考え方】正解は2です。負号を掛けて$\\sigma^3-1200\\sigma-16000=0$です。$(\\sigma-40)(\\sigma^2+40\\sigma+400)=(\\sigma-40)(\\sigma+20)^2=0$より、根は$40,-20,-20$です。 同じ根も二つ数え、大きい順に並べた③です。\n【ポイント】特性方程式の根は40、−20、−20 MPaです。\n【引っかけ】1：「$20\\ \\mathrm{MPa}$」ではなく、$-20\\ \\mathrm{MPa}$です。負号を掛けて$\\sigma^3-1200\\sigma-16000=0$です。$(\\sigma-40)(\\sigma^2+40\\sigma+400)=(\\sigma-40)(\\sigma+20)^2=0$より、根は$40,-20,-20$です。 同じ根も二つ数え、大きい順に並べた③です。",
           "relatedFormulas": [
-            "mohr"
+            "plane-principal",
+            "principal-stress-3d"
           ],
           "editorialReview": {
             "officialPoint": "三次元応力状態から主応力を求める／個別の質問：中間主応力",
@@ -2052,7 +2056,7 @@
             "distractorMisconceptions": {
               "1": "「$20\\ \\mathrm{MPa}$」ではなく、$-20\\ \\mathrm{MPa}$です。負号を掛けて$\\sigma^3-1200\\sigma-16000=0$です。$(\\sigma-40)(\\sigma^2+40\\sigma+400)=(\\sigma-40)(\\sigma+20)^2=0$より、根は$40,-20,-20$です。\n\n同じ根も二つ数え、大きい順に並べた③です。"
             },
-            "sha256": "81ef92391293f36bbc5a7214f08fce306a6a09317b32637f85a4fb256fb854f8"
+            "sha256": "a4ec3b18e3ee5318061f017359dc808ebdabc5928d6a7cf6efa04b3122ca6aaa"
           },
           "explanationMode": "guided"
         },
@@ -2087,7 +2091,8 @@
           ],
           "explanation": "【基礎】−20 MPaは重根なので、2つの主応力が同じ値になります。\n【考え方】正解は1です。因数分解した特性方程式は$-(\\lambda-40)(\\lambda+20)^2=0$です。$\\lambda=-20$は二重の根です。大きい順に並べても最後は$-20\\ \\mathrm{MPa}$です。対角成分の和が0なので、主応力の和$40-20-20=0$とも一致します。\n【ポイント】$(1,1,1)^T$へ応力行列を掛けると、各行は$0+20+20=40$なので、積は元のベクトルの40倍です。次に$(1,-1,0)^T$なら積は$(-20,20,0)^T=-20(1,-1,0)^T$です。 $(1,0,-1)^T$にも同じ倍率−20が対応します。異なる二方向に同じ固有値があるため、−20が二つ現れても誤りではありません。 因数分解した根が、本当に行列の特別な倍率になっていると確かめられます。\n【引っかけ】2：「$-40\\ \\mathrm{MPa}$」ではなく、$-20\\ \\mathrm{MPa}$です。因数分解した特性方程式は$-(\\lambda-40)(\\lambda+20)^2=0$です。$\\lambda=-20$は二重の根です。大きい順に並べても最後は$-20\\ \\mathrm{MPa}$です。対角成分の和が0なので、主応力の和$40-20-20=0$とも一致します。",
           "relatedFormulas": [
-            "mohr"
+            "plane-principal",
+            "principal-stress-3d"
           ],
           "editorialReview": {
             "officialPoint": "三次元応力状態から主応力を求める／個別の質問：最小主応力",
@@ -2095,7 +2100,7 @@
             "distractorMisconceptions": {
               "2": "「$-40\\ \\mathrm{MPa}$」ではなく、$-20\\ \\mathrm{MPa}$です。因数分解した特性方程式は$-(\\lambda-40)(\\lambda+20)^2=0$です。$\\lambda=-20$は二重の根です。大きい順に並べても最後は$-20\\ \\mathrm{MPa}$です。対角成分の和が0なので、主応力の和$40-20-20=0$とも一致します。"
             },
-            "sha256": "8d1ec7f139c39d0be2c0d7bef67e636aac43f66746277f80352c912d1101188a"
+            "sha256": "d88026582c119ed0702e18f780ed14b10ca4887a32efac7f161b85c3f20df03b"
           },
           "explanationMode": "guided"
         }
@@ -2125,7 +2130,7 @@
       "officialRef": "問2-20",
       "role": "primary",
       "relatedFormulas": [
-        "beam-reactions"
+        "beam-reactions-bmd"
       ],
       "preFigureImage": "s2Before2_20",
       "editorialReview": {
@@ -2136,7 +2141,7 @@
           "3": "AとCの反力を交換する",
           "4": "距離を無視して反力を等分する"
         },
-        "sha256": "24f47dc82f7e94740f55ab90a26a18421a7505a14db355d319c89008355b872c"
+        "sha256": "35214c8a84ae8b67a6c9326420d9b9fbd7d227057466c81fc0532dc76dc5e3cb"
       },
       "easyExplanation": [
         {
@@ -2212,7 +2217,7 @@
           ],
           "explanation": "【基礎】$R_A=-2\\,\\mathrm{kN}$、下向きです。\n【考え方】正解は1です。Cまわりのモーメントを釣り合わせます。反時計回りを正にすると $-2R_A-6\\times1+2\\times1=0$ です。$-2R_A=4$ から $R_A=-2\\,\\mathrm{kN}$。支持点を基準にすると、その支持反力のモーメントを消せます。\n【ポイント】上向きを正として$R_A,R_C$を仮定します。答えが負なら、実際の反力が下向きという意味です。 Cは浮き上がり止めがあり上下両方向の力を伝えられるので、負の反力も許されます。\n【引っかけ】2：「$+2\\,\\mathrm{kN}$」ではなく、$-2\\,\\mathrm{kN}$です。Cまわりのモーメントを釣り合わせます。反時計回りを正にすると $-2R_A-6\\times1+2\\times1=0$ です。$-2R_A=4$ から $R_A=-2\\,\\mathrm{kN}$。支持点を基準にすると、その支持反力のモーメントを消せます。",
           "relatedFormulas": [
-            "beam-reactions"
+            "beam-reactions-bmd"
           ],
           "editorialReview": {
             "officialPoint": "浮き上がり止めのある支点反力／個別の質問：Aの反力",
@@ -2220,7 +2225,7 @@
             "distractorMisconceptions": {
               "2": "「$+2\\,\\mathrm{kN}$」ではなく、$-2\\,\\mathrm{kN}$です。Cまわりのモーメントを釣り合わせます。反時計回りを正にすると $-2R_A-6\\times1+2\\times1=0$ です。$-2R_A=4$ から $R_A=-2\\,\\mathrm{kN}$。支持点を基準にすると、その支持反力のモーメントを消せます。"
             },
-            "sha256": "b69fbb667c37aa375309a2ca9a4f1e7aa63589919a0380478004ba5abd43c04a"
+            "sha256": "0aeda441b95b7bcd2dbd01dc9e7b37b9190ece4dfdb1f1fb9e11b64b01ea3a2e"
           },
           "explanationMode": "guided"
         },
@@ -2251,7 +2256,7 @@
           ],
           "explanation": "【基礎】$R_C=-6\\,\\mathrm{kN}$、下向きです。\n【考え方】正解は1です。Aまわりの釣合いは $6\\times1+2R_C+2\\times3=0$ です。$2R_C=-12$ より $R_C=-6\\,\\mathrm{kN}$。等分した−4 kNでは回転を止められません。鉛直合力も $-2-6+6+2=0$ となります。\n【ポイント】$R_C=-6\\,\\mathrm{kN}$、下向きです。\n【引っかけ】2：「$-4\\,\\mathrm{kN}$」ではなく、$-6\\,\\mathrm{kN}$です。Aまわりの釣合いは $6\\times1+2R_C+2\\times3=0$ です。$2R_C=-12$ より $R_C=-6\\,\\mathrm{kN}$。等分した−4 kNでは回転を止められません。鉛直合力も $-2-6+6+2=0$ となります。",
           "relatedFormulas": [
-            "beam-reactions"
+            "beam-reactions-bmd"
           ],
           "editorialReview": {
             "officialPoint": "浮き上がり止めのある支点反力／個別の質問：Cの反力",
@@ -2259,7 +2264,7 @@
             "distractorMisconceptions": {
               "2": "「$-4\\,\\mathrm{kN}$」ではなく、$-6\\,\\mathrm{kN}$です。Aまわりの釣合いは $6\\times1+2R_C+2\\times3=0$ です。$2R_C=-12$ より $R_C=-6\\,\\mathrm{kN}$。等分した−4 kNでは回転を止められません。鉛直合力も $-2-6+6+2=0$ となります。"
             },
-            "sha256": "6bbcf5d1e316c8cec010021ba0a94773a51bb86671fcb93e073149e06467cb2c"
+            "sha256": "ad98678425d6c494abeeb469cb7096204a9b6ecfd823a9873fa097485d539cb1"
           },
           "explanationMode": "guided"
         }
@@ -2291,7 +2296,7 @@
       "officialRef": "問2-21",
       "role": "primary",
       "relatedFormulas": [
-        "beam-reactions"
+        "beam-reactions-bmd"
       ],
       "preFigureImage": "s2OverhangBeamSetup",
       "easyExplanation": [
@@ -2338,7 +2343,7 @@
           "3": "自由端で曲げモーメントが最大とする",
           "4": "区間内の曲げを釣合いなしに推定する"
         },
-        "sha256": "e29ddc890daba8a6ca686e5fe68932a7dd0d0e5269867580beb1a697d0ab80fd"
+        "sha256": "cf09795984fe101dfe33c11fe322dbe427345c7c872105ef988922ca90df5e43"
       },
       "answerSummary": "①。Cで $M=-12\\,\\mathrm{kN\\,m}$ となり、曲げモーメントの絶対値が最大です。",
       "preFigures": [
@@ -2374,7 +2379,7 @@
       "officialRef": "問2-22",
       "role": "primary",
       "relatedFormulas": [
-        "beam-reactions"
+        "beam-reactions-bmd"
       ],
       "preFigureImage": "s2Before2_22",
       "editorialReview": {
@@ -2385,7 +2390,7 @@
           "3": "合力の位置を区間端とする",
           "4": "合力と作用位置の半分を重ねて誤る"
         },
-        "sha256": "d97468239e80446421b3bd5e95fe280f9b01619893454be39d795888f8e24d68"
+        "sha256": "a20e4d9045ec68e5910a3077df333b715ea1675fa4ceaf4b34b23c6b14c235c3"
       },
       "easyExplanation": [
         {
@@ -2447,7 +2452,8 @@
       "officialRef": "問2-23",
       "role": "primary",
       "relatedFormulas": [
-        "beam-reactions"
+        "beam-curvature",
+        "beam-reactions-bmd"
       ],
       "preFigureImage": "s2Before2_23",
       "editorialReview": {
@@ -2458,7 +2464,7 @@
           "2": "非零の曲げでも曲率0とする",
           "3": "横荷重がないのに曲げが位置に比例するとする"
         },
-        "sha256": "f8ee965dda208dfec2074036ee3111a98d9ca17adc42ed40d4e26fd9ae7a0cd0"
+        "sha256": "1f55158e8d9971b09d49db95b31e59da3bca5f0ddcb98e2a7fd6ebad50c8a543"
       },
       "easyExplanation": [
         {
@@ -2524,8 +2530,8 @@
       "role": "primary",
       "figure": "none",
       "relatedFormulas": [
-        "beam-deflection",
-        "inertia"
+        "beam-section-properties",
+        "beam-deflection-EI"
       ],
       "preFigureImage": "s2Before2_24",
       "editorialReview": {
@@ -2536,7 +2542,7 @@
           "2": "高さの三乗の効果を落とす",
           "3": "断面と材料の倍率を逆に扱う"
         },
-        "sha256": "761fdf7ac301f461458c7e62096e036d1e425b564602c66be5154c38e040463f"
+        "sha256": "54a084ad6b0fcb632d8b5d9bdb2e9da6e30bbaae1194df0627e58c0c9b242288"
       },
       "easyExplanation": [
         {
@@ -2598,8 +2604,7 @@
       "officialRef": "問2-25",
       "role": "primary",
       "relatedFormulas": [
-        "bending",
-        "inertia"
+        "beam-section-properties"
       ],
       "preFigureImage": "s2Before2_25",
       "editorialReview": {
@@ -2610,7 +2615,7 @@
           "2": "三角形の図心と最遠縁の距離を取り違える",
           "4": "外形だけが同じひし形を正方形と同等とする"
         },
-        "sha256": "eaedb4c54fb62e3a9a4daad3206df941aa85b76835509af9cb5753f645ac9e94"
+        "sha256": "07f2d4eb4ed2fb398437dc77f0f3811bc641e879dfa20614a848d4f4a9fed7ba"
       },
       "easyExplanation": [
         {
@@ -2672,7 +2677,7 @@
       "officialRef": "問2-26",
       "role": "primary",
       "relatedFormulas": [
-        "inertia"
+        "beam-section-properties"
       ],
       "preFigureImage": "s2Before2_26",
       "editorialReview": {
@@ -2683,7 +2688,7 @@
           "3": "平行軸の追加項を落とす",
           "4": "三部分同値と軸のずれの省略をともに認める"
         },
-        "sha256": "d884fe7ffa8724e21a46562fac2e1b7a2cad20e41580db08840b0badbecae8d9"
+        "sha256": "22a02dc0bbcb64289b60235c8706d96f85047f5448ceafdabad455ba3ebed896"
       },
       "easyExplanation": [
         {
@@ -2756,7 +2761,7 @@
           ],
           "explanation": "【基礎】ウェブⅡは幅b、高さhで、その中央を軸が通ります。\n【考え方】正解は1です。Ⅱは幅$b$、高さ$h$の長方形で、$y$軸が図心を通ります。よって$I_{\\rm II}=bh^3/12$で、アは正しいです。\n【ポイント】ウェブⅡは幅b、高さhで、その中央を軸が通ります。\n【引っかけ】2：「誤り」ではなく、正しいです。Ⅱは幅$b$、高さ$h$の長方形で、$y$軸が図心を通ります。よって$I_{\\rm II}=bh^3/12$で、アは正しいです。",
           "relatedFormulas": [
-            "inertia"
+            "beam-section-properties"
           ],
           "editorialReview": {
             "officialPoint": "組み立て断面を同じ軸へ換算する／個別の質問：ウェブの断面二次モーメント",
@@ -2764,7 +2769,7 @@
             "distractorMisconceptions": {
               "2": "「誤り」ではなく、正しいです。Ⅱは幅$b$、高さ$h$の長方形で、$y$軸が図心を通ります。よって$I_{\\rm II}=bh^3/12$で、アは正しいです。"
             },
-            "sha256": "b7bff521253ad0c70349bd0d4164638540a287f7ae026396f039e28b328ed695"
+            "sha256": "149f6c057469aa8b6c192aff06a836b764d64f32e93b8e258cce7378a1dea188"
           },
           "explanationMode": "guided"
         },
@@ -2799,7 +2804,7 @@
           ],
           "explanation": "【基礎】上下のフランジ同士は等しいですが、ウェブとは異なります。\n【考え方】正解は2です。ⅠとⅢは幅$h$、高さ$b$です。自分の図心軸なら$I_c=hb^3/12$ですが、全体の$y$軸から距離$a=(h+b)/2$だけ離れています。 平行軸の定理$I=I_c+Aa^2$を使い、$I_{\\rm I}=I_{\\rm III}=hb^3/12+bh[(h+b)/2]^2$です。離れた材料ほど曲げに効くため、距離の二乗が加わります。\n【ポイント】例えば$b=2,\\ h=10$ mmなら、ウェブは$2\\times10^3/12\\approx166.7\\,\\mathrm{mm^4}$です。各フランジは自分の図心の値$10\\times2^3/12\\approx6.7$に、面積20と距離6 mmによる$20\\times6^2=720$を加え、約726.7です。 全体は$166.7+2\\times726.7\\approx1620\\,\\mathrm{mm^4}$です。軸のずれの寄与を落とすと、大部分を失います。\n【引っかけ】1：「正しい」ではなく、誤りです。ⅠとⅢは幅$h$、高さ$b$です。自分の図心軸なら$I_c=hb^3/12$ですが、全体の$y$軸から距離$a=(h+b)/2$だけ離れています。 平行軸の定理$I=I_c+Aa^2$を使い、$I_{\\rm I}=I_{\\rm III}=hb^3/12+bh[(h+b)/2]^2$です。離れた材料ほど曲げに効くため、距離の二乗が加わります。",
           "relatedFormulas": [
-            "inertia"
+            "beam-section-properties"
           ],
           "editorialReview": {
             "officialPoint": "組み立て断面を同じ軸へ換算する／個別の質問：3つの部材の比較",
@@ -2807,7 +2812,7 @@
             "distractorMisconceptions": {
               "1": "「正しい」ではなく、誤りです。ⅠとⅢは幅$h$、高さ$b$です。自分の図心軸なら$I_c=hb^3/12$ですが、全体の$y$軸から距離$a=(h+b)/2$だけ離れています。\n\n平行軸の定理$I=I_c+Aa^2$を使い、$I_{\\rm I}=I_{\\rm III}=hb^3/12+bh[(h+b)/2]^2$です。離れた材料ほど曲げに効くため、距離の二乗が加わります。"
             },
-            "sha256": "eec80204b34bd8da0c3aedbcb39bbdd415ef46e53b1b163fddab900b86c09dbb"
+            "sha256": "6d41621f293cb46d17fa1194b4959f9d7ab43cb44573ec097abee65abeb09379"
           },
           "explanationMode": "guided"
         },
@@ -2842,7 +2847,7 @@
           ],
           "explanation": "【基礎】フランジの軸のずれによる平行軸の追加項が抜けています。\n【考え方】正解は1です。全体の水平軸からの距離を$z$、小部分自身の図心からの距離を$z_c$、両軸のずれを$a$とすれば$z=z_c+a$です。$I=\\int(z_c+a)^2dA=\\int z_c^2dA+2a\\int z_c\\,dA+a^2\\int dA$です。 小部分の図心を原点としたので$\\int z_c\\,dA=0$となり、$I=I_c+Aa^2$です。水平の軸名$y$と、その軸からの距離$z$を区別して読めます。\n【ポイント】部品を別々に机の上へ置けば、各部の図心はそれぞれの中央にあります。しかし組み立てたI形断面では、上下フランジは全体の中央軸から離れています。 全体が曲がると、その離れた位置の材料には大きな伸び縮みが生じます。この効果が$Aa^2$です。 フランジ自身の中央軸の小さい値$hb^3/12$だけを足すと、I形に組んだことによる曲げ抵抗の大部分を落としてしまいます。\n【引っかけ】2：「正しい」ではなく、誤りです。全体の水平軸からの距離を$z$、小部分自身の図心からの距離を$z_c$、両軸のずれを$a$とすれば$z=z_c+a$です。$I=\\int(z_c+a)^2dA=\\int z_c^2dA+2a\\int z_c\\,dA+a^2\\int dA$です。 小部分の図心を原点としたので$\\int z_c\\,dA=0$となり、$I=I_c+Aa^2$です。水平の軸名$y$と、その軸からの距離$z$を区別して読めます。",
           "relatedFormulas": [
-            "inertia"
+            "beam-section-properties"
           ],
           "editorialReview": {
             "officialPoint": "組み立て断面を同じ軸へ換算する／個別の質問：全体の断面二次モーメント",
@@ -2850,7 +2855,7 @@
             "distractorMisconceptions": {
               "2": "「正しい」ではなく、誤りです。全体の水平軸からの距離を$z$、小部分自身の図心からの距離を$z_c$、両軸のずれを$a$とすれば$z=z_c+a$です。$I=\\int(z_c+a)^2dA=\\int z_c^2dA+2a\\int z_c\\,dA+a^2\\int dA$です。\n\n小部分の図心を原点としたので$\\int z_c\\,dA=0$となり、$I=I_c+Aa^2$です。水平の軸名$y$と、その軸からの距離$z$を区別して読めます。"
             },
-            "sha256": "3fcbb845212224e41e58d7f18b3f29746356236ab5fb6d8af422284a8df3f247"
+            "sha256": "1c3b0b640e968d94ae88fba238923b6044006c58195be33be3ac61074c274052"
           },
           "explanationMode": "guided"
         }
@@ -2882,7 +2887,8 @@
       "officialRef": "問2-27",
       "role": "primary",
       "relatedFormulas": [
-        "truss-joint"
+        "truss-joint-method",
+        "beam-reactions-bmd"
       ],
       "preFigureImage": "s2Truss2BarSetup",
       "easyExplanation": [
@@ -2925,7 +2931,7 @@
           "2": "二部材の値を交換する",
           "3": "値を交換した上で引張を圧縮とする"
         },
-        "sha256": "0c4d0702074455a12b05bde7c6f38169e34d0e4ecd68ed172ea951aefcbfc58e"
+        "sha256": "afae66d6432062b493e7a1a5f3371a7a9557b8f2c62e23f92348f9a41f9b5bda"
       },
       "answerSummary": "部材1の軸力：$S_1=W/2$です。\n部材2の軸力：$S_2=\\sqrt3W/2$です。",
       "preFigures": [
@@ -2975,7 +2981,8 @@
           ],
           "explanation": "【基礎】$S_1=W/2$です。\n【考え方】正解は1です。水平の釣合いから $S_1\\cos30^\\circ=S_2\\cos60^\\circ$、よって $S_2=\\sqrt3S_1$。鉛直の釣合いへ入れると $S_1/2+3S_1/2=W$ なので $S_1=W/2$ です。\n【ポイント】部材は軸力だけを伝えるので、Cに働く力はそれぞれ部材に沿います。最初に両部材を引張りと仮定し、Cから天井へ向かう矢印を描きます。 水平成分は左右で打ち消し、鉛直成分の和で$W$を支えます。\n【引っかけ】2：「$\\sqrt3W/2$（引張）」ではなく、$W/2$（引張）です。水平の釣合いから $S_1\\cos30^\\circ=S_2\\cos60^\\circ$、よって $S_2=\\sqrt3S_1$。鉛直の釣合いへ入れると $S_1/2+3S_1/2=W$ なので $S_1=W/2$ です。",
           "relatedFormulas": [
-            "truss-joint"
+            "truss-joint-method",
+            "beam-reactions-bmd"
           ],
           "editorialReview": {
             "officialPoint": "荷重を吊る2部材トラスの部材内力(節点法)／個別の質問：部材1の軸力",
@@ -2983,7 +2990,7 @@
             "distractorMisconceptions": {
               "2": "「$\\sqrt3W/2$（引張）」ではなく、$W/2$（引張）です。水平の釣合いから $S_1\\cos30^\\circ=S_2\\cos60^\\circ$、よって $S_2=\\sqrt3S_1$。鉛直の釣合いへ入れると $S_1/2+3S_1/2=W$ なので $S_1=W/2$ です。"
             },
-            "sha256": "cf4dc8c692178b78fb3f0af9906a9ba66da2eab58df852e948f69d7b0503b5ec"
+            "sha256": "453be96ee003e4ebb3836c2f15e6734f659bf617419ad4323d80ecba85aaded1"
           },
           "explanationMode": "guided"
         },
@@ -3024,7 +3031,8 @@
           ],
           "explanation": "【基礎】$S_2=\\sqrt3W/2$です。\n【考え方】正解は2です。水平の釣合いによる $S_2=\\sqrt3S_1$ へ $S_1=W/2$ を代入します。角度が左右で違うので軸力は等分されません。両方とも正の値になり、Cから天井へ引く向きの仮定が合っています。\n【ポイント】$W=10\\,\\mathrm{kN}$なら$S_1=5\\,\\mathrm{kN}$、$S_2=5\\sqrt3\\approx8.66\\,\\mathrm{kN}$です。水平方向は$5(\\sqrt3/2)\\approx4.33$と$8.66(1/2)\\approx4.33$kNが逆向きに打ち消します。 鉛直方向は$5(1/2)=2.5$と$8.66(\\sqrt3/2)=7.5$kNで、合計10 kNです。力の大きさの和13.66 kNを荷重10 kNと直接比べるのではなく、同じ方向へ分解してから足します。\n【引っかけ】1：「$W/2$（引張）」ではなく、$\\sqrt3W/2$（引張）です。水平の釣合いによる $S_2=\\sqrt3S_1$ へ $S_1=W/2$ を代入します。角度が左右で違うので軸力は等分されません。両方とも正の値になり、Cから天井へ引く向きの仮定が合っています。",
           "relatedFormulas": [
-            "truss-joint"
+            "truss-joint-method",
+            "beam-reactions-bmd"
           ],
           "editorialReview": {
             "officialPoint": "荷重を吊る2部材トラスの部材内力(節点法)／個別の質問：部材2の軸力",
@@ -3032,7 +3040,7 @@
             "distractorMisconceptions": {
               "1": "「$W/2$（引張）」ではなく、$\\sqrt3W/2$（引張）です。水平の釣合いによる $S_2=\\sqrt3S_1$ へ $S_1=W/2$ を代入します。角度が左右で違うので軸力は等分されません。両方とも正の値になり、Cから天井へ引く向きの仮定が合っています。"
             },
-            "sha256": "eb21dd960e5631690ca5f8fb5f66a63486b816c5782ec562300f48ac4db973e0"
+            "sha256": "f367f89467d5578b8781d138aae52dd909185dc1888559f35ee6b9b8e1419208"
           },
           "explanationMode": "guided"
         }
@@ -3062,7 +3070,7 @@
       "officialRef": "問2-28",
       "role": "primary",
       "relatedFormulas": [
-        "beam-reactions"
+        "beam-reactions-bmd"
       ],
       "preFigureImage": "s2Before2_28",
       "editorialReview": {
@@ -3073,7 +3081,7 @@
           "2": "ピン支持に反力モーメントを置く",
           "3": "荷重点の偏りを無視して反力を等分する"
         },
-        "sha256": "8fa3167179014dcfbadf810f7420bd7b4f30d63e2fad953fed3bde105a54874a"
+        "sha256": "f0c3bad53de7d147d31cc501e76d5561f198b574217d90e95a17b71b6861c2d7"
       },
       "easyExplanation": [
         {
@@ -3137,7 +3145,7 @@
       "officialRef": "問2-29",
       "role": "primary",
       "relatedFormulas": [
-        "beam-reactions"
+        "beam-reactions-bmd"
       ],
       "preFigureImage": "s2CantReactionsSetup",
       "easyExplanation": [
@@ -3180,7 +3188,7 @@
           "2": "分布荷重の力だけ足してモーメントを落とす",
           "3": "分布荷重の強さを合力と混同する"
         },
-        "sha256": "886d8aab2181937b90e063405ba01ec0ee88f55532dabdfb607c4b51169128a4"
+        "sha256": "e431962bc3d39e51d6225115948994e6333090fb95e9afc23b6153dfedb9a885"
       },
       "answerSummary": "鉛直反力：集中荷重5 kNと、分布荷重の合力4 kNの両方を支えます。\n固定モーメント：集中荷重の腕はL、分布荷重の合力の腕はL/2です。",
       "preFigures": [
@@ -3230,7 +3238,7 @@
           ],
           "explanation": "【基礎】集中荷重5 kNと、分布荷重の合力4 kNの両方を支えます。\n【考え方】正解は2です。分布荷重の合力は$wL=2\\times2=4\\ \\mathrm{kN}$で、集中荷重と同じ下向きです。鉛直方向の釣合いより$R_D=P+wL=5+4=9\\ \\mathrm{kN}$です。反力の向きは上向きです。\n【ポイント】全長の分布荷重の合力は$wL=2\\times2=4\\,\\mathrm{kN}$で、作用位置は全長の中央です。したがって固定端Dからの距離は$L/2=1\\,\\mathrm m$です。\n【引っかけ】1：「$5\\ \\mathrm{kN}$」ではなく、$9\\ \\mathrm{kN}$です。分布荷重の合力は$wL=2\\times2=4\\ \\mathrm{kN}$で、集中荷重と同じ下向きです。鉛直方向の釣合いより$R_D=P+wL=5+4=9\\ \\mathrm{kN}$です。反力の向きは上向きです。",
           "relatedFormulas": [
-            "beam-reactions"
+            "beam-reactions-bmd"
           ],
           "editorialReview": {
             "officialPoint": "片持ちはりの固定端反力と固定モーメント／個別の質問：鉛直反力",
@@ -3238,7 +3246,7 @@
             "distractorMisconceptions": {
               "1": "「$5\\ \\mathrm{kN}$」ではなく、$9\\ \\mathrm{kN}$です。分布荷重の合力は$wL=2\\times2=4\\ \\mathrm{kN}$で、集中荷重と同じ下向きです。鉛直方向の釣合いより$R_D=P+wL=5+4=9\\ \\mathrm{kN}$です。反力の向きは上向きです。"
             },
-            "sha256": "1f8eecbaa4bede96993fbd515687082a6dce79e3b37da899df9f42cfd8f63c48"
+            "sha256": "4f96819137186275954153cae1f3fe8286d4b0d6fa2764ad81884f8e8afe0d51"
           },
           "explanationMode": "guided"
         },
@@ -3279,7 +3287,7 @@
           ],
           "explanation": "【基礎】集中荷重の腕はL、分布荷重の合力の腕はL/2です。\n【考え方】正解は1です。固定端まわりのモーメントを釣り合わせます。$M_D=PL+(wL)(L/2)=5\\times2+4\\times1=14\\ \\mathrm{kN\\,m}$です。10 kN mでは集中荷重分しか数えていません。\n【ポイント】鉛直方向だけを釣り合わせても、はりは回転しようとする場合があります。固定端は位置だけでなく傾きも止めるため、9 kNの上向き力に加え、荷重の回転作用を打ち消す14 kN·mのモーメントを伝えます。 反力9 kNを固定端の場所へ置くと、その点まわりの腕は0なので、反力そのものでは荷重のモーメントを消せません。力が合えば回転も自動で合う、というわけではありません。\n【引っかけ】2：「$10\\ \\mathrm{kN\\,m}$」ではなく、$14\\ \\mathrm{kN\\,m}$です。固定端まわりのモーメントを釣り合わせます。$M_D=PL+(wL)(L/2)=5\\times2+4\\times1=14\\ \\mathrm{kN\\,m}$です。10 kN mでは集中荷重分しか数えていません。",
           "relatedFormulas": [
-            "beam-reactions"
+            "beam-reactions-bmd"
           ],
           "editorialReview": {
             "officialPoint": "片持ちはりの固定端反力と固定モーメント／個別の質問：固定モーメント",
@@ -3287,7 +3295,7 @@
             "distractorMisconceptions": {
               "2": "「$10\\ \\mathrm{kN\\,m}$」ではなく、$14\\ \\mathrm{kN\\,m}$です。固定端まわりのモーメントを釣り合わせます。$M_D=PL+(wL)(L/2)=5\\times2+4\\times1=14\\ \\mathrm{kN\\,m}$です。10 kN mでは集中荷重分しか数えていません。"
             },
-            "sha256": "b85e84534c1e445e4f2d82dec7bb783273ee12a38e88261bef743d99fa97d4ac"
+            "sha256": "dc1c5490b03d3a4c22b5ac6244be41a440f1ade070ad3fb179c6a614916fcfe0"
           },
           "explanationMode": "guided"
         }
@@ -3320,7 +3328,7 @@
       "role": "primary",
       "relatedFormulas": [
         "thin-cylinder",
-        "poisson"
+        "cylinder-strain"
       ],
       "easyExplanation": [
         {
@@ -3378,7 +3386,7 @@
           "3": "体積変化を2倍に過大評価する",
           "4": "軸方向だけなど一部の寄与で評価する"
         },
-        "sha256": "e548096fd3aab460ffdd4d21c9d767c2e114c3d21438a97a765c916d843dda1a"
+        "sha256": "1ae78f9f6909b3543f2dcb5a5f60c958ffde9d13c9e5ece486c1a3a612349f6d"
       },
       "answerSummary": "②、約3.0 Lの増加です。円筒を縦に割ると受圧面の投影は長方形、ふた側を取り出すと受圧面は円になります。",
       "officialQuestionItems": [
@@ -3482,7 +3490,8 @@
       "role": "primary",
       "figure": "none",
       "relatedFormulas": [
-        "yield-criteria"
+        "yield-criteria",
+        "maximum-shear"
       ],
       "easyExplanation": [
         {
@@ -3518,7 +3527,7 @@
           "2": "最大主応力をミーゼス相当応力の代わりにする",
           "4": "三軸への共通加算を相当応力にも加える"
         },
-        "sha256": "0034508b534ba8f1bc9b43b43ce42556c1a62fa3ff41c07b257f0b9f6ee3260b"
+        "sha256": "39681b9c750606595f761b088df0924ed13c99818de64a6a2c7304e1f7cbfd77"
       },
       "answerSummary": "③。A・Bとも相当応力は約159 MPa。降伏応力180 MPaより小さく、どちらも降伏しません。",
       "officialQuestionItems": [
@@ -3548,8 +3557,8 @@
       "role": "primary",
       "figure": "none",
       "relatedFormulas": [
-        "yield-criteria",
-        "mohr"
+        "principal-stress-3d",
+        "maximum-shear"
       ],
       "preFigureImage": "s2Before2_33",
       "editorialReview": {
@@ -3560,7 +3569,7 @@
           "2": "法線成分と三種類の面の対応を取り違える",
           "4": "主軸に一致する法線と等成分の法線を取り違える"
         },
-        "sha256": "c1db5945e838273e2da5ca51bcf65bbbb0394fd0ff643aad4a6a507e890ecfa3"
+        "sha256": "a0c98fad22b2065f33e19c7203645d1ed6c6c0cb29de0036d86b99183456781f"
       },
       "easyExplanation": [
         {
@@ -3641,8 +3650,7 @@
           ],
           "explanation": "【基礎】Pは主応力面です。\n【考え方】正解は2です。$(0,1,0)$は主軸2に一致します。主軸に垂直な面では応力が法線方向だけを向き、せん断が0になるので、Pは主応力面です。\n【ポイント】法線は面に垂直に突き出す矢印です。$(a,b,c)$は主軸1・2・3方向への成分で、単位法線なら$a^2+b^2+c^2=1$です。 面そのものの線と、面へ垂直な法線を区別します。\n【引っかけ】1：「八面体面」ではなく、主応力面です。$(0,1,0)$は主軸2に一致します。主軸に垂直な面では応力が法線方向だけを向き、せん断が0になるので、Pは主応力面です。",
           "relatedFormulas": [
-            "yield-criteria",
-            "mohr"
+            "principal-stress-3d"
           ],
           "editorialReview": {
             "officialPoint": "面の法線から応力面を識別する／個別の質問：面P",
@@ -3650,7 +3658,7 @@
             "distractorMisconceptions": {
               "1": "「八面体面」ではなく、主応力面です。$(0,1,0)$は主軸2に一致します。主軸に垂直な面では応力が法線方向だけを向き、せん断が0になるので、Pは主応力面です。"
             },
-            "sha256": "fc81cbef2920caedaf06b1c5b1bfc091cf191a22c2df49c186c404cce4bfe73c"
+            "sha256": "c53a8224ba4beae2416dd929cac8bebed4c2c2975c4270bf6c143701be93e323"
           },
           "explanationMode": "guided"
         },
@@ -3685,8 +3693,7 @@
           ],
           "explanation": "【基礎】Qは最大せん断面の一つです。\n【考え方】正解は1です。$(1,0,1)/\\sqrt2$は主軸1と3へ同じ成分を持ちます。各軸との角度は45°で、最大と最小の主応力の差を最も強くせん断へ変える面です。 その大きさは$(\\sigma_1-\\sigma_3)/2$なので、Qは最大せん断面の一つです。\n【ポイント】例えば$\\sigma_1=100,\\ \\sigma_3=20\\,\\mathrm{MPa}$なら、Qの法線$\\mathbf n=(1,0,1)/\\sqrt2$の面に働く応力は$\\mathbf t=(100,0,20)/\\sqrt2$です。面内の接線$\\mathbf m=(1,0,-1)/\\sqrt2$へ投影すると$\\mathbf m\\cdot\\mathbf t=(100-20)/2=40\\,\\mathrm{MPa}$です。 最大と最小の差の半分がせん断になることを、この分解でも確認できます。\n【引っかけ】2：「主応力面」ではなく、最大せん断面の一つです。$(1,0,1)/\\sqrt2$は主軸1と3へ同じ成分を持ちます。各軸との角度は45°で、最大と最小の主応力の差を最も強くせん断へ変える面です。 その大きさは$(\\sigma_1-\\sigma_3)/2$なので、Qは最大せん断面の一つです。",
           "relatedFormulas": [
-            "yield-criteria",
-            "mohr"
+            "principal-stress-3d"
           ],
           "editorialReview": {
             "officialPoint": "面の法線から応力面を識別する／個別の質問：面Q",
@@ -3694,7 +3701,7 @@
             "distractorMisconceptions": {
               "2": "「主応力面」ではなく、最大せん断面の一つです。$(1,0,1)/\\sqrt2$は主軸1と3へ同じ成分を持ちます。各軸との角度は45°で、最大と最小の主応力の差を最も強くせん断へ変える面です。\n\nその大きさは$(\\sigma_1-\\sigma_3)/2$なので、Qは最大せん断面の一つです。"
             },
-            "sha256": "0349d556ff6db2efbc5656067802fb3242e607d47576d3f30271a7aaa77ee364"
+            "sha256": "a3fb54f929051543305583aebbb92432e8046ff190b201ca18827e56a83d6f69"
           },
           "explanationMode": "guided"
         },
@@ -3725,8 +3732,7 @@
           ],
           "explanation": "【基礎】Rは八面体面の一つです。\n【考え方】正解は2です。$(1,1,1)/\\sqrt3$は三成分が等しく、八面体面の一つです。各軸との角度は$\\cos^{-1}(1/\\sqrt3)\\approx54.7^\\circ$であり、45°のQとは違います。\n【ポイント】Rは八面体面の一つです。\n【引っかけ】1：「最大せん断面の一つ」ではなく、八面体面の一つです。$(1,1,1)/\\sqrt3$は三成分が等しく、八面体面の一つです。各軸との角度は$\\cos^{-1}(1/\\sqrt3)\\approx54.7^\\circ$であり、45°のQとは違います。",
           "relatedFormulas": [
-            "yield-criteria",
-            "mohr"
+            "principal-stress-3d"
           ],
           "editorialReview": {
             "officialPoint": "面の法線から応力面を識別する／個別の質問：面R",
@@ -3734,7 +3740,7 @@
             "distractorMisconceptions": {
               "1": "「最大せん断面の一つ」ではなく、八面体面の一つです。$(1,1,1)/\\sqrt3$は三成分が等しく、八面体面の一つです。各軸との角度は$\\cos^{-1}(1/\\sqrt3)\\approx54.7^\\circ$であり、45°のQとは違います。"
             },
-            "sha256": "2cdf5266981d46757ef2abf99eefa2743dce7020fb11056fc20819c6e2827303"
+            "sha256": "cdde34e1168eb5c323be07ef68d4004371007973b6454db889f8502f3ae7c817"
           },
           "explanationMode": "guided"
         }
@@ -3766,7 +3772,7 @@
       "figureImage": "s2BrittleDuctile",
       "figure": "helpful",
       "relatedFormulas": [
-        "brittle-ductile",
+        "principal-stress-3d",
         "yield-criteria"
       ],
       "easyExplanation": [
@@ -3809,7 +3815,7 @@
           "3": "静水圧成分だけで両者を判断する",
           "4": "最大主応力だけを全材料と全荷重へ適用する"
         },
-        "sha256": "7ea6afb70ca7b2cb9c00413d1d1ace0b6ddedc399a7abe3bce984ae5df6cb434"
+        "sha256": "1d4ca86ec2a81ece64c7d4da916db20fb4f8b2b55ad1716fb79cdd731bdde504"
       },
       "answerSummary": "脆性材料の引張破壊：引張りで割れやすい脆性材料では、最大の引張主応力に着目します。\n延性金属の降伏：延性金属の降伏には、形状を変えるせん断の効果を考慮します。",
       "officialQuestionItems": [
@@ -3849,7 +3855,6 @@
           ],
           "explanation": "【基礎】引張りで割れやすい脆性材料では、最大の引張主応力に着目します。\n【考え方】正解は2です。ガラスなどの脆性材料では、大きな塑性変形をする前に引張りで割れることが問題になります。延性金属では、まず元に戻らない塑性変形が始まる降伏に注目します。 同じ「壊れにくさ」でも、評価したい現象が違います。\n【ポイント】主応力は、せん断が0になる面での垂直応力です。基礎的な引張破壊の評価では、最も強く引かれる面の主応力を材料の引張強度と比較する考え方が使われます。\n【引っかけ】1：「ミーゼス応力」ではなく、最大主応力です。ガラスなどの脆性材料では、大きな塑性変形をする前に引張りで割れることが問題になります。延性金属では、まず元に戻らない塑性変形が始まる降伏に注目します。 同じ「壊れにくさ」でも、評価したい現象が違います。",
           "relatedFormulas": [
-            "brittle-ductile",
             "yield-criteria"
           ],
           "editorialReview": {
@@ -3858,7 +3863,7 @@
             "distractorMisconceptions": {
               "1": "「ミーゼス応力」ではなく、最大主応力です。ガラスなどの脆性材料では、大きな塑性変形をする前に引張りで割れることが問題になります。延性金属では、まず元に戻らない塑性変形が始まる降伏に注目します。\n\n同じ「壊れにくさ」でも、評価したい現象が違います。"
             },
-            "sha256": "f0c9f4e8eb47a42af2b88c58d723e5f44c4879c483bddecc835e4086d5fe45ae"
+            "sha256": "b4b24db1ca2e9b01343c138b3e3ed74a78314df8147e8dda0afbe3dec827eeb2"
           },
           "explanationMode": "guided"
         },
@@ -3903,7 +3908,6 @@
           ],
           "explanation": "【基礎】延性金属の降伏には、形状を変えるせん断の効果を考慮します。\n【考え方】正解は2です。ミーゼス応力、または最大せん断応力を使って降伏を評価します。最大せん断応力は$(\\sigma_1-\\sigma_3)/2$で、三主応力の差が重要です。 この組合せを述べる②です。どの材料・荷重でも一つの量だけで全てを評価できるという説明は広げすぎです。\n【ポイント】引張試験の応力状態は$(\\sigma,0,0)$です。最大主応力は$\\sigma$、ミーゼス相当応力も$|\\sigma|$で一致します。 そのため単軸試験だけを見ていると二つの尺度の違いが見えません。多方向の応力が同時に働くと、最大主応力だけを見る尺度と、主応力の差から形状変化を測る尺度の違いが現れます。 問題が材料の種類と評価現象を組にしている理由はここにあります。\n【引っかけ】1：「最大主応力だけ」ではなく、ミーゼス応力または最大せん断応力です。ミーゼス応力、または最大せん断応力を使って降伏を評価します。最大せん断応力は$(\\sigma_1-\\sigma_3)/2$で、三主応力の差が重要です。 この組合せを述べる②です。どの材料・荷重でも一つの量だけで全てを評価できるという説明は広げすぎです。",
           "relatedFormulas": [
-            "brittle-ductile",
             "yield-criteria"
           ],
           "editorialReview": {
@@ -3912,7 +3916,7 @@
             "distractorMisconceptions": {
               "1": "「最大主応力だけ」ではなく、ミーゼス応力または最大せん断応力です。ミーゼス応力、または最大せん断応力を使って降伏を評価します。最大せん断応力は$(\\sigma_1-\\sigma_3)/2$で、三主応力の差が重要です。\n\nこの組合せを述べる②です。どの材料・荷重でも一つの量だけで全てを評価できるという説明は広げすぎです。"
             },
-            "sha256": "037e586f986d388e31235e353c35ef6654fb9a89d8404259bde8e414f39142f4"
+            "sha256": "28375b21cf35502294065c3aff05ebe894b3f8a0c141fb81247056fa81b7580e"
           },
           "explanationMode": "guided"
         }
@@ -3943,7 +3947,7 @@
       "role": "primary",
       "relatedFormulas": [
         "fatigue",
-        "stress-concentration"
+        "fatigue-limit"
       ],
       "easyExplanation": [
         {
@@ -3975,7 +3979,7 @@
           "3": "限定的な未破断記録を永久保証へ広げる",
           "4": "応力範囲を振幅とし内部起点を否定する"
         },
-        "sha256": "1b16d66b877bd816160620d01e69629d5f0d53658dcfd362111ffab52e90952e"
+        "sha256": "580e13d4eb3640aa8d35264e8741958b64afb28cf68327acb9dcc9761f3966c0"
       },
       "answerSummary": "②。平均応力100 MPa、振幅60 MPaです。疲労き裂は内部の欠陥から始まる場合もあります。",
       "officialQuestionItems": [
@@ -4005,7 +4009,8 @@
       "officialRef": "問2-36",
       "role": "primary",
       "relatedFormulas": [
-        "fatigue"
+        "fatigue",
+        "fatigue-limit"
       ],
       "preFigureImage": "s2Before2_36",
       "editorialReview": {
@@ -4016,7 +4021,7 @@
           "3": "振幅一定なのにBを最短とする",
           "4": "圧縮側へ寄るAを最短とする"
         },
-        "sha256": "67f78d8ece73e6570a5bc2902178913b7cf03a860035a4e49ee8a452b71eee4b"
+        "sha256": "8eb02101e71ee8b17c29c4160cb1573f4d288beb2f3deeb3abf6512cecf6a261"
       },
       "easyExplanation": [
         {
@@ -4074,7 +4079,9 @@
       "officialRef": "問2-37",
       "role": "primary",
       "relatedFormulas": [
-        "fatigue"
+        "stress-strain-curve",
+        "fatigue",
+        "fatigue-limit"
       ],
       "easyExplanation": [
         {
@@ -4110,7 +4117,7 @@
           "2": "ポアソン比と長さから疲労限を決める",
           "4": "剛性と密度を疲労強度へ直接結び付ける"
         },
-        "sha256": "d0abd68968d07f5115b024156095fa5ea35cab39547845fd51349bb579d24aba"
+        "sha256": "d4baca5276575e6aa75e5acba1933ec11e7c82a05dc7e896ba9a3aaa1a0f87cd"
       },
       "answerSummary": "③。引張強さと経験的相関の適用条件を確認し、疲労限の暫定値を見積もります。",
       "officialQuestionItems": [
@@ -4142,8 +4149,9 @@
       "officialRef": "問2-38",
       "role": "primary",
       "relatedFormulas": [
+        "fatigue",
         "stress-concentration",
-        "fatigue"
+        "fatigue-limit"
       ],
       "easyExplanation": [
         {
@@ -4181,7 +4189,7 @@
           "3": "疲労では応力集中を無視してよいとする",
           "4": "形状と応力こう配への依存を否定する"
         },
-        "sha256": "553c3a095285dfea45a5157002a5da4757c1bf37b887fe947f6960fee48a8ab7"
+        "sha256": "7b88df47250c7cffb01358368b19d26b79c84112dba3e56565168b000ea5540f"
       },
       "answerSummary": "①。切欠き底の最大応力に加え、内部への応力の下がり方と材料の切欠き感度を考えます。",
       "officialQuestionItems": [
@@ -4354,8 +4362,9 @@
       "officialRef": "問2-41",
       "role": "primary",
       "relatedFormulas": [
-        "thermal-stress",
-        "bar-elongation"
+        "bar-elongation",
+        "compatibility",
+        "thermal-stress"
       ],
       "preFigureImage": "s2Before2_41",
       "editorialReview": {
@@ -4366,7 +4375,7 @@
           "3": "各区間を独立に固定した応力にする",
           "4": "非加熱側へ軸力が伝わらないと考える"
         },
-        "sha256": "a49b9e53632cc5346e80145987e3d2466d560487157e5e07e81eb2cb7fd15c71"
+        "sha256": "0d70bd4f7c14c7ab70ffdc493a766365d794b3f41ea8d6385cbe3a4b6a47f4a5"
       },
       "easyExplanation": [
         {
@@ -4428,8 +4437,9 @@
       "officialRef": "問2-42",
       "role": "primary",
       "relatedFormulas": [
-        "thermal-stress",
-        "bar-elongation"
+        "bar-elongation",
+        "compatibility",
+        "thermal-stress"
       ],
       "preFigureImage": "s2Before2_42",
       "editorialReview": {
@@ -4440,7 +4450,7 @@
           "2": "外力がないから変位も0とする",
           "3": "加熱棒の自由伸びがそのまま共通変位になるとする"
         },
-        "sha256": "91481117a3934f754e2b278b4053f6d88b29f34919ceddc3a200f2fda0f32074"
+        "sha256": "f2fd39c453f1be5a0044c4b6a12d284eb15da8c9f5cd250c33660763a321ca24"
       },
       "easyExplanation": [
         {
@@ -4512,7 +4522,7 @@
       "role": "primary",
       "figure": "none",
       "relatedFormulas": [
-        "material-test"
+        "material-tests"
       ],
       "easyExplanation": [
         {
@@ -4548,7 +4558,7 @@
           "3": "クリープを硬さとし測定量も混同する",
           "4": "長時間の変形を通常引張試験と混同する"
         },
-        "sha256": "b1b77cdc18572feba41de258d44b87b3f78ea889706c623fdd8b66efb42d4ff0"
+        "sha256": "6bb0d903da43d5181b2d9a9d18743601704273b4e3e8b1d5872c867b789201b0"
       },
       "answerSummary": "A：振り子で打撃する試験：振り子が失ったエネルギーから、破壊時に吸収したエネルギーを測ります。\nB：圧子を押し込む試験：圧痕の大きさから、押し込みに対する抵抗を評価します。\nC：高温で荷重を保つ試験：一定応力を保ったまま進む、時間依存の変形を調べるクリープ試験です。",
       "officialQuestionItems": [
@@ -4585,7 +4595,7 @@
           ],
           "explanation": "【基礎】振り子が失ったエネルギーから、破壊時に吸収したエネルギーを測ります。\n【考え方】正解は1です。切欠き試験片を衝撃で破壊するシャルピー試験では、振り子の打撃前後の位置エネルギーの差を調べます。試験片の破壊に吸収されたエネルギーを測り、じん性を評価するために用います。静かに引っ張ったときの応力とひずみの傾きから得るヤング率とは、測定方法も目的も違います。\n【ポイント】振り子が失ったエネルギーから、破壊時に吸収したエネルギーを測ります。\n【引っかけ】2：「ヤング率」ではなく、衝撃吸収エネルギーです。切欠き試験片を衝撃で破壊するシャルピー試験では、振り子の打撃前後の位置エネルギーの差を調べます。試験片の破壊に吸収されたエネルギーを測り、じん性を評価するために用います。静かに引っ張ったときの応力とひずみの傾きから得るヤング率とは、測定方法も目的も違います。",
           "relatedFormulas": [
-            "material-test"
+            "material-tests"
           ],
           "editorialReview": {
             "officialPoint": "測る操作と試験の目的／個別の質問：A：振り子で打撃する試験",
@@ -4593,7 +4603,7 @@
             "distractorMisconceptions": {
               "2": "「ヤング率」ではなく、衝撃吸収エネルギーです。切欠き試験片を衝撃で破壊するシャルピー試験では、振り子の打撃前後の位置エネルギーの差を調べます。試験片の破壊に吸収されたエネルギーを測り、じん性を評価するために用います。静かに引っ張ったときの応力とひずみの傾きから得るヤング率とは、測定方法も目的も違います。"
             },
-            "sha256": "2d58b4994e5c1c7a72c14f030b591b7a2739c9916ed6c695c674e976daa64d61"
+            "sha256": "a5f295b8cf1467680228d3ab35e38e23efca8b434ce9d1ec66b73192f9993db0"
           },
           "explanationMode": "guided"
         },
@@ -4624,7 +4634,7 @@
           ],
           "explanation": "【基礎】圧痕の大きさから、押し込みに対する抵抗を評価します。\n【考え方】正解は2です。角錐圧子で表面へ圧痕を付け、その寸法を測るのはビッカース硬さ試験の考え方です。同じ荷重に対して圧痕が小さいほど、押し込みにくい、つまり硬いと評価します。振り子による破壊エネルギーの試験とは区別します。\n【ポイント】圧痕の大きさから、押し込みに対する抵抗を評価します。\n【引っかけ】1：「衝撃吸収エネルギー」ではなく、押込み硬さです。角錐圧子で表面へ圧痕を付け、その寸法を測るのはビッカース硬さ試験の考え方です。同じ荷重に対して圧痕が小さいほど、押し込みにくい、つまり硬いと評価します。振り子による破壊エネルギーの試験とは区別します。",
           "relatedFormulas": [
-            "material-test"
+            "material-tests"
           ],
           "editorialReview": {
             "officialPoint": "測る操作と試験の目的／個別の質問：B：圧子を押し込む試験",
@@ -4632,7 +4642,7 @@
             "distractorMisconceptions": {
               "1": "「衝撃吸収エネルギー」ではなく、押込み硬さです。角錐圧子で表面へ圧痕を付け、その寸法を測るのはビッカース硬さ試験の考え方です。同じ荷重に対して圧痕が小さいほど、押し込みにくい、つまり硬いと評価します。振り子による破壊エネルギーの試験とは区別します。"
             },
-            "sha256": "4527442687cddd5b6f9e97a06888edfb54eecd66bb8eb59cb7e57be889501fcc"
+            "sha256": "19dcbb65a2b0cb1c89fd8f9d8c67e1535b39c8619a6a34eb3588bae6b6531812"
           },
           "explanationMode": "guided"
         },
@@ -4667,7 +4677,7 @@
           ],
           "explanation": "【基礎】一定応力を保ったまま進む、時間依存の変形を調べるクリープ試験です。\n【考え方】正解は1です。高温で一定の引張応力を保ち、ひずみの増加や破断までの時間を測るのがクリープ試験です。一度引いてすぐ破断させる通常の引張試験とは異なります。 Cがクリープ、Aが衝撃吸収エネルギー、Bが押込み硬さとなる①です。\n【ポイント】クリープは、高温で一定の応力を保つなどしたときの時間とともに進む変形です。疲労は荷重が繰り返し変わることで問題になる現象です。 Cは荷重を何度も往復させる記録ではなく、高温で保つ記録なのでクリープに対応します。\n【引っかけ】2：「疲労試験」ではなく、クリープ試験です。高温で一定の引張応力を保ち、ひずみの増加や破断までの時間を測るのがクリープ試験です。一度引いてすぐ破断させる通常の引張試験とは異なります。 Cがクリープ、Aが衝撃吸収エネルギー、Bが押込み硬さとなる①です。",
           "relatedFormulas": [
-            "material-test"
+            "material-tests"
           ],
           "editorialReview": {
             "officialPoint": "測る操作と試験の目的／個別の質問：C：高温で荷重を保つ試験",
@@ -4675,7 +4685,7 @@
             "distractorMisconceptions": {
               "2": "「疲労試験」ではなく、クリープ試験です。高温で一定の引張応力を保ち、ひずみの増加や破断までの時間を測るのがクリープ試験です。一度引いてすぐ破断させる通常の引張試験とは異なります。\n\nCがクリープ、Aが衝撃吸収エネルギー、Bが押込み硬さとなる①です。"
             },
-            "sha256": "acd7863871aa3898654e0edea8bb7f97ab24c6b43111f0c629f1f274e07db6be"
+            "sha256": "946dcd7414030477b8fcdc1dfe7a715ef93b351cffe30137a4736934a7c8577a"
           },
           "explanationMode": "guided"
         }
@@ -4705,7 +4715,7 @@
       "role": "primary",
       "figure": "none",
       "relatedFormulas": [
-        "stress-wave"
+        "rod-wave-speed"
       ],
       "easyExplanation": [
         {
@@ -4749,7 +4759,7 @@
           "3": "平方根を落として速度倍率を4とする",
           "4": "比でなく積を用い単位も合わなくする"
         },
-        "sha256": "b0bec187fb0bd125cc4e601696d8d81dd6b4934ba31885944e378cba819653bc"
+        "sha256": "9d45a85899e3b477c2d31c9ad6519fbc6ca19f0c7ee923474a8e8d12501c4941"
       },
       "answerSummary": "波速の関係式：E/ρは速度の二乗の単位を持つので、平方根を取ります。\nEを4倍にした場合：波速はヤング率の平方根に比例します。",
       "officialQuestionItems": [
@@ -4801,7 +4811,7 @@
           ],
           "explanation": "【基礎】E/ρは速度の二乗の単位を持つので、平方根を取ります。\n【考え方】正解は1です。細長い棒の縦波は$c=\\sqrt{E/\\rho}$です。$E$が大きいほど隣を強く押し戻し、密度$\\rho$が大きいほど動かしにくくなります。 そのため$E$が分子、$\\rho$が分母です。\n【ポイント】断面積A、長さdxの小区間の質量は$\\rho A\\,dx$です。軸変位を$u(x,t)$とすると、ひずみは$\\partial u/\\partial x$、軸力は$EA\\partial u/\\partial x$です。 両端の軸力の差は$EA(\\partial^2u/\\partial x^2)dx$なので、運動の式は$\\rho A\\,dx\\,\\frac{\\partial^2u}{\\partial t^2}=EA\\,dx\\,\\frac{\\partial^2u}{\\partial x^2}$です。位置での微分は隣の点との変位の違い、時間の二階微分は加速度を表します。\n【引っかけ】2：「$c=E/\\rho$」ではなく、$c=\\sqrt{E/\\rho}$です。細長い棒の縦波は$c=\\sqrt{E/\\rho}$です。$E$が大きいほど隣を強く押し戻し、密度$\\rho$が大きいほど動かしにくくなります。 そのため$E$が分子、$\\rho$が分母です。",
           "relatedFormulas": [
-            "stress-wave"
+            "rod-wave-speed"
           ],
           "editorialReview": {
             "officialPoint": "棒の波速を次元と倍率で選ぶ／個別の質問：波速の関係式",
@@ -4809,7 +4819,7 @@
             "distractorMisconceptions": {
               "2": "「$c=E/\\rho$」ではなく、$c=\\sqrt{E/\\rho}$です。細長い棒の縦波は$c=\\sqrt{E/\\rho}$です。$E$が大きいほど隣を強く押し戻し、密度$\\rho$が大きいほど動かしにくくなります。\n\nそのため$E$が分子、$\\rho$が分母です。"
             },
-            "sha256": "b67913f1d702836885d89e018294650c5da19afdfed1d431754025313a4f469d"
+            "sha256": "7b743462e009819c99ce11addd0bd101fcbc0279363dc12fe1ecc4af46726822"
           },
           "explanationMode": "guided"
         },
@@ -4848,7 +4858,7 @@
           ],
           "explanation": "【基礎】波速はヤング率の平方根に比例します。\n【考え方】正解は2です。変更前は$c=\\sqrt{E/\\rho}$、変更後は$c'=\\sqrt{4E/\\rho}=2\\sqrt{E/\\rho}=2c$です。ヤング率の倍率をそのまま波速の倍率にするのではなく、平方根を取ります。\n【ポイント】棒の端をたたくと、近くの部分が隣を押し、その変化が先へ伝わります。ここでいう波速は、その変化が伝わる速さです。 棒全体が同じ速さで移動する意味ではありません。\n【引っかけ】1：「4倍」ではなく、2倍です。変更前は$c=\\sqrt{E/\\rho}$、変更後は$c'=\\sqrt{4E/\\rho}=2\\sqrt{E/\\rho}=2c$です。ヤング率の倍率をそのまま波速の倍率にするのではなく、平方根を取ります。",
           "relatedFormulas": [
-            "stress-wave"
+            "rod-wave-speed"
           ],
           "editorialReview": {
             "officialPoint": "棒の波速を次元と倍率で選ぶ／個別の質問：Eを4倍にした場合",
@@ -4856,7 +4866,7 @@
             "distractorMisconceptions": {
               "1": "「4倍」ではなく、2倍です。変更前は$c=\\sqrt{E/\\rho}$、変更後は$c'=\\sqrt{4E/\\rho}=2\\sqrt{E/\\rho}=2c$です。ヤング率の倍率をそのまま波速の倍率にするのではなく、平方根を取ります。"
             },
-            "sha256": "fcf31d3e11b961858fdd0fb18c8c4cf6ca00cbf771add5eca7ea99838d72f3c1"
+            "sha256": "5bc94cc6f40867164acbe2cca23bf1f838a2cebe373694a8f511e0a25cb3f0e2"
           },
           "explanationMode": "guided"
         }

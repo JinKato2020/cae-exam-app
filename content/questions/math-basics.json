@@ -37,8 +37,8 @@
       "figureImage": "mathSingularSystem",
       "figureHint": "回答後専用。重複する直線と平行な直線を対比し、右辺による解の個数の違いを示す。",
       "relatedFormulas": [
-        "determinant",
-        "linear-system"
+        "regularity-linear-system",
+        "determinant-properties"
       ],
       "easyExplanation": [
         {
@@ -76,7 +76,7 @@
           "3": "整合する右辺と矛盾する右辺を逆にする",
           "4": "行列式0を解なしと同一視する"
         },
-        "sha256": "54a5cad01b4ecb8500a178e4ded5122a93407356094503ddec178bab5ed5163c"
+        "sha256": "3da9f938031227e976b5ed91062fed9de50e665efd92cc50a7957bcc701cd495"
       },
       "answerSummary": "②。右辺が $(3,6)^T$ なら同じ条件が重なって解は無数、$(3,7)^T$ なら二式が矛盾して解はありません。",
       "officialQuestionItems": [
@@ -106,7 +106,7 @@
       "role": "primary",
       "figure": "helpful",
       "relatedFormulas": [
-        "determinant"
+        "determinant-properties"
       ],
       "figureImage": "mathDeterminantRules",
       "figureHint": "回答後専用。単位行列と2倍した行列の面積、積の性質と和の反例を示す。",
@@ -146,7 +146,7 @@
           "3": "定数倍と和をともに線形と誤認する",
           "4": "積の性質を和にも適用する"
         },
-        "sha256": "7ea4031d936bba45dc52af5eb743a722dd31480b2118d0283383bc1c249e2ebb"
+        "sha256": "a39b4089792575e1fa4ee479bba00fb7a89084e8ef2427ae13950dc6f45609ff"
       },
       "answerSummary": "定数倍：$\\det(cA)=c^n\\det A$です。\n積：$\\det(AB)=\\det A\\det B$です。\n和：行列式に、行列全体の和の線形性はありません。",
       "sharedQuestion": "$n\\ge 2$ の正方行列 $\\mathbf A,\\mathbf B$ と実数 $c$ を考えます。行列の定数倍、積、和について、示された行列式の計算規則がいつでも使えるか、一つずつ判定してください。",
@@ -178,7 +178,7 @@
           ],
           "explanation": "【基礎】$\\det(cA)=c^n\\det A$です。\n【考え方】正解は1です。行列には $n$ 本の行があります。各行を $c$ 倍するごとに行列式が $c$ 倍になるため、全体では $\\det(c\\mathbf A)=c^n\\det\\mathbf A$ です。 例えば二次の単位行列 $\\mathbf I$ を2倍すると、対角成分は2と2です。行列式は $2\\times2=4$ で、アが述べる $2\\det\\mathbf I=2$ ではありません。 図の正方形も、横と縦を2倍にすれば面積は4倍です。\n【ポイント】$\\det(cA)=c^n\\det A$です。\n【引っかけ】2：「正しい」ではなく、誤りです。行列には $n$ 本の行があります。各行を $c$ 倍するごとに行列式が $c$ 倍になるため、全体では $\\det(c\\mathbf A)=c^n\\det\\mathbf A$ です。 例えば二次の単位行列 $\\mathbf I$ を2倍すると、対角成分は2と2です。行列式は $2\\times2=4$ で、アが述べる $2\\det\\mathbf I=2$ ではありません。 図の正方形も、横と縦を2倍にすれば面積は4倍です。",
           "relatedFormulas": [
-            "determinant"
+            "determinant-properties"
           ],
           "editorialReview": {
             "officialPoint": "行列式の基本性質／個別の質問：定数倍",
@@ -186,7 +186,7 @@
             "distractorMisconceptions": {
               "2": "「正しい」ではなく、誤りです。行列には $n$ 本の行があります。各行を $c$ 倍するごとに行列式が $c$ 倍になるため、全体では $\\det(c\\mathbf A)=c^n\\det\\mathbf A$ です。\n\n例えば二次の単位行列 $\\mathbf I$ を2倍すると、対角成分は2と2です。行列式は $2\\times2=4$ で、アが述べる $2\\det\\mathbf I=2$ ではありません。\n\n図の正方形も、横と縦を2倍にすれば面積は4倍です。"
             },
-            "sha256": "acc2657a35261424091f1a31dec1bfc116070b275024597a35e7412e20005c87"
+            "sha256": "9af6ea20df8c2294cb6927b3a3668e01d564204935cb4b7c0c2ba1515a2a6d87"
           },
           "explanationMode": "guided"
         },
@@ -217,7 +217,7 @@
           ],
           "explanation": "【基礎】$\\det(AB)=\\det A\\det B$です。\n【考え方】正解は2です。$\\det(\\mathbf A\\mathbf B)=\\det\\mathbf A\\det\\mathbf B$ が成り立ちます。例えば $\\mathbf A=\\operatorname{diag}(2,3)$、$\\mathbf B=\\operatorname{diag}(4,5)$ なら、$\\det\\mathbf A=6$、$\\det\\mathbf B=20$ です。 積は $\\mathbf A\\mathbf B=\\operatorname{diag}(8,15)$ で、行列式は $8\\times15=120=6\\times20$。図形の面積の倍率を続けて掛けるイメージです。\n【ポイント】$\\det(AB)=\\det A\\det B$です。\n【引っかけ】1：「誤り」ではなく、正しいです。$\\det(\\mathbf A\\mathbf B)=\\det\\mathbf A\\det\\mathbf B$ が成り立ちます。例えば $\\mathbf A=\\operatorname{diag}(2,3)$、$\\mathbf B=\\operatorname{diag}(4,5)$ なら、$\\det\\mathbf A=6$、$\\det\\mathbf B=20$ です。 積は $\\mathbf A\\mathbf B=\\operatorname{diag}(8,15)$ で、行列式は $8\\times15=120=6\\times20$。図形の面積の倍率を続けて掛けるイメージです。",
           "relatedFormulas": [
-            "determinant"
+            "determinant-properties"
           ],
           "editorialReview": {
             "officialPoint": "行列式の基本性質／個別の質問：積",
@@ -225,7 +225,7 @@
             "distractorMisconceptions": {
               "1": "「誤り」ではなく、正しいです。$\\det(\\mathbf A\\mathbf B)=\\det\\mathbf A\\det\\mathbf B$ が成り立ちます。例えば $\\mathbf A=\\operatorname{diag}(2,3)$、$\\mathbf B=\\operatorname{diag}(4,5)$ なら、$\\det\\mathbf A=6$、$\\det\\mathbf B=20$ です。\n\n積は $\\mathbf A\\mathbf B=\\operatorname{diag}(8,15)$ で、行列式は $8\\times15=120=6\\times20$。図形の面積の倍率を続けて掛けるイメージです。"
             },
-            "sha256": "e1870c4218c0e0b28bb56e982a0716303d12e43cb13a5c333309625c35e88512"
+            "sha256": "d0a6d2a4ee65be1d46f6f8fecd823dabf2f98635b154829e75a7a9806d68fe3a"
           },
           "explanationMode": "guided"
         },
@@ -262,7 +262,7 @@
           ],
           "explanation": "【基礎】行列式に、行列全体の和の線形性はありません。\n【考え方】正解は1です。二次で $\\mathbf A=\\mathbf B=\\mathbf I$ とすると、左辺は $\\det(2\\mathbf I)=4$、右辺は $\\det\\mathbf I+\\det\\mathbf I=1+1=2$ です。一致しない例があるので、一般に成り立つとはいえません。 正しい記述はイだけで、②です。\n【ポイント】行列式に、行列全体の和の線形性はありません。\n【引っかけ】2：「正しい」ではなく、誤りです。二次で $\\mathbf A=\\mathbf B=\\mathbf I$ とすると、左辺は $\\det(2\\mathbf I)=4$、右辺は $\\det\\mathbf I+\\det\\mathbf I=1+1=2$ です。一致しない例があるので、一般に成り立つとはいえません。 正しい記述はイだけで、②です。",
           "relatedFormulas": [
-            "determinant"
+            "determinant-properties"
           ],
           "editorialReview": {
             "officialPoint": "行列式の基本性質／個別の質問：和",
@@ -270,7 +270,7 @@
             "distractorMisconceptions": {
               "2": "「正しい」ではなく、誤りです。二次で $\\mathbf A=\\mathbf B=\\mathbf I$ とすると、左辺は $\\det(2\\mathbf I)=4$、右辺は $\\det\\mathbf I+\\det\\mathbf I=1+1=2$ です。一致しない例があるので、一般に成り立つとはいえません。\n\n正しい記述はイだけで、②です。"
             },
-            "sha256": "1c6197f88175679626b6dea99c465490edbdd4480a7e705aee7a8525a36634a6"
+            "sha256": "7ef39c7308f204ec3c10a20bddc38309bce8177eb375c12826a71bfba2074311"
           },
           "explanationMode": "guided"
         }
@@ -305,7 +305,7 @@
       "role": "primary",
       "figure": "helpful",
       "relatedFormulas": [
-        "eigenvalue"
+        "eigenvalue-eigenvector"
       ],
       "figureImage": "mathEigenvalueSign",
       "figureHint": "回答後専用。正・負・零の固有値の例で、元のベクトルと変換後を比較する。",
@@ -349,7 +349,7 @@
           "2": "固有値を次数、固有ベクトルを単位ベクトルとする",
           "4": "ベクトルの長さや行列式と混同する"
         },
-        "sha256": "a8848378c9c18f17f5378a7ef73cd224eace848c0de715d401b1f1970a47bb00"
+        "sha256": "16166617b52efc8595aed28b0ac3eb3249d2a19e05b44871222f97b568d72e3c"
       },
       "answerSummary": "μの名称：μは、行列を掛けた結果が元のベクトルの何倍になるかを表す固有値です。\nvの名称：vは、行列を掛けると同じ直線上の定数倍になる固有ベクトルです。",
       "officialQuestionItems": [
@@ -389,7 +389,7 @@
           ],
           "explanation": "【基礎】μは、行列を掛けた結果が元のベクトルの何倍になるかを表す固有値です。\n【考え方】正解は2です。行列をベクトルに掛けると、普通は矢印の向きや長さが変わります。その中で、掛けた結果が元のベクトルの定数倍になる特別な関係が $\\mathbf M\\mathbf v=\\mu\\mathbf v$ です。 これを満たす零でないベクトル $\\mathbf v$ を「固有ベクトル」、倍率を表す数 $\\mu$ を「固有値」と呼びます。本問では実行列・実ベクトル・実数を扱います。 固有ベクトルは矢印、固有値はその矢印に掛ける倍率、と役割を分けて読みます。\n【ポイント】式の左辺は「行列で変換した後のベクトル」、右辺は「元のベクトルに倍率を掛けたもの」です。両者が一致するので、$\\mu$ が固有値、$\\mathbf v$ が固有ベクトルとなり、正解は3です。 例えば $\\mathbf M=\\begin{pmatrix}2&0\\\\0&-1\\end{pmatrix}$、$\\mathbf v=(1,0)^T$ なら、$\\mathbf M\\mathbf v=(2,0)^T=2\\mathbf v$ です。このベクトルに対応する固有値は2です。 別のベクトル $(0,1)^T$ に対しては $\\mathbf M(0,1)^T=(0,-1)^T=-1(0,1)^T$ なので、対応する固有値は $-1$ です。本問で必要なのは新たに固有値を計算することではなく、式の中の数とベクトルに正しい名称を付けることです。\n【引っかけ】1：「行列式」ではなく、固有値です。行列をベクトルに掛けると、普通は矢印の向きや長さが変わります。その中で、掛けた結果が元のベクトルの定数倍になる特別な関係が $\\mathbf M\\mathbf v=\\mu\\mathbf v$ です。 これを満たす零でないベクトル $\\mathbf v$ を「固有ベクトル」、倍率を表す数 $\\mu$ を「固有値」と呼びます。本問では実行列・実ベクトル・実数を扱います。 固有ベクトルは矢印、固有値はその矢印に掛ける倍率、と役割を分けて読みます。",
           "relatedFormulas": [
-            "eigenvalue"
+            "eigenvalue-eigenvector"
           ],
           "editorialReview": {
             "officialPoint": "固有値と固有ベクトルの名称／個別の質問：μの名称",
@@ -397,7 +397,7 @@
             "distractorMisconceptions": {
               "1": "「行列式」ではなく、固有値です。行列をベクトルに掛けると、普通は矢印の向きや長さが変わります。その中で、掛けた結果が元のベクトルの定数倍になる特別な関係が $\\mathbf M\\mathbf v=\\mu\\mathbf v$ です。\n\nこれを満たす零でないベクトル $\\mathbf v$ を「固有ベクトル」、倍率を表す数 $\\mu$ を「固有値」と呼びます。本問では実行列・実ベクトル・実数を扱います。\n\n固有ベクトルは矢印、固有値はその矢印に掛ける倍率、と役割を分けて読みます。"
             },
-            "sha256": "454cc4b4c5ea101c552df2c419c3949166d76aff762f774c9b7e9898ed0f1af3"
+            "sha256": "72dcc886b683ae9f908ea7cd8fb6e4fb06c3f20dcbdd2b382bc25776b41077c9"
           },
           "explanationMode": "guided"
         },
@@ -438,7 +438,7 @@
           ],
           "explanation": "【基礎】vは、行列を掛けると同じ直線上の定数倍になる固有ベクトルです。\n【考え方】正解は2です。例の$\\mathbf M$に対して$(3,0)^T$を掛けると$(6,0)^T=2(3,0)^T$です。$(1,0)^T$から長さを3倍にしても、変換の倍率は2のままです。 ここで3は自分が選んだベクトルの大きさ、2は行列がその方向へ作用する倍率であり、役割が違います。また$(0,1)^T$の固有値は$-1$ですが、負号は長さが負という意味ではありません。 長さは変わらず、矢印が逆向きになることを表します。問題の式を読むときは、右辺の「数×矢印」をひとまとまりで確認しましょう。\n【ポイント】$\\mathbf v=\\mathbf0$ なら、どんな $\\mu$ でも $\\mathbf M\\mathbf0=\\mu\\mathbf0$ が成立してしまいます。特別な方向や倍率を選べないため、固有ベクトルは零でないものに限ります。 固有値の方は0でも構いません。その場合、零でない矢印が行列の作用で零へつぶれます。\n【引っかけ】1：「単位ベクトル」ではなく、固有ベクトルです。例の$\\mathbf M$に対して$(3,0)^T$を掛けると$(6,0)^T=2(3,0)^T$です。$(1,0)^T$から長さを3倍にしても、変換の倍率は2のままです。 ここで3は自分が選んだベクトルの大きさ、2は行列がその方向へ作用する倍率であり、役割が違います。また$(0,1)^T$の固有値は$-1$ですが、負号は長さが負という意味ではありません。 長さは変わらず、矢印が逆向きになることを表します。問題の式を読むときは、右辺の「数×矢印」をひとまとまりで確認しましょう。",
           "relatedFormulas": [
-            "eigenvalue"
+            "eigenvalue-eigenvector"
           ],
           "editorialReview": {
             "officialPoint": "固有値と固有ベクトルの名称／個別の質問：vの名称",
@@ -446,7 +446,7 @@
             "distractorMisconceptions": {
               "1": "「単位ベクトル」ではなく、固有ベクトルです。例の$\\mathbf M$に対して$(3,0)^T$を掛けると$(6,0)^T=2(3,0)^T$です。$(1,0)^T$から長さを3倍にしても、変換の倍率は2のままです。\n\nここで3は自分が選んだベクトルの大きさ、2は行列がその方向へ作用する倍率であり、役割が違います。また$(0,1)^T$の固有値は$-1$ですが、負号は長さが負という意味ではありません。\n\n長さは変わらず、矢印が逆向きになることを表します。問題の式を読むときは、右辺の「数×矢印」をひとまとまりで確認しましょう。"
             },
-            "sha256": "9438c3b09e6de5fbb3b258f091fe9dccf77efb8403b63cc162c77e90c1259924"
+            "sha256": "19fda081e4a40f955f9ad4fd4f139911de99cbcfb9f9cfcd6b6e5270687d56eb"
           },
           "explanationMode": "guided"
         }
@@ -478,7 +478,7 @@
       "figureImage": "mathTangentPlane",
       "figureHint": "回答後専用。x・y方向の断面の接線から原点の偏微分と接平面を示す。",
       "relatedFormulas": [
-        "taylor"
+        "taylor-maclaurin"
       ],
       "easyExplanation": [
         {
@@ -516,7 +516,7 @@
           "3": "y方向の一次係数を1とする",
           "4": "y方向の一次係数を負の1とする"
         },
-        "sha256": "ceb6d8346fb32d38a929db70fc576476c87820d2148abb6006be291bac9e986d"
+        "sha256": "9d4bbdd10647aec64c85c80bfa0ca06f4d679cacada5ed593080ea58660c28b9"
       },
       "answerSummary": "①。原点の高さ1、x方向の傾き1、y方向の傾き0から、一次近似は $1+x$ です。",
       "officialQuestionItems": [
@@ -587,11 +587,16 @@
           "3": "半径方向と角度方向の係数を取り違える",
           "4": "二乗和を差にする"
         },
-        "sha256": "ea8b8b507873acda4cedabcea6b3e0615bfa77a2832856e2c7e3344e9ee49993"
+        "sha256": "0865d1977be373c8958fd66da1aac4518da6d94adcbe3254d343bfe5aa475519"
       },
       "answerSummary": "正解は②です。半径3の円では、角度を少し動かすと、その3倍の距離を円に沿って進みます。角度あたりの変化率を距離あたりに直すには3で割ります。本問では半径が $r$ で、さらに二乗するため、角度方向の項に $1/r^2$ が付きます。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "chain-rule-polar",
+        "gradient-divergence",
+        "jacobian"
       ]
     },
     {
@@ -626,7 +631,7 @@
           "2": "勾配の成分順を逆にする",
           "4": "法線成分を発散と混同する"
         },
-        "sha256": "7a39e5bb46784d5e53675c368ec4e0ddd8804fbc5f6bc4994e27091c5a7a2130"
+        "sha256": "a77b69d36d57d9d78c9874ae96577e084452518ca8579d8b14717b53f1942661"
       },
       "easyExplanation": [
         {
@@ -691,6 +696,11 @@
       "answerSummary": "正解は③です。内部で「出た量 − 入った量」を足すと、外周の出入りが残ります。場所ごとに重みが違うときは、外周で数えた値から、重み自身が変わる分を引きます。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "gauss-green",
+        "vector-parts",
+        "gradient-divergence"
       ]
     },
     {
@@ -753,11 +763,14 @@
           "3": "初期状態が外力と境界条件を代替するとする",
           "4": "メッシュの接続を固定条件とみなす"
         },
-        "sha256": "5a0359391e19973c950bb933f0e6ed1a536f8406d23539e0aba20d398b8cb76d"
+        "sha256": "052d4548407d73e29a6a7670d4bb30a3375824df4555a4d6a08869d415b27321"
       },
       "answerSummary": "①。静的な釣合いに必要なのは外力と境界条件です。剛体運動を止め、初期変位・初期速度とは区別します。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "ibvp-boundary-conditions"
       ]
     },
     {
@@ -816,7 +829,7 @@
           "3": "y方向の垂直応力をx方向とする",
           "4": "z方向の垂直応力をx方向とする"
         },
-        "sha256": "120dae1172230e831d12b809030fc1a2796e04f13d8d2b063c4a2e19da8f879d"
+        "sha256": "6e7df9d0858e91fed5a39510798193a600f7b3ec66414e12c0d995bd1303ccd4"
       },
       "answerSummary": "A：z面のx方向成分：x方向の釣合いには、z面でx方向へ作用するせん断応力を使います。\nB：y方向の垂直応力：y方向の釣合いで、y面に垂直に働く成分はσyです。\nC：z方向の垂直応力：z方向の釣合いで、z面に垂直に働く成分はσzです。",
       "officialQuestionItems": [
@@ -856,14 +869,16 @@
             }
           ],
           "explanation": "【基礎】x方向の釣合いには、z面でx方向へ作用するせん断応力を使います。\n【考え方】正解は1です。第1式はx方向の力の釣合いです。x面の垂直応力は$\\sigma_x$、y面でx方向の成分は$\\tau_{xy}$、z面でx方向の成分は$\\tau_{zx}$です。従って最後の項は$\\partial\\tau_{zx}/\\partial z$です。$\\tau_{yz}$はyとzに関係する成分で、この項とは違います。\n【ポイント】応力は、面に働く力を面積で割った量です。面をまっすぐ引く成分が垂直応力、面に沿ってずらす成分がせん断応力です。 小さな直方体に働く力を、x・y・z方向に分けて考えます。向かい合う面の応力が同じなら、その方向の力は打ち消し合います。 応力が場所によって変わると、面同士の差が残ります。その差を三組の面について足して0にするのが、物体力のない静的な力の釣り合い式です。\n【引っかけ】2：「$\\tau_{yz}$」ではなく、$\\tau_{zx}$です。第1式はx方向の力の釣合いです。x面の垂直応力は$\\sigma_x$、y面でx方向の成分は$\\tau_{xy}$、z面でx方向の成分は$\\tau_{zx}$です。従って最後の項は$\\partial\\tau_{zx}/\\partial z$です。$\\tau_{yz}$はyとzに関係する成分で、この項とは違います。",
-          "relatedFormulas": [],
+          "relatedFormulas": [
+            "equilibrium-equation"
+          ],
           "editorialReview": {
             "officialPoint": "三次元の力の釣合い方程式／個別の質問：A：z面のx方向成分",
             "alignment": "保存済み公式抽出の同じ論点を、親の公式番号内で質問ごとに個別回答する。共通条件は親に保持し、自作の記述問題は追加しない。",
             "distractorMisconceptions": {
               "2": "「$\\tau_{yz}$」ではなく、$\\tau_{zx}$です。第1式はx方向の力の釣合いです。x面の垂直応力は$\\sigma_x$、y面でx方向の成分は$\\tau_{xy}$、z面でx方向の成分は$\\tau_{zx}$です。従って最後の項は$\\partial\\tau_{zx}/\\partial z$です。$\\tau_{yz}$はyとzに関係する成分で、この項とは違います。"
             },
-            "sha256": "eb30c207de575279889759f1b6ad76382289862f81b55f8af512df22a0d3532e"
+            "sha256": "589be045208edeb41e34f5a43e2717c59b3699cac37b97785d6186c226a30631"
           },
           "explanationMode": "guided"
         },
@@ -893,14 +908,16 @@
             }
           ],
           "explanation": "【基礎】y方向の釣合いで、y面に垂直に働く成分はσyです。\n【考え方】正解は2です。第2式はy方向の釣合いです。yの向きに位置を変えたときの、y方向の垂直応力の差が必要なので、$\\partial\\sigma_y/\\partial y$になります。従って$B=\\sigma_y$です。\n【ポイント】y方向の釣合いで、y面に垂直に働く成分はσyです。\n【引っかけ】1：「$\\sigma_x$」ではなく、$\\sigma_y$です。第2式はy方向の釣合いです。yの向きに位置を変えたときの、y方向の垂直応力の差が必要なので、$\\partial\\sigma_y/\\partial y$になります。従って$B=\\sigma_y$です。",
-          "relatedFormulas": [],
+          "relatedFormulas": [
+            "equilibrium-equation"
+          ],
           "editorialReview": {
             "officialPoint": "三次元の力の釣合い方程式／個別の質問：B：y方向の垂直応力",
             "alignment": "保存済み公式抽出の同じ論点を、親の公式番号内で質問ごとに個別回答する。共通条件は親に保持し、自作の記述問題は追加しない。",
             "distractorMisconceptions": {
               "1": "「$\\sigma_x$」ではなく、$\\sigma_y$です。第2式はy方向の釣合いです。yの向きに位置を変えたときの、y方向の垂直応力の差が必要なので、$\\partial\\sigma_y/\\partial y$になります。従って$B=\\sigma_y$です。"
             },
-            "sha256": "1fa843d33a2e9101f9d7a28268aa822db54eddc3c52b7d856e8ba955ac2cb271"
+            "sha256": "5add3e1756f5ccba2f659e2739991b7fd02c5cefa32afdaee764e01a6780e45b"
           },
           "explanationMode": "guided"
         },
@@ -944,19 +961,24 @@
             }
           ],
           "explanation": "【基礎】z方向の釣合いで、z面に垂直に働く成分はσzです。\n【考え方】正解は1です。第3式はz方向の釣合いです。z面の垂直応力の位置による差を加えるので、最後の項は$\\partial\\sigma_z/\\partial z$です。従って$C=\\sigma_z$です。\n【ポイント】まずx方向の力だけを集めます。x面の垂直応力は $\\sigma_x$、y面から受けるx方向のせん断応力は $\\tau_{xy}$、z面から受けるx方向のせん断応力は $\\tau_{zx}$ です。 例えばx方向に幅 $\\Delta x$ の小要素を取ると、二つのx面の応力差は、およそ $(\\partial\\sigma_x/\\partial x)\\Delta x$。面積 $\\Delta y\\Delta z$ を掛けると、差の力は $(\\partial\\sigma_x/\\partial x)\\Delta x\\Delta y\\Delta z$ です。 他の二組の面も同じように計算し、共通の体積で割ると、$\\partial\\sigma_x/\\partial x+\\partial\\tau_{xy}/\\partial y+\\partial\\tau_{zx}/\\partial z=0$。第1式との比較で $A=\\tau_{zx}$ と分かります。 y方向の垂直応力は $\\sigma_y$ なので $B=\\sigma_y$、z方向の垂直応力は $\\sigma_z$ なので $C=\\sigma_z$。よって正解は2です。\n【引っかけ】2：「$\\sigma_x$」ではなく、$\\sigma_z$です。第3式はz方向の釣合いです。z面の垂直応力の位置による差を加えるので、最後の項は$\\partial\\sigma_z/\\partial z$です。従って$C=\\sigma_z$です。",
-          "relatedFormulas": [],
+          "relatedFormulas": [
+            "equilibrium-equation"
+          ],
           "editorialReview": {
             "officialPoint": "三次元の力の釣合い方程式／個別の質問：C：z方向の垂直応力",
             "alignment": "保存済み公式抽出の同じ論点を、親の公式番号内で質問ごとに個別回答する。共通条件は親に保持し、自作の記述問題は追加しない。",
             "distractorMisconceptions": {
               "2": "「$\\sigma_x$」ではなく、$\\sigma_z$です。第3式はz方向の釣合いです。z面の垂直応力の位置による差を加えるので、最後の項は$\\partial\\sigma_z/\\partial z$です。従って$C=\\sigma_z$です。"
             },
-            "sha256": "7612b75fff81837e6c71b7518d919e056e36d6877e2fe70dccc9f080205b6d2e"
+            "sha256": "cccc49b98d78e08af867ee437f97db8e5fd3d154a443c11f58b9176c3426b88d"
           },
           "explanationMode": "guided"
         }
       ],
-      "explanationMode": "guided"
+      "explanationMode": "guided",
+      "relatedFormulas": [
+        "equilibrium-equation"
+      ]
     },
     {
       "id": "math-1-9",
@@ -1018,11 +1040,14 @@
           "3": "荷重と解を逆比例と考える",
           "4": "比例関係が使えても再求解が必須とする"
         },
-        "sha256": "adf6e817a1adf55d9efe9a8528faa82d865ab1a60eaf772795079dab0f77aed4"
+        "sha256": "78c33203a06de301331a4a308295eee1b58fbd3aa6b0e37d8fe96422bcf7ccf0"
       },
       "answerSummary": "②。行列を変えずに荷重だけ4倍にすると、節点値も内部の近似解も4倍です。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "linearity-superposition"
       ]
     },
     {
@@ -1048,8 +1073,7 @@
       "role": "primary",
       "figure": "helpful",
       "relatedFormulas": [
-        "finite-difference",
-        "taylor"
+        "finite-difference-1st"
       ],
       "figureImage": "mathDiffCompare",
       "figureHint": "回答後専用。同じ曲線上の前進B・後退C・中央Aの二点、割線と評価点の接線、刻みと精度を標準図で比較。",
@@ -1061,7 +1085,7 @@
           "3": "微分の階数と精度を混同する",
           "4": "中央を前進と取り違える"
         },
-        "sha256": "167963007d490b5915d8a9d023dfc7c687c60869849bbacddfe837c017f3ad28"
+        "sha256": "72037376cef6478ac1cf77f69d26f3443694f54bd79ed06c802fbfad46495f1a"
       },
       "easyExplanation": [
         {
@@ -1133,8 +1157,7 @@
           ],
           "explanation": "【基礎】中央差分です。差を取る2点の位置で区別します。\n【考え方】正解は2です。評価する点xの両側、x−hとx＋hを使います。その中央xでの傾きを求めるので中央差分です。\n【ポイント】中央差分です。差を取る2点の位置で区別します。\n【引っかけ】1：「前進差分」ではなく、中央差分です。評価する点xの両側、x−hとx＋hを使います。その中央xでの傾きを求めるので中央差分です。",
           "relatedFormulas": [
-            "finite-difference",
-            "taylor"
+            "finite-difference-1st"
           ],
           "editorialReview": {
             "officialPoint": "前進・後退・中央差分の式と精度／個別の質問：A：名称",
@@ -1142,7 +1165,7 @@
             "distractorMisconceptions": {
               "1": "「前進差分」ではなく、中央差分です。評価する点xの両側、x−hとx＋hを使います。その中央xでの傾きを求めるので中央差分です。"
             },
-            "sha256": "124231db594af5f5afd09c38bcc7e38cd00f32e1c801f0686709f7c438090511"
+            "sha256": "3bb9658d665aee002fb9be6bf06b422b6870143567817920b7d443042be233b5"
           },
           "explanationMode": "guided"
         },
@@ -1173,8 +1196,7 @@
           ],
           "explanation": "【基礎】主要な誤差が刻み幅の2乗に比例する二次精度です。\n【考え方】正解は2です。$f(x\\pm h)=f(x)\\pm hf'(x)+h^2f''(x)/2\\pm h^3f'''(x)/6+\\cdots$です。差を取って$2h$で割ると$f'(x)+h^2f'''(x)/6+\\cdots$となり、主要な誤差は$h^2$に比例します。\n【ポイント】主要な誤差が刻み幅の2乗に比例する二次精度です。\n【引っかけ】1：「一次精度」ではなく、二次精度です。$f(x\\pm h)=f(x)\\pm hf'(x)+h^2f''(x)/2\\pm h^3f'''(x)/6+\\cdots$です。差を取って$2h$で割ると$f'(x)+h^2f'''(x)/6+\\cdots$となり、主要な誤差は$h^2$に比例します。",
           "relatedFormulas": [
-            "finite-difference",
-            "taylor"
+            "finite-difference-1st"
           ],
           "editorialReview": {
             "officialPoint": "前進・後退・中央差分の式と精度／個別の質問：A：精度",
@@ -1182,7 +1204,7 @@
             "distractorMisconceptions": {
               "1": "「一次精度」ではなく、二次精度です。$f(x\\pm h)=f(x)\\pm hf'(x)+h^2f''(x)/2\\pm h^3f'''(x)/6+\\cdots$です。差を取って$2h$で割ると$f'(x)+h^2f'''(x)/6+\\cdots$となり、主要な誤差は$h^2$に比例します。"
             },
-            "sha256": "8b8e07e2c777ca1e04296f54ed5a24202d2b797bcd3832332b80ab7764db3105"
+            "sha256": "66630da09d23f598c1205a7e8c1990f1c9f381846b735d7440e222221571e42d"
           },
           "explanationMode": "guided"
         },
@@ -1213,8 +1235,7 @@
           ],
           "explanation": "【基礎】前進差分です。差を取る2点の位置で区別します。\n【考え方】正解は1です。評価する点xと、その前方のx＋hを使うので前進差分です。\n【ポイント】前進差分です。差を取る2点の位置で区別します。\n【引っかけ】2：「後退差分」ではなく、前進差分です。評価する点xと、その前方のx＋hを使うので前進差分です。",
           "relatedFormulas": [
-            "finite-difference",
-            "taylor"
+            "finite-difference-1st"
           ],
           "editorialReview": {
             "officialPoint": "前進・後退・中央差分の式と精度／個別の質問：B：名称",
@@ -1222,7 +1243,7 @@
             "distractorMisconceptions": {
               "2": "「後退差分」ではなく、前進差分です。評価する点xと、その前方のx＋hを使うので前進差分です。"
             },
-            "sha256": "854073e7dfb665b35b3fe2a474102649f664c69226f1cb5e1806dd80f045e3e8"
+            "sha256": "47129baf5f9f722e180762c2f9f726844641ae4a6be66ff1fd10262749f55f36"
           },
           "explanationMode": "guided"
         },
@@ -1253,8 +1274,7 @@
           ],
           "explanation": "【基礎】主要な誤差が刻み幅の1乗に比例する一次精度です。\n【考え方】正解は1です。$f(x+h)=f(x)+hf'(x)+h^2f''(x)/2+\\cdots$です。$f(x)$を引き$h$で割ると$f'(x)+hf''(x)/2+\\cdots$となり、主要な誤差は$h$に比例します。\n【ポイント】主要な誤差が刻み幅の1乗に比例する一次精度です。\n【引っかけ】2：「二次精度」ではなく、一次精度です。$f(x+h)=f(x)+hf'(x)+h^2f''(x)/2+\\cdots$です。$f(x)$を引き$h$で割ると$f'(x)+hf''(x)/2+\\cdots$となり、主要な誤差は$h$に比例します。",
           "relatedFormulas": [
-            "finite-difference",
-            "taylor"
+            "finite-difference-1st"
           ],
           "editorialReview": {
             "officialPoint": "前進・後退・中央差分の式と精度／個別の質問：B：精度",
@@ -1262,7 +1282,7 @@
             "distractorMisconceptions": {
               "2": "「二次精度」ではなく、一次精度です。$f(x+h)=f(x)+hf'(x)+h^2f''(x)/2+\\cdots$です。$f(x)$を引き$h$で割ると$f'(x)+hf''(x)/2+\\cdots$となり、主要な誤差は$h$に比例します。"
             },
-            "sha256": "bfce03797878363c891343da8968e592a15ac3400c3fdf4e1efd1372d3cf5fa9"
+            "sha256": "585f2e6231d8776de7d5c12b058fa10f4d5e0b4a522d06b53ef6650a7dc2bc3a"
           },
           "explanationMode": "guided"
         },
@@ -1293,8 +1313,7 @@
           ],
           "explanation": "【基礎】後退差分です。差を取る2点の位置で区別します。\n【考え方】正解は2です。評価する点xと、その後方のx−hを使うので後退差分です。\n【ポイント】後退差分です。差を取る2点の位置で区別します。\n【引っかけ】1：「前進差分」ではなく、後退差分です。評価する点xと、その後方のx−hを使うので後退差分です。",
           "relatedFormulas": [
-            "finite-difference",
-            "taylor"
+            "finite-difference-1st"
           ],
           "editorialReview": {
             "officialPoint": "前進・後退・中央差分の式と精度／個別の質問：C：名称",
@@ -1302,7 +1321,7 @@
             "distractorMisconceptions": {
               "1": "「前進差分」ではなく、後退差分です。評価する点xと、その後方のx−hを使うので後退差分です。"
             },
-            "sha256": "da9d8dcae0bc6e7459c3110909a4576a1a2d38e68691e435f6a505d04a65d7a0"
+            "sha256": "8b5b005cd1887a4ba5718216766a73a2abb9d1f0962235ee1b161876929ddbdf"
           },
           "explanationMode": "guided"
         },
@@ -1339,8 +1358,7 @@
           ],
           "explanation": "【基礎】主要な誤差が刻み幅の1乗に比例する一次精度です。\n【考え方】正解は2です。$f(x-h)=f(x)-hf'(x)+h^2f''(x)/2+\\cdots$です。$f(x)$から引き$h$で割ると$f'(x)-hf''(x)/2+\\cdots$となり、主要な誤差は$h$に比例します。\n【ポイント】主要な誤差が刻み幅の1乗に比例する一次精度です。\n【引っかけ】1：「二次精度」ではなく、一次精度です。$f(x-h)=f(x)-hf'(x)+h^2f''(x)/2+\\cdots$です。$f(x)$から引き$h$で割ると$f'(x)-hf''(x)/2+\\cdots$となり、主要な誤差は$h$に比例します。",
           "relatedFormulas": [
-            "finite-difference",
-            "taylor"
+            "finite-difference-1st"
           ],
           "editorialReview": {
             "officialPoint": "前進・後退・中央差分の式と精度／個別の質問：C：精度",
@@ -1348,7 +1366,7 @@
             "distractorMisconceptions": {
               "1": "「二次精度」ではなく、一次精度です。$f(x-h)=f(x)-hf'(x)+h^2f''(x)/2+\\cdots$です。$f(x)$から引き$h$で割ると$f'(x)-hf''(x)/2+\\cdots$となり、主要な誤差は$h$に比例します。"
             },
-            "sha256": "4811f1af1390217331a1f33daad421f9e1c8cca3154b91539162c6067ff4bd9a"
+            "sha256": "7466b2c01d92bc2be7721dfccd0c2b83099a59d4a2ceeb48005dd998b7efae1d"
           },
           "explanationMode": "guided"
         }
@@ -1380,8 +1398,7 @@
       "figureImage": "math2ndStencil",
       "figureHint": "回答後専用。1-10と同じ曲線上で左右区間の傾きを比較し、傾きの変化として二階微分を示す。",
       "relatedFormulas": [
-        "finite-difference",
-        "taylor"
+        "finite-difference-2nd"
       ],
       "editorialReview": {
         "officialPoint": "二階微分の中心差分",
@@ -1391,7 +1408,7 @@
           "2": "中央点の係数を誤る",
           "3": "片側三点をxで二次精度とする"
         },
-        "sha256": "dc85a1eb207848b74db08ee270769a6a5dd92da7182280311976d576b4d1d670"
+        "sha256": "cc3a941d6e10e15705f297813ce547c566971bde368d41745306a7e17d0c45b1"
       },
       "easyExplanation": [
         {
@@ -1490,11 +1507,14 @@
           "2": "最大寸法固定でも要素数だけで収束するとする",
           "4": "最小寸法の減少を全体の細分化と同一視する"
         },
-        "sha256": "e3ebafd4c7c9729b39831482302995484033179c1c087207fc85e74364d5967b"
+        "sha256": "c481e06c78377f443147bf4c5c33747f40fe10915ea93649c7a68dfd7c7441b9"
       },
       "answerSummary": "③。最小寸法だけでなく最大寸法も0へ近づけ、形状品質を保って全体を細分化します。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "fem-convergence"
       ]
     }
   ]

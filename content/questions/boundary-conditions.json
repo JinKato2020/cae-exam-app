@@ -98,7 +98,8 @@
       "officialRef": "問9-2",
       "role": "primary",
       "relatedFormulas": [
-        "enforced-disp"
+        "enforced-disp",
+        "reaction-balance"
       ],
       "figure": "helpful",
       "easyExplanation": [
@@ -129,7 +130,7 @@
           "3": "指定点の反力を得られないとする",
           "4": "測定条件を無視する任意荷重"
         },
-        "sha256": "6cd66f3735ec74113273b0cdb4d9961398a496cc8b33695b996e7f405e59e8d3"
+        "sha256": "f6289866babc915fc364d828f1733ad7539fe4fd75cec40e5a26b7fd9c03708d"
       },
       "answerSummary": "正解は②です。測定変位を指定し、必要な力を反力で求めます。",
       "officialQuestionItems": [
@@ -159,6 +160,7 @@
       "officialRef": "問9-3",
       "role": "primary",
       "relatedFormulas": [
+        "dof-constraint",
         "supports"
       ],
       "figure": "required",
@@ -171,7 +173,7 @@
           "3": "誤答候補の取り違え：図3：3節点すべての水平・鉛直変位を固定する。",
           "4": "誤答候補の取り違え：図4：上・下節点の水平変位と、中央節点の鉛直変位を固定する。"
         },
-        "sha256": "a79a2d3cc4b0789491dd6153add7158ca2fcf5bd12e182b7f6a4b25b08c781ab"
+        "sha256": "013f83738e729090b83ef6c0578365c09c4c89934f961f80174ffd53bbb48320"
       },
       "easyExplanation": [
         {
@@ -224,6 +226,7 @@
       "officialRef": "問9-4",
       "role": "primary",
       "relatedFormulas": [
+        "supports",
         "inclined-bc"
       ],
       "figure": "helpful",
@@ -251,7 +254,7 @@
           "2": "局所法線を全体鉛直と混同",
           "4": "摩擦なしの滑りも止める"
         },
-        "sha256": "2a7bd32cac248d1672f74a04acddbe632999c69e6153f1732455428d6d17fdec"
+        "sha256": "24e9feca8957c4852ae7bc7040e54ff585d669d030d999985ad8c56ca8250ebd"
       },
       "answerSummary": "正解は③です。斜面の法線v′だけを0にします。",
       "preFigures": [
@@ -288,8 +291,8 @@
       "officialRef": "問9-5",
       "role": "primary",
       "relatedFormulas": [
-        "rigid-body-mode",
-        "supports"
+        "supports",
+        "rigid-body-mode"
       ],
       "figure": "helpful",
       "preFigureImage": "s2Before9_5",
@@ -301,7 +304,7 @@
           "3": "両端の鉛直と中央の水平を固定",
           "4": "両端の水平・鉛直を固定"
         },
-        "sha256": "3f4f85e836a4c0f1902c6e3b06103fbd59b0dbb36006da1d15b1b3bc3ffb6950"
+        "sha256": "3a2a5ea570af205c3719767871de077ceda83e30eee037af67b8f10b319e86b0"
       },
       "easyExplanation": [
         {
@@ -356,8 +359,8 @@
       "officialRef": "問9-6",
       "role": "primary",
       "relatedFormulas": [
-        "body-force-nodal",
-        "equivalent-nodal"
+        "equivalent-nodal",
+        "body-force-nodal"
       ],
       "figure": "none",
       "easyExplanation": [
@@ -382,7 +385,7 @@
           "3": "半径と角速度の二乗を混同",
           "4": "変化する荷重を一様化"
         },
-        "sha256": "41f1ed675569dbca66c6b276c429e640f25babba026e286dd1eada0aff75a429"
+        "sha256": "1cfef9a12dfa5bbeb40a84f0b13cd1b7fdb664a529198f384134af30ee2249ce"
       },
       "answerSummary": "正解は②です。節点へ適切に配った質量に重力加速度を掛けます。",
       "officialQuestionItems": [
@@ -483,6 +486,7 @@
       "officialRef": "問9-8",
       "role": "primary",
       "relatedFormulas": [
+        "enforced-disp",
         "reaction-balance"
       ],
       "figure": "helpful",
@@ -494,7 +498,7 @@
           "2": "鉛直合力と偶力のつり合いの混同",
           "3": "高さと幅の比を反力の計算に反映しない"
         },
-        "sha256": "4f8d7f8ddae530a2b9aa17e66d3b0c900eef891d766b29f8c15956f9c817d5ef"
+        "sha256": "e49bc7892859dff119779bd6363f02f0f15f84dd313356051537238643c12e9e"
       },
       "easyExplanation": [
         {
@@ -708,8 +712,8 @@
       "officialRef": "問9-10",
       "role": "primary",
       "relatedFormulas": [
-        "body-force-nodal",
-        "equivalent-nodal"
+        "equivalent-nodal",
+        "body-force-nodal"
       ],
       "figure": "helpful",
       "preFigureImage": "s2Before9_10",
@@ -721,7 +725,7 @@
           "2": "誤答候補の取り違え：一次辺の一様線荷重は両端1/2ずつ",
           "3": "誤答候補の取り違え：二次辺の一様線荷重は隅1/6・中間2/3・隅1/6"
         },
-        "sha256": "23f7192c7e87014847b663f893416a90249d528c3936a1dee3e54b98f4c7ee10"
+        "sha256": "08887236b875c7b92688fe32c7917a829ca35ce4b5ef89de44a17efb83e51fbb"
       },
       "easyExplanation": [
         {
@@ -788,8 +792,7 @@
       "officialRef": "問9-11",
       "role": "primary",
       "relatedFormulas": [
-        "body-force-nodal",
-        "equivalent-nodal"
+        "body-force-nodal"
       ],
       "figure": "helpful",
       "easyExplanation": [
@@ -820,7 +823,7 @@
           "3": "一要素全体を付与",
           "4": "二要素全体を付与"
         },
-        "sha256": "872989f4eaaee71c1392fa790c6748a878ff65de3f965ff875732e816c3caddc"
+        "sha256": "aef3bea77b0551bb7ce4c0e3090e37639bdd19527217db0c7aece329730b5eb2"
       },
       "answerSummary": "正解は②です。内部の共有節点一つは40Nです。",
       "preFigures": [
@@ -1129,6 +1132,7 @@
       "officialRef": "問9-16",
       "role": "primary",
       "relatedFormulas": [
+        "dof-constraint",
         "sym-antisym"
       ],
       "figure": "helpful",
@@ -1140,7 +1144,7 @@
           "2": "対称条件を完全固定と混同する",
           "3": "回転のみで水平位置の基準も決まると考える"
         },
-        "sha256": "108ba85985a539ea1e34844d701db9d5f9520c98c79f802e6b45f232652c2b9e"
+        "sha256": "dbf907c05c9b6e9efecd561378d16544474eec37526f6dc0904ade77a933b085"
       },
       "easyExplanation": [
         {
@@ -1202,6 +1206,7 @@
       "officialRef": "問9-17",
       "role": "primary",
       "relatedFormulas": [
+        "dof-constraint",
         "sym-antisym"
       ],
       "figure": "helpful",
@@ -1213,7 +1218,7 @@
           "3": "反対称面を不動面と混同する",
           "4": "切断面に元の変位の対応条件が要らないと考える"
         },
-        "sha256": "8031b9f8550d5e63314a8f47e95b8e9b703e3ab05de975fa1d91b7db79d678f4"
+        "sha256": "7fa21a03758f5ec3db4a0cb5ab1b162aa8a770f9578bd5af4b6abebd1a1c6530"
       },
       "easyExplanation": [
         {
@@ -1344,8 +1349,8 @@
       "officialRef": "問9-19",
       "role": "primary",
       "relatedFormulas": [
-        "rigid-body-mode",
-        "sym-antisym"
+        "sym-antisym",
+        "rigid-body-mode"
       ],
       "figure": "helpful",
       "easyExplanation": [
@@ -1372,7 +1377,7 @@
           "3": "45度境界の対称拘束を見落とす",
           "4": "中間線の鏡映対称性を見落とす"
         },
-        "sha256": "70c8373f6919c82e926f75d5f0cfb26638749300c53d404957ef6a1874e5698b"
+        "sha256": "767f6c4b9a43bef42e147f591b91aae34910294d309eeda71f733f52e4bc9c7b"
       },
       "answerSummary": "正解は②です。上半分の水平切断面では、横並進が残ります。",
       "preFigures": [
@@ -1410,7 +1415,9 @@
       "officialRef": "問9-20",
       "role": "primary",
       "relatedFormulas": [
+        "dof-constraint",
         "sym-antisym",
+        "rigid-body-mode",
         "mpc"
       ],
       "figure": "helpful",
@@ -1442,7 +1449,7 @@
           "2": "外周半径の膨張も拘束",
           "3": "外周二点の膨張も拘束"
         },
-        "sha256": "fc9fabf00f3a9f9920205809bdc3ea79f5a1b22e7f7c4ca91093c5109dc7ae43"
+        "sha256": "55ccea39d98a6126dd641980049837abcc9bd1d88d1b008416a0470d8c3eb311"
       },
       "answerSummary": "正解は④です。各半径面の法線だけを0にします。",
       "preFigures": [
@@ -1555,6 +1562,7 @@
       "officialRef": "問9-22",
       "role": "primary",
       "relatedFormulas": [
+        "reaction-balance",
         "sym-antisym"
       ],
       "figure": "helpful",
@@ -1582,7 +1590,7 @@
           "3": "下辺の接線変形も固定",
           "4": "荷重を四分の一にし対称条件欠落"
         },
-        "sha256": "07d76900f1dc779b396605f0a70baca3346735ffc946f54ecc92edab2cd6877a"
+        "sha256": "7ad65e2974d4cd10216bf85f128089b52b83636e71d00662f485cf67d234d2c5"
       },
       "answerSummary": "正解は①です。上の残った接触域にはP/2です。",
       "preFigures": [
@@ -1738,6 +1746,7 @@
       "officialRef": "問9-25",
       "role": "primary",
       "relatedFormulas": [
+        "supports",
         "rigid-body-mode"
       ],
       "figure": "required",
@@ -1750,7 +1759,7 @@
           "2": "誤答候補の取り違え：図2：左下点の水平・鉛直変位だけを固定する。",
           "3": "誤答候補の取り違え：図3：左下点と右下点の水平・鉛直変位を固定する。"
         },
-        "sha256": "38e535fbc34d8ec008c119a210b826a89fd8b800e36d3f3694195bb4109d93a9"
+        "sha256": "dfd4309f9d1f0effc428a1c4a993f80ca790b92f79adb7baaa383cd17c54f0cf"
       },
       "easyExplanation": [
         {
@@ -2064,6 +2073,7 @@
       "officialRef": "問9-30",
       "role": "primary",
       "relatedFormulas": [
+        "enforced-disp",
         "mpc"
       ],
       "figure": "helpful",
@@ -2091,7 +2101,7 @@
           "2": "接線だけを結び法線が不足",
           "3": "摩擦なしの水平滑りも止める"
         },
-        "sha256": "3c26c33686b49fe1d6459d45da6a820e01bb935a58b4e6b70ae7b61d787f9fbf"
+        "sha256": "cadef4c40c44a83a0c0492bfe21932a106f535cf2b6d3f048ffbe3e70a271f53"
       },
       "answerSummary": "正解は④です。鉛直変位を同じ未知量へ結び、水平は自由です。",
       "preFigures": [
@@ -2195,6 +2205,7 @@
       "officialRef": "問9-32",
       "role": "primary",
       "relatedFormulas": [
+        "dof-constraint",
         "mpc"
       ],
       "figure": "helpful",
@@ -2226,7 +2237,7 @@
           "2": "回転方向の符号が逆",
           "3": "辺全体の横断方向収縮を止める"
         },
-        "sha256": "309dbdfbc7cd295bf866c28d87c2eae5160a1b5e4a842f5b37ec327bf7621627"
+        "sha256": "604d496cefbbb25b2dee69cc6d8573df15417b796cfdd0876baf8e7a7055bb1f"
       },
       "answerSummary": "水平変位の結合：$u=u_B-y\\theta_z$です。\n鉛直変位の結合：鉛直変位の結合は中央だけです。",
       "preFigures": [
@@ -2353,7 +2364,8 @@
       "officialRef": "問9-33",
       "role": "primary",
       "relatedFormulas": [
-        "mpc"
+        "mpc",
+        "general-plane-strain"
       ],
       "figure": "helpful",
       "editorialReview": {
@@ -2364,7 +2376,7 @@
           "2": "軸方向基準を一切与えない",
           "3": "他端に未検証の熱膨張量を固定値として与える"
         },
-        "sha256": "31136938378059c942950d292cc06a9e27697d28c4f5d9589a5f2c3a825fd7d5"
+        "sha256": "127b43bd3c616714893a549511c4dda2ba3ffd3c0b5d3714e278edacd00fd505"
       },
       "easyExplanation": [
         {

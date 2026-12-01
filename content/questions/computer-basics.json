@@ -35,7 +35,10 @@
       "role": "primary",
       "figure": "none",
       "relatedFormulas": [
-        "numerical-errors"
+        "rounding-error",
+        "information-loss",
+        "error-summary",
+        "ieee754"
       ],
       "easyExplanation": [
         {
@@ -59,7 +62,7 @@
           "2": "級数の打ち切りだけを丸めと呼ぶ。",
           "4": "境界条件の仮定だけを数値表現の丸めと呼ぶ。"
         },
-        "sha256": "711c936bf10c8fbcd15840bc8a46ab57080cb6c74e7dc1d419f5e1d5cb1d839f"
+        "sha256": "5354e5f0af1dfed2f1a3d1ff55194e58467bd400e1f3fa8eab5f7b26dd4a3b24"
       },
       "answerSummary": "正解③：演算の正確な実数値を表現可能な近い値へ置き換えることによる誤差。",
       "figureExempt": true,
@@ -91,7 +94,10 @@
       "role": "primary",
       "figure": "helpful",
       "relatedFormulas": [
-        "numerical-errors"
+        "rounding-error",
+        "cancellation",
+        "information-loss",
+        "ieee754"
       ],
       "easyExplanation": [
         {
@@ -121,7 +127,7 @@
           "3": "有限桁の加算順序を常に無関係とする。",
           "4": "整数の桁あふれが必ず実数へ自動変換されるとする。"
         },
-        "sha256": "1aef9f06fbeb6c694278d843cd56ce94bcd132b21af473bdbe237e100306af59"
+        "sha256": "58c2453e945523625b34f387285ea55fce8de0b2f89935f132089063b461ec40"
       },
       "answerSummary": "正解①：同じ数学的な式でも評価順序や算法で誤差が変わり得る。",
       "figureImage": "comp12SumOrder",
@@ -153,7 +159,7 @@
       "role": "primary",
       "figure": "none",
       "relatedFormulas": [
-        "numerical-errors"
+        "integer-arithmetic"
       ],
       "easyExplanation": [
         {
@@ -177,7 +183,7 @@
           "3": "指定式の負の項を含む計算手順を落とす。",
           "4": "括弧と整数除算の演算順序を誤る。"
         },
-        "sha256": "cb009e7fc1de264674d31d24fa50fe446f68204b013ee3994449df26432552f6"
+        "sha256": "82bb00cd7de345d085db065ff894a3d2c547bf290ad63efde8aa922cf79721e2"
       },
       "answerSummary": "正解①：−1。",
       "figureExempt": true,
@@ -209,7 +215,11 @@
       "role": "primary",
       "figure": "none",
       "relatedFormulas": [
-        "numerical-errors"
+        "rounding-error",
+        "cancellation",
+        "information-loss",
+        "error-summary",
+        "ieee754"
       ],
       "easyExplanation": [
         {
@@ -225,7 +235,7 @@
           "2": "加算で小さい数の下位桁が失われる。",
           "4": "減算で近い数の上位桁が相殺される。"
         },
-        "sha256": "7c2aed80345e41eb003fd6239f5af336f90a1d48e660ed510298fd36c302aaf4"
+        "sha256": "f6d7698cba06c9e9bf05a8274e20ffca8d29964dfec082f474113d830f7075a0"
       },
       "answerSummary": "正解③。加算で情報落ち、減算で桁落ちが生じます。",
       "figureExempt": true,
@@ -257,7 +267,7 @@
       "role": "primary",
       "figure": "helpful",
       "relatedFormulas": [
-        "numerical-errors"
+        "cancellation"
       ],
       "easyExplanation": [
         {
@@ -287,7 +297,7 @@
           "3": "桁の異なる乗算だけを相対精度低下の典型とする。",
           "4": "全ての加算で同程度の精度低下があるとする。"
         },
-        "sha256": "c6ef0d2fc829a13b919dfe6f886c4b299b077411736966c07f10e76409d15b6c"
+        "sha256": "940df6d5af47bf56f8036cefb4bc79c66e6572c99245e6483b6ada15ae5e2971"
       },
       "answerSummary": "正解②：ほぼ等しい同符号の2数の減算。",
       "figureImage": "comp12Cancellation",
@@ -344,13 +354,16 @@
           "2": "必要な命令や値を変更して行末形式の問題と混同する。",
           "4": "実数演算を削除して形式不一致を直そうとする。"
         },
-        "sha256": "49ca1ba529bddd494f1f2fe442671dbef81ab043d2986b79acb9377ffeeb84b3"
+        "sha256": "a0c4f007fb6b2a4a11d04a7281c7974d88d332f4fd08d65d5878caa4f58fae64"
       },
       "answerSummary": "正解③：内容を保って改行をLFに変換する。",
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "newline-code"
       ]
     },
     {
@@ -403,13 +416,18 @@
           "2": "仮想記憶とCPU演算回路を混同する。",
           "3": "電源断で保持する性質だけを仮想記憶の定義とする。"
         },
-        "sha256": "0c3527c029f296a1c38b4c54dc245c7f6d83cda62326e376387c70fe83ac3174"
+        "sha256": "673a874e2cb34523d1449512d49270f5b984bf5516bff9e0627907b181dd09e2"
       },
       "answerSummary": "正解④：プロセスの仮想アドレスを物理記憶へ対応付け、保護や必要に応じたページ退避を行う仕組み。",
       "figureImage": "comp12VirtualMem",
       "figureExempt": false,
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "cpu-memory",
+        "cache-memory",
+        "os-basic"
       ]
     },
     {
@@ -456,13 +474,18 @@
           "3": "浮動小数点演算をFPUが扱う正しい説明。",
           "4": "DSPを信号処理の積和等へ対応させた正しい説明。"
         },
-        "sha256": "bec5dc57bb383d1d68d75217b807854f732ce4fe8be2b09c15b3dab0c0fbc206"
+        "sha256": "ab085600b1f87a208de449b2b464f267aa3af529ba3558ce4997de6a52dafba2"
       },
       "answerSummary": "正解①：キャッシュは浮動小数点乗算だけを行う専用回路。",
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "processor-types",
+        "speedup-tech",
+        "cache-memory"
       ]
     },
     {
@@ -488,7 +511,8 @@
       "role": "primary",
       "figure": "none",
       "relatedFormulas": [
-        "twos-complement"
+        "ieee754",
+        "bit-machine"
       ],
       "easyExplanation": [
         {
@@ -512,7 +536,7 @@
           "3": "扱えるメモリにはOS等の制限もある正しい説明。",
           "4": "利用可能なアドレス空間が広がり得る正しい説明。"
         },
-        "sha256": "9ae0f7e69cdc9641d817cd3edae701958d887526ce46ad7aabb30cf7348ab6ab"
+        "sha256": "bad0e4a0f59867a53a3435651013be05df174f79372d942a40924adaf36dda99"
       },
       "answerSummary": "正解②：同じ浮動小数点形式でも計算精度が必ず2倍になる。",
       "figureExempt": true,
@@ -557,13 +581,17 @@
           "2": "演算を複数のコアに分担。",
           "4": "頻用データへのアクセス待ちを短縮。"
         },
-        "sha256": "171c1898061ecd398daf332ba62dc50ab99004cb9464dc291f497ce5ed73975d"
+        "sha256": "82da98328892ea15092435fef0e8c2c24c05bc0319082ceabb055c8a4e3c3ca1"
       },
       "answerSummary": "正解③。DMAはCPUに代わって入出力データを転送します。",
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "processor-types",
+        "speedup-tech"
       ]
     },
     {
@@ -610,7 +638,7 @@
           "3": "書込可能と読出専用を入れ替える。",
           "4": "RとRWの書換え可否を逆にする。"
         },
-        "sha256": "a4e5cb882aea3374ca53479e6437ead5e7ab6c5bb4b833d3c0c4cf36bf42525c"
+        "sha256": "f74f2783c93928b94091e607b1c1a3f0ab0f2f36e92b553514f3bba0fb9be392"
       },
       "answerSummary": "読出専用：読出専用はCD-ROMです。\n記録後の書換え不可：CD-Rです。\n繰返し書換え：CD-RWです。",
       "figureExempt": true,
@@ -643,14 +671,16 @@
             }
           ],
           "explanation": "【基礎】読出専用はCD-ROMです。\n【考え方】正解は1です。ROMはRead Only Memoryです。利用者が新しい計算結果を書き込むための媒体ではありません。Rは記録できるので、読出専用とは違います。\n【ポイント】読出専用はCD-ROMです。\n【引っかけ】2：「CD-R」ではなく、CD-ROMです。ROMはRead Only Memoryです。利用者が新しい計算結果を書き込むための媒体ではありません。Rは記録できるので、読出専用とは違います。",
-          "relatedFormulas": [],
+          "relatedFormulas": [
+            "storage-media"
+          ],
           "editorialReview": {
             "officialPoint": "記憶メディア：光ディスクの区別／個別の質問：読出専用",
             "alignment": "保存済み公式抽出の同じ論点を、親の公式番号内で質問ごとに個別回答する。共通条件は親に保持し、自作の記述問題は追加しない。",
             "distractorMisconceptions": {
               "2": "「CD-R」ではなく、CD-ROMです。ROMはRead Only Memoryです。利用者が新しい計算結果を書き込むための媒体ではありません。Rは記録できるので、読出専用とは違います。"
             },
-            "sha256": "b9304232353b5e17e7631f8733af80d7d1392fe8bb1ec72611191e27af9e7c49"
+            "sha256": "052106075f382d7003ad5aad6121eda4d640b4d8bdeab8dfb20bd43ced7e04d4"
           },
           "explanationMode": "guided"
         },
@@ -680,14 +710,16 @@
             }
           ],
           "explanation": "【基礎】CD-Rです。\n【考え方】正解は1です。RはRecordableです。記録方式や状態によって空き領域への追記ができても、すでに書いた場所を消去して再利用する方式ではありません。\n【ポイント】CD-Rです。\n【引っかけ】2：「CD-RW」ではなく、CD-Rです。RはRecordableです。記録方式や状態によって空き領域への追記ができても、すでに書いた場所を消去して再利用する方式ではありません。",
-          "relatedFormulas": [],
+          "relatedFormulas": [
+            "storage-media"
+          ],
           "editorialReview": {
             "officialPoint": "記憶メディア：光ディスクの区別／個別の質問：記録後の書換え不可",
             "alignment": "保存済み公式抽出の同じ論点を、親の公式番号内で質問ごとに個別回答する。共通条件は親に保持し、自作の記述問題は追加しない。",
             "distractorMisconceptions": {
               "2": "「CD-RW」ではなく、CD-Rです。RはRecordableです。記録方式や状態によって空き領域への追記ができても、すでに書いた場所を消去して再利用する方式ではありません。"
             },
-            "sha256": "9228aa4768fc85180a05478473789ad9d280b38a653d21ced44b7926e316e234"
+            "sha256": "82b881077a031a444ec8d2306698faa6e1fcb0aa316b994caabb3021d9095974"
           },
           "explanationMode": "guided"
         },
@@ -717,14 +749,16 @@
             }
           ],
           "explanation": "【基礎】CD-RWです。\n【考え方】正解は2です。RWはReWritableです。CD-Rとの違いは、記録済みの内容を消して入れ替えられることです。使える装置や方式の条件まで無条件に同じという意味ではありません。\n【ポイント】CD-RWです。\n【引っかけ】1：「CD-R」ではなく、CD-RWです。RWはReWritableです。CD-Rとの違いは、記録済みの内容を消して入れ替えられることです。使える装置や方式の条件まで無条件に同じという意味ではありません。",
-          "relatedFormulas": [],
+          "relatedFormulas": [
+            "storage-media"
+          ],
           "editorialReview": {
             "officialPoint": "記憶メディア：光ディスクの区別／個別の質問：繰返し書換え",
             "alignment": "保存済み公式抽出の同じ論点を、親の公式番号内で質問ごとに個別回答する。共通条件は親に保持し、自作の記述問題は追加しない。",
             "distractorMisconceptions": {
               "1": "「CD-R」ではなく、CD-RWです。RWはReWritableです。CD-Rとの違いは、記録済みの内容を消して入れ替えられることです。使える装置や方式の条件まで無条件に同じという意味ではありません。"
             },
-            "sha256": "a08cee643d96dbfd61af1a4e8d5d44eec878a583fc25f41c6868cba647774885"
+            "sha256": "c7ea7337ee6945fa3d8d235cd06ef19d28736c584fbd10995cf0ea760580a5cb"
           },
           "explanationMode": "guided"
         }
@@ -734,7 +768,10 @@
         "r",
         "rw"
       ],
-      "explanationMode": "guided"
+      "explanationMode": "guided",
+      "relatedFormulas": [
+        "storage-media"
+      ]
     },
     {
       "id": "comp-12-12",
@@ -784,13 +821,16 @@
           "2": "USBメモリが常に最大という名称への思い込みで指定値を比べない。",
           "3": "DVD-RAMがCD-Rや今回USBより大きいことを全候補の最大へ広げる。"
         },
-        "sha256": "649b6b13da28fa93b1beec63aeadc2bebed76811e6572e2cfc1488e6f371c13a"
+        "sha256": "a359b462d0167800c4e5f9440f47909b7ca9af44ecc1ac2398f5a8d3f5531b4f"
       },
       "answerSummary": "正解④：BD・BDXL（128 GB）。",
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "storage-media"
       ]
     },
     {
@@ -843,13 +883,18 @@
           "2": "圧縮率を記憶装置と取り違える。",
           "3": "退避領域を主記憶より高速なキャッシュとする。"
         },
-        "sha256": "8e9414a74e003f39817e21cfbebbae0ba4a5fc3ac97b6e584dc0c1f44f8bbc5a"
+        "sha256": "3e3b85775e5a0d5665caee2ad421fcec416269d751b17d081a65ead931041eb1"
       },
       "answerSummary": "正解④：キャッシュ。",
       "figureImage": "comp12CacheHierarchy",
       "figureExempt": false,
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "cpu-memory",
+        "cache-memory",
+        "storage-media"
       ]
     },
     {
@@ -896,13 +941,16 @@
           "3": "OSが全業務アプリを標準で含むとする。",
           "4": "資源管理と解析のモデル選択を同一にする。"
         },
-        "sha256": "ac9192f94b2e3e9008c5ffc461951e0216d3343f4c0eb92ce4e5a3dd83676da2"
+        "sha256": "2f51974bfb069bdbe2242e5fe1b1ec4e14723531d179e993b501fd4e4489e99a"
       },
       "answerSummary": "正解①：プロセス・メモリ・入出力などの資源を管理する。",
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "os-basic"
       ]
     },
     {
@@ -949,13 +997,17 @@
           "2": "macOSが必ずLinuxカーネルとする。",
           "3": "UNIXをプログラミング言語とする。"
         },
-        "sha256": "a939901caaabed28e588cc0c23455a16425ef3bd033449ccb419a52708994c6e"
+        "sha256": "46b238a8a1ddfc644b7120d77c8ccf31f5ca6b0799c72a9acd6f0bfcca752027"
       },
       "answerSummary": "正解④：Linuxカーネルはオープンソースで、各種ソフトと組み合わせたディストリビューションで利用される。",
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "os-basic",
+        "os-kinds"
       ]
     },
     {
@@ -1002,13 +1054,17 @@
           "3": "macOS製品全体の扱いを、公開される一部の構成要素と混同する。",
           "4": "従来の商用UNIX製品をLinuxと同じ公開条件とみなす。"
         },
-        "sha256": "4085ff2b7ae5de6c4852d59cc8261a7c382149df9a6f58e5fb4c4b94aa9831b2"
+        "sha256": "14d1579a2ae352e3cdd3a592d39691a3f4d213943c32b179c3b3a1b373b0d10b"
       },
       "answerSummary": "正解②：Linux。",
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "os-basic",
+        "os-kinds"
       ]
     },
     {
@@ -1055,13 +1111,17 @@
           "3": "OSとソルバの実行環境の関係を無視する。",
           "4": "本番を最初の試験環境とする。"
         },
-        "sha256": "e03d6d805d2b96489e7e715ae6777ff67dd6e0b9472eea0c680a28871e2a828a"
+        "sha256": "a93347e361e1bef0fa0b2a763c384172943a2502747e8bbcbe8370d0bf157bf0"
       },
       "answerSummary": "正解②：対応環境を確認し、バックアップと検証・復旧手段を用意して導入する。",
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "os-basic",
+        "os-upgrade-cae"
       ]
     },
     {
@@ -1108,13 +1168,18 @@
           "2": "対象ソフトの対応OSを確かめる適切な方針。",
           "4": "計算規模に足りるメモリを確かめる適切な方針。"
         },
-        "sha256": "840ac6d89be27467eec5231a9f446181f64eb34c0e21907f79dc8fad5efcf304"
+        "sha256": "6b007f191c3c9f6e9dd8c4cdf1b7ed0f09db83a32a866089c3dfbd51023e46fb"
       },
       "answerSummary": "正解③：普及率だけで選び、対応や連携を確認しない。",
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "os-basic",
+        "os-kinds",
+        "os-upgrade-cae"
       ]
     },
     {
@@ -1171,13 +1236,17 @@
           "3": "実行方式だけで速度が一意に決まるとする。",
           "4": "コンパイルだけで同じ計算が必ず高速とする。"
         },
-        "sha256": "cb851d7de8314998df852df1b31885597ba9f51f5ded09603b7e306c9bc4a7cf"
+        "sha256": "2b11bf9495d619c734a4c29d0f0e91e05582e50cb74d72236b1f66f92151a1e0"
       },
       "answerSummary": "正解①：実行方式には事前変換・実行時変換・中間コードなどがあり、速度は実装や処理に依存する。",
       "figureImage": "comp12CompInterp",
       "figureExempt": false,
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "compiler-interpreter",
+        "high-low-level"
       ]
     },
     {
@@ -1224,13 +1293,17 @@
           "3": "利用のたびに本人が必ず翻訳するとする。",
           "4": "ネイティブ実行ファイルが機械語を含まないとする。"
         },
-        "sha256": "2566cb4cbc5015c6011c9f47d30323d738360b82f5947fa83690445b882faba1"
+        "sha256": "195d2027e1fdf6d316ea606b2c9ad921b364f36c5ab42ea1dec7970aa6c11ac9"
       },
       "answerSummary": "正解①：別のCPU・OSでは互換層や再ビルド等が必要な場合がある。",
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "os-upgrade-cae",
+        "compiler-interpreter"
       ]
     },
     {
@@ -1273,13 +1346,17 @@
           "2": "Fortranを特定の一台だけへ限定する。",
           "4": "科学技術計算の用途を否定する。"
         },
-        "sha256": "dc7550cb4375af0576015a99367c2e3651a4ae064813f8286ee03adb5208f72b"
+        "sha256": "56cb8355c20f7a4abf8009681b82661d3f15b863986aa75673de35a33c924084"
       },
       "answerSummary": "正解③：科学技術計算に広く使われ、数値計算のライブラリ資産がある。",
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "languages",
+        "high-low-level"
       ]
     },
     {
@@ -1326,7 +1403,7 @@
           "3": "科学技術計算・システム実装を専用の別用途と取り違える。",
           "4": "両方を低水準言語と誤認する。"
         },
-        "sha256": "8b55500638fd256e66fbad3a33d7adeee01a3c53ae3dab111aa9846b0048d150"
+        "sha256": "462dd1a3a3bc49b63aa4971c6e9afae4eb11ddab2cb06ec550c3bee3477f23e9"
       },
       "answerSummary": "Fortran：FortranはIBMで科学技術計算向けに開発されました。\nC：Cはベル研究所で開発され、UNIXの実装に使われました。",
       "figureExempt": true,
@@ -1363,14 +1440,17 @@
             }
           ],
           "explanation": "【基礎】FortranはIBMで科学技術計算向けに開発されました。\n【考え方】正解は1です。FortranはIBMで開発された初期の高水準言語で、科学技術計算との関係が深い言語です。例えば、材料の応力を式へ代入して求めたり、行列の成分を配列へ入れて計算したりする処理を書きます。名前はFormula Translationに由来し、数式をコンピュータの処理へ結び付けるという背景があります。\n【ポイント】FortranはIBMで科学技術計算向けに開発されました。\n【引っかけ】2：「ベル研究所でUNIX実装向けに開発」ではなく、IBMで科学技術計算向けに開発です。FortranはIBMで開発された初期の高水準言語で、科学技術計算との関係が深い言語です。例えば、材料の応力を式へ代入して求めたり、行列の成分を配列へ入れて計算したりする処理を書きます。名前はFormula Translationに由来し、数式をコンピュータの処理へ結び付けるという背景があります。",
-          "relatedFormulas": [],
+          "relatedFormulas": [
+            "languages",
+            "high-low-level"
+          ],
           "editorialReview": {
             "officialPoint": "FortranとCの開発背景を科学技術計算・UNIXに対応させる。／個別の質問：Fortran",
             "alignment": "保存済み公式抽出の同じ論点を、親の公式番号内で質問ごとに個別回答する。共通条件は親に保持し、自作の記述問題は追加しない。",
             "distractorMisconceptions": {
               "2": "「ベル研究所でUNIX実装向けに開発」ではなく、IBMで科学技術計算向けに開発です。FortranはIBMで開発された初期の高水準言語で、科学技術計算との関係が深い言語です。例えば、材料の応力を式へ代入して求めたり、行列の成分を配列へ入れて計算したりする処理を書きます。名前はFormula Translationに由来し、数式をコンピュータの処理へ結び付けるという背景があります。"
             },
-            "sha256": "1e71251a1c4b170b4f4e5f96c90697ff2ea61550d87fa82e348cb954a0654618"
+            "sha256": "8f78df396eb5be23635f8279b0c767ea1d21ef7a2fa4965d342be42f07111781"
           },
           "explanationMode": "guided"
         },
@@ -1400,19 +1480,26 @@
             }
           ],
           "explanation": "【基礎】Cはベル研究所で開発され、UNIXの実装に使われました。\n【考え方】正解は2です。OSではメモリ・入出力・データを扱います。Cはそうしたシステムを記述するために発展しました。Fortranと同様に高水準言語で、機械命令を一対一で記号へ置き換えるアセンブリ言語ではありません。\n【ポイント】Cはベル研究所で開発され、UNIXの実装に使われました。\n【引っかけ】1：「IBMで科学技術計算向けに開発」ではなく、ベル研究所で開発され、UNIXの実装に使用です。OSではメモリ・入出力・データを扱います。Cはそうしたシステムを記述するために発展しました。Fortranと同様に高水準言語で、機械命令を一対一で記号へ置き換えるアセンブリ言語ではありません。",
-          "relatedFormulas": [],
+          "relatedFormulas": [
+            "languages",
+            "high-low-level"
+          ],
           "editorialReview": {
             "officialPoint": "FortranとCの開発背景を科学技術計算・UNIXに対応させる。／個別の質問：C",
             "alignment": "保存済み公式抽出の同じ論点を、親の公式番号内で質問ごとに個別回答する。共通条件は親に保持し、自作の記述問題は追加しない。",
             "distractorMisconceptions": {
               "1": "「IBMで科学技術計算向けに開発」ではなく、ベル研究所で開発され、UNIXの実装に使用です。OSではメモリ・入出力・データを扱います。Cはそうしたシステムを記述するために発展しました。Fortranと同様に高水準言語で、機械命令を一対一で記号へ置き換えるアセンブリ言語ではありません。"
             },
-            "sha256": "68dcb4690199fc8d66b47802e231bb7fff91895af97f4412f41dbe23ccc5271a"
+            "sha256": "8d8c898e1c90862691b0c57322c037f6158cdac75a78ae99610573798c8c6982"
           },
           "explanationMode": "guided"
         }
       ],
-      "explanationMode": "guided"
+      "explanationMode": "guided",
+      "relatedFormulas": [
+        "languages",
+        "high-low-level"
+      ]
     },
     {
       "id": "comp-12-23",
@@ -1458,13 +1545,16 @@
           "2": "高水準言語Javaを低水準と分類する。",
           "3": "高水準言語Perlを低水準と分類する。"
         },
-        "sha256": "32e42cba5302320192a8bb2df1b7953a1c030857fc3022b8be19baac9cf873c8"
+        "sha256": "0899836d77618d47d592dca33de5d25700eb4b25aa33f12c567f2a1034a148fb"
       },
       "answerSummary": "正解④：アセンブリ言語。",
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "high-low-level"
       ]
     },
     {
@@ -1517,13 +1607,16 @@
           "3": "契約の同時使用数を守る正しい説明。",
           "4": "複数導入が認められれば導入数が同時使用数を超えてよい正しい説明。"
         },
-        "sha256": "ede63eefdc052ccc3f6a66bec72b89dbe0541839d2a7cc7aa63459172aaa9ab5"
+        "sha256": "f2693921eb135b2d2be1dd81dac4d1fd70fa65804ec6558e6e749cf665eb6ad8"
       },
       "answerSummary": "正解①：導入台数と同時使用ライセンス数は必ず一致する。",
       "figureImage": "comp12FloatingSeats",
       "figureExempt": false,
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "license"
       ]
     },
     {
@@ -1576,13 +1669,16 @@
           "2": "上限使用中は空きを待つ適切な利用。",
           "4": "導入数と同時使用数を分けて上限を守る適切な利用。"
         },
-        "sha256": "7b625ab362f53f3f3310886589c7a28b63a4f1c1c45ac2bc4b14c39b546595fc"
+        "sha256": "7c1f79bd7444e14364878935311f86532f81bb21bf871cc00c8a7f919dba4941"
       },
       "answerSummary": "正解③：サーバから完全に切り離した3台で同時に使う。",
       "figureImage": "comp12FloatingSeats",
       "figureExempt": false,
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "license"
       ]
     },
     {
@@ -1633,13 +1729,18 @@
           "2": "LANとWANを同義とする。",
           "3": "LANが必ず全世界を結ぶとする。"
         },
-        "sha256": "a8b600d475eb9e8d2dfeabd7c3c6fca9e58a2b13ca4f80b79aa43735a50ef893"
+        "sha256": "f9e0c44310106be3bf5bbcc426c63e57137eafb9f1cfb8b7afa791468c214760"
       },
       "answerSummary": "正解④：LANは建物や拠点内など比較的限定された区域のネットワーク。",
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "network",
+        "file-protocols",
+        "data-transfer-safety"
       ]
     },
     {
@@ -1678,13 +1779,18 @@
           "2": "URLだけでは取得者を制限できない。",
           "3": "平文メールには指定された保護がない。"
         },
-        "sha256": "d67ebf6fff12d205282ab599c6ff1bd8eafe42700700d5bdb264ac6e219de09a"
+        "sha256": "0dbd12dc7840bb3c2b5a092b22e4ac2937926e31ed113b60a9faae9549e79546"
       },
       "answerSummary": "正解④。提示された送付条件で通信路への露出を避けられる方法です。",
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "file-protocols",
+        "data-transfer-safety",
+        "security-policy"
       ]
     },
     {
@@ -1731,13 +1837,17 @@
           "2": "名前等の管理のNISとファイル共有を取り違える。",
           "4": "CPU命令体系と遠隔ファイル利用の約束を混同する。"
         },
-        "sha256": "042cb21fc7ae4dcb981ac3ca9ed1937e93cab23079b6a12477dafaed128c4261"
+        "sha256": "84f00b737cf145fc214271cb19f847f872b21ec871136385360a3cf641cca229"
       },
       "answerSummary": "正解③：NFS。",
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "network",
+        "file-protocols"
       ]
     },
     {
@@ -1780,13 +1890,18 @@
           "3": "メール送信のSMTPをファイル転送主目的とする。",
           "4": "メール受信のPOP3をファイル転送主目的とする。"
         },
-        "sha256": "187ad6a1854ea9fad886b6fd00c953575e3dfaf579a958792b28fd98fa799328"
+        "sha256": "7b5795c0912fe42a62a25b6832762a85da3ab8190163acec2f246b6f457a063c"
       },
       "answerSummary": "正解②：FTP。",
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "network",
+        "file-protocols",
+        "data-transfer-safety"
       ]
     },
     {
@@ -1812,7 +1927,8 @@
       "role": "primary",
       "figure": "helpful",
       "relatedFormulas": [
-        "amdahl"
+        "parallel-env",
+        "parallel-efficiency"
       ],
       "easyExplanation": [
         {
@@ -1842,7 +1958,7 @@
           "2": "指示文とコンパイラの自動判断を逆にしている。",
           "3": "明示的に送受信するMPIと自動並列化を逆にしている。"
         },
-        "sha256": "0979765efea9891b24c3cf2425f9d88c7bcd76560978b1ee4a554bddac70a83e"
+        "sha256": "c8b24179c9dc0c5e19eca891c2d2b7780ce9f59d207737657f065438e1bea49c"
       },
       "answerSummary": "④。順にMPI、OpenMP、自動並列化です。",
       "figureImage": "comp12ParallelMemory",
@@ -1862,7 +1978,8 @@
           "origin": "original",
           "reviewed": true,
           "relatedFormulas": [
-            "amdahl"
+            "parallel-env",
+            "parallel-efficiency"
           ],
           "id": "solid2-12-30-item-distributed",
           "officialQuestionItem": "distributed",
@@ -1894,7 +2011,7 @@
             "distractorMisconceptions": {
               "2": "OpenMPの基本となるスレッド並列は、同じメモリを共有して動きます。"
             },
-            "sha256": "c336cfbffff55eb752496a328b2001c52e04e37635adde9df44c4c7c9883a4da"
+            "sha256": "21eabcafb38efeedce7b697f9916031b8ab2f5978a8fb89f841931d495f61cb8"
           }
         },
         {
@@ -1905,7 +2022,8 @@
           "origin": "original",
           "reviewed": true,
           "relatedFormulas": [
-            "amdahl"
+            "parallel-env",
+            "parallel-efficiency"
           ],
           "id": "solid2-12-30-item-shared",
           "officialQuestionItem": "shared",
@@ -1937,7 +2055,7 @@
             "distractorMisconceptions": {
               "1": "MPIも一台で動きますが、ここで求めるスレッド向けの指示文はOpenMPです。"
             },
-            "sha256": "032cfdf5fe23af113c04c6d01e676e4116a97c838b9f1be159c8bc95e9720a7f"
+            "sha256": "129adea1a0c1761d9ed7c740afedbb300cc2acca5a54d73682167f674d46c414"
           }
         },
         {
@@ -1948,7 +2066,8 @@
           "origin": "original",
           "reviewed": true,
           "relatedFormulas": [
-            "amdahl"
+            "parallel-env",
+            "parallel-efficiency"
           ],
           "id": "solid2-12-30-item-compiler",
           "officialQuestionItem": "compiler",
@@ -1980,7 +2099,7 @@
             "distractorMisconceptions": {
               "2": "MPIを明示的に使う方式では、開発者が通信などの処理を指定します。"
             },
-            "sha256": "14d36268ee1f3e299faf7a47ee97b0e416e2cd3b154990aab8d7e257c24dc309"
+            "sha256": "98b67793b6d2e9f49cbfba82b55adade86a9244bf058318388b18a9b77c78975"
           }
         }
       ]
@@ -2008,7 +2127,8 @@
       "role": "primary",
       "figure": "helpful",
       "relatedFormulas": [
-        "amdahl"
+        "parallel-env",
+        "parallel-efficiency"
       ],
       "preFigureImage": "comp12ParallelEffSetup",
       "easyExplanation": [
@@ -2039,7 +2159,7 @@
           "3": "並列/逐次の時間比を効率とする。",
           "4": "高速化倍率2.5を台数で割らず効率とする。"
         },
-        "sha256": "ee0ce796e3446b090e86abc685884148758440ad198a43d89bb84f7e518cfe31"
+        "sha256": "20294ad23abc8184a61009c05cb0053a731b63611978d04167a925457b758d07"
       },
       "answerSummary": "正解②：62.5%。",
       "figureImage": "comp12ParallelEff",
@@ -2094,13 +2214,16 @@
           "3": "構造理解と内容を読めなくする操作を取り違える。",
           "4": "構造や仕様の分析を速度測定だけへ限定する。"
         },
-        "sha256": "4bad541133074591ae57b67c92d8b78a9890a633887a91ce4f14d3296f62f628"
+        "sha256": "b48be43744f5d976559121f1a1ae48d42519c19e7e5dfaf7dbeb2b1d22009004"
       },
       "answerSummary": "正解②：既存の実装から構造・仕様等を理解し、修正や再開発に役立てる。",
       "figureExempt": true,
       "figureExemptReason": "この設問は文章と必要な途中式で判断でき、別図を重ねる必要がないため。",
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "reverse-engineering"
       ]
     },
     {
@@ -2157,13 +2280,17 @@
           "2": "対外宣伝だけを目的とする。",
           "3": "組織の方針を個人の気分で変更する。"
         },
-        "sha256": "1509b8fcb2e6011fab0dac46bbdf99a8aa59e19e7c21321ccea2266820a20754"
+        "sha256": "0d656f580090c755f6f370e3617667da0bdd34f52b2c29c536876c13faecaa8a"
       },
       "answerSummary": "正解④：守る情報資産と基本方針・責任を明示し、規程・手順の拠り所にする。",
       "figureImage": "comp12SecPolicy",
       "figureExempt": false,
       "officialQuestionItems": [
         "main"
+      ],
+      "relatedFormulas": [
+        "data-transfer-safety",
+        "security-policy"
       ]
     }
   ]
