@@ -9,6 +9,19 @@
     "scheme": "caeexam",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableMinifyInReleaseBuilds": true,
+            "buildReactNativeFromSource": true,
+            "extraProguardRules": "-keep,allowoptimization class com.facebook.react.views.view.WindowUtilKt { public static boolean isEdgeToEdgeFeatureFlagOn(); public static void enableEdgeToEdge(android.view.Window); }"
+          }
+        }
+      ],
+      "./plugins/withAndroidRelease.js"
+    ],
     "ios": {
       "bundleIdentifier": "com.safa.cae",
       "buildNumber": "1",
